@@ -264,7 +264,7 @@ svg text{font-family:'Plus Jakarta Sans',sans-serif}
     <div class="sec-lbl"><i class="ti ti-table"></i> Công thức Terzaghi và bảng tra hệ số</div>
     <div class="fml-box">
       <div class="fml-lbl"><i class="ti ti-sigma"></i> SCT tính toán theo Terzaghi</div>
-      <div class="fml-var">R_n = (1/Fs) · [ α₁·Nγ·B·γ + α₂·Nq·q + α₃·Nc·c ]</div>
+      <div class="fml-var">R_n = (1/Fs) · [ ½·α₁·Nγ·B·γ + α₂·Nq·q + α₃·Nc·c ]</div>
       <div style="font-size:11px;color:var(--muted);margin-top:6px">q = γ · h<sub>m</sub> (tải đất tự nhiên tại đáy móng) · Fs = 2.5 đến 3.0</div>
     </div>
 
@@ -273,10 +273,9 @@ svg text{font-family:'Plus Jakarta Sans',sans-serif}
         <div class="sec-lbl" style="margin-bottom:8px"><i class="ti ti-table"></i> Hệ số hình dạng α</div>
         <table class="alpha-table">
           <tr><th>Loại móng</th><th>α₁</th><th>α₂</th><th>α₃</th></tr>
-          <tr><td>Băng (L/B > 10)</td><td>0.5</td><td>1.0</td><td>1.0</td></tr>
-          <tr><td>Vuông (L = B)</td><td>0.4</td><td>1.0</td><td>1.3</td></tr>
-          <tr><td>Tròn (D)</td><td>0.3</td><td>1.0</td><td>1.3</td></tr>
-          <tr><td>Chữ nhật</td><td>1−0.2b/l</td><td>1.0</td><td>1+0.2b/l</td></tr>
+          <tr><td>Băng (L → ∞, b/l → 0)</td><td>1.0</td><td>1.0</td><td>1.0</td></tr>
+          <tr><td>Vuông (l = b, b/l = 1)</td><td>0.8</td><td>1.0</td><td>1.2</td></tr>
+          <tr><td>Chữ nhật (b ≤ l)</td><td>1−0.2b/l</td><td>1.0</td><td>1+0.2b/l</td></tr>
         </table>
       </div>
       <div>
@@ -300,7 +299,7 @@ svg text{font-family:'Plus Jakarta Sans',sans-serif}
     </div>
 
     <div class="earth-box">
-      <b>Ví dụ tra bảng:</b> φ = 20°, móng đơn vuông → Nc=17.7, Nq=7.4, Nγ=5.0; α₁=0.4, α₂=1.0, α₃=1.3. Nếu c=20kPa, B=1.5m, γ=18kN/m³, hm=1.5m, Fs=2.5 → R_n = (1/2.5)·[0.4×5.0×1.5×18 + 1.0×7.4×(18×1.5) + 1.3×17.7×20] = <b>282 kPa</b>.
+      <b>Ví dụ tra bảng:</b> φ = 20°, móng đơn vuông → Nc=17.7, Nq=7.4, Nγ=5.0; α₁=0.8, α₂=1.0, α₃=1.2. Nếu c=20kPa, B=1.5m, γ=18kN/m³, hm=1.5m, Fs=2.5 → R_n = (1/2.5)·[½×0.8×5.0×1.5×18 + 1.0×7.4×(18×1.5) + 1.2×17.7×20] = (1/2.5)·[54.0 + 199.8 + 424.8] = <b>271.4 kPa</b>.
     </div>
   </div>
 </div>

@@ -342,7 +342,7 @@ svg text{font-family:'Plus Jakarta Sans',sans-serif}
       <div class="fml-box">
         <div class="ftitle"><i class="ti ti-math-function"></i> SCT nền — Móng đơn (φ=20° → tra bảng)</div>
         <div class="frow"><em>P<sub>gh</sub></em> = ½·α₁·N<sub>γ</sub>·B·γ + α₂·N<sub>q</sub>·q + α₃·N<sub>c</sub>·c</div>
-        <div class="frow">Tra bảng φ=20°: <em>N<sub>γ</sub> = 5.39</em>, <em>N<sub>q</sub> = 6.40</em>, <em>N<sub>c</sub> = 14.83</em></div>
+        <div class="frow">Tra bảng φ=20°: <em>N<sub>γ</sub> = 5.00</em>, <em>N<sub>q</sub> = 7.40</em>, <em>N<sub>c</sub> = 17.70</em></div>
         <div class="frow">Móng chữ nhật: α₁ = 1−0.2B/L&nbsp;&nbsp;·&nbsp;&nbsp;α₂ = 1.0&nbsp;&nbsp;·&nbsp;&nbsp;α₃ = 1+0.2B/L</div>
         <div class="frow">q = γ×h<sub>m</sub> = 18×1.2 = <em>21.6 kPa</em></div>
         <div class="frow"><em>[P]</em> = P<sub>gh</sub> / F<sub>s</sub> = P<sub>gh</sub> / 2.5</div>
@@ -351,9 +351,9 @@ svg text{font-family:'Plus Jakarta Sans',sans-serif}
       <div class="fml-box hint">
         <div class="ftitle"><i class="ti ti-calculator"></i> Tính [P] — PA1</div>
         <div class="frow">α₁ = 1 − 0.2×1.4/1.8 = 1 − 0.156 = 0.844&nbsp;&nbsp;·&nbsp;&nbsp;α₃ = 1 + 0.156 = 1.156</div>
-        <div class="frow">P<sub>gh</sub> = ½×0.844×5.39×1.4×18 + 1.0×6.40×21.6 + 1.156×14.83×15</div>
-        <div class="frow">= 36.1 + 138.2 + 257.2 = <em>431.5 kPa</em></div>
-        <div class="frow">[P] = 431.5 / 2.5 = <em>172.6 kPa</em></div>
+        <div class="frow">P<sub>gh</sub> = ½×0.844×5.00×1.4×18 + 1.0×7.40×21.6 + 1.156×17.70×15</div>
+        <div class="frow">= 53.2 + 159.8 + 306.8 = <em>519.8 kPa</em></div>
+        <div class="frow">[P] = 519.8 / 2.5 = <em>207.9 kPa</em></div>
       </div>
       Sinh viên điền kết quả PA1:
       <div style="display:flex;flex-direction:column;gap:6px;margin:8px 0 12px 32px">
@@ -365,13 +365,13 @@ svg text{font-family:'Plus Jakarta Sans',sans-serif}
         </div>
         <div class="ans-row">
           <span class="ans-label">📌 P<sub>gh</sub> (PA1)</span>
-          <input class="ans-inp" id="a1-Pgh1" type="number" step="0.1" placeholder="?" oninput="chkFill('a1-Pgh1',431.5,5)">
+          <input class="ans-inp" id="a1-Pgh1" type="number" step="0.1" placeholder="?" oninput="chkFill('a1-Pgh1',519.8,5)">
           <span class="ans-unit">kPa</span>
           <span class="chip" id="ck-a1-Pgh1"></span>
         </div>
         <div class="ans-row">
           <span class="ans-label">📌 [P] = P<sub>gh</sub>/F<sub>s</sub> (PA1)</span>
-          <input class="ans-inp" id="a1-P1" type="number" step="0.1" placeholder="?" oninput="chkFill('a1-P1',172.6,2)">
+          <input class="ans-inp" id="a1-P1" type="number" step="0.1" placeholder="?" oninput="chkFill('a1-P1',207.9,2)">
           <span class="ans-unit">kPa</span>
           <span class="chip" id="ck-a1-P1"></span>
         </div>
@@ -380,9 +380,9 @@ svg text{font-family:'Plus Jakarta Sans',sans-serif}
       <div class="fml-box hint">
         <div class="ftitle"><i class="ti ti-calculator"></i> Tính [P] — PA2</div>
         <div class="frow">α₁ = 1 − 0.2×2.0/2.5 = 1 − 0.16 = 0.84&nbsp;&nbsp;·&nbsp;&nbsp;α₃ = 1 + 0.16 = 1.16</div>
-        <div class="frow">P<sub>gh</sub> = ½×0.84×5.39×2.0×18 + 1.0×6.40×21.6 + 1.16×14.83×15</div>
-        <div class="frow">= 81.5 + 138.2 + 258.1 = <em>477.8 kPa</em></div>
-        <div class="frow">[P] = 477.8 / 2.5 = <em>191.1 kPa</em></div>
+        <div class="frow">P<sub>gh</sub> = ½×0.84×5.00×2.0×18 + 1.0×7.40×21.6 + 1.16×17.70×15</div>
+        <div class="frow">= 75.6 + 159.8 + 308.0 = <em>543.4 kPa</em></div>
+        <div class="frow">[P] = 543.4 / 2.5 = <em>217.4 kPa</em></div>
       </div>
       Sinh viên điền kết quả PA2:
       <div style="display:flex;flex-direction:column;gap:6px;margin:8px 0 12px 32px">
@@ -394,13 +394,13 @@ svg text{font-family:'Plus Jakarta Sans',sans-serif}
         </div>
         <div class="ans-row">
           <span class="ans-label">📌 P<sub>gh</sub> (PA2)</span>
-          <input class="ans-inp" id="a1-Pgh2" type="number" step="0.1" placeholder="?" oninput="chkFill('a1-Pgh2',477.8,5)">
+          <input class="ans-inp" id="a1-Pgh2" type="number" step="0.1" placeholder="?" oninput="chkFill('a1-Pgh2',543.4,5)">
           <span class="ans-unit">kPa</span>
           <span class="chip" id="ck-a1-Pgh2"></span>
         </div>
         <div class="ans-row">
           <span class="ans-label">📌 [P] = P<sub>gh</sub>/F<sub>s</sub> (PA2)</span>
-          <input class="ans-inp" id="a1-P2" type="number" step="0.1" placeholder="?" oninput="chkFill('a1-P2',191.1,2)">
+          <input class="ans-inp" id="a1-P2" type="number" step="0.1" placeholder="?" oninput="chkFill('a1-P2',217.4,2)">
           <span class="ans-unit">kPa</span>
           <span class="chip" id="ck-a1-P2"></span>
         </div>
@@ -417,20 +417,20 @@ svg text{font-family:'Plus Jakarta Sans',sans-serif}
           <td class="lbl">PA1 (1.4×1.8m)</td><td>2.52 m²</td>
           <td style="font-family:var(--mono);color:var(--R);font-weight:700">262.1</td>
           <td style="font-family:var(--mono);color:var(--R);font-weight:700">420.8</td>
-          <td style="font-family:var(--mono)">172.6</td>
-          <td style="font-family:var(--mono)">207.1</td>
-          <td><span style="color:var(--R);font-weight:700">❌ 262&gt;173</span></td>
-          <td><span style="color:var(--R);font-weight:700">❌ 421&gt;207</span></td>
+          <td style="font-family:var(--mono)">207.9</td>
+          <td style="font-family:var(--mono)">249.5</td>
+          <td><span style="color:var(--R);font-weight:700">❌ 262&gt;208</span></td>
+          <td><span style="color:var(--R);font-weight:700">❌ 421&gt;250</span></td>
           <td><b style="color:var(--R)">Không đạt KT</b></td>
         </tr>
         <tr>
           <td class="lbl">PA2 (2.0×2.5m)</td><td>5.0 m²</td>
           <td style="font-family:var(--mono);color:var(--G);font-weight:700">144.0</td>
           <td style="font-family:var(--mono);color:var(--G);font-weight:700">201.6</td>
-          <td style="font-family:var(--mono)">191.1</td>
-          <td style="font-family:var(--mono)">229.3</td>
-          <td><span style="color:var(--G);font-weight:700">✅ 144&lt;191</span></td>
-          <td><span style="color:var(--G);font-weight:700">✅ 202&lt;229</span></td>
+          <td style="font-family:var(--mono)">217.4</td>
+          <td style="font-family:var(--mono)">260.8</td>
+          <td><span style="color:var(--G);font-weight:700">✅ 144&lt;217</span></td>
+          <td><span style="color:var(--G);font-weight:700">✅ 202&lt;261</span></td>
           <td><b style="color:var(--A)">Đạt KT, xem KT</b></td>
         </tr>
       </table>
@@ -444,30 +444,30 @@ svg text{font-family:'Plus Jakarta Sans',sans-serif}
     <div class="mcq-wrap">
       <div class="mcq-q"><span class="mcq-mn">b.1</span>Khi diện tích đáy móng (B×L) tăng, áp lực tiếp xúc p<sub>txtb</sub> thay đổi thế nào?</div>
       <div class="mcq-opts">
-        <div class="mcq-opt" id="mco-a1b1-0" onclick="pickMCQ('a1b1',0,0,'❌ Sai. p_txtb = N₀/(B×L) + γ·h_m. Khi B×L tăng, N₀/(B×L) giảm → p_txtb giảm, không tăng.')"><span class="mkey">A</span><span>p<sub>txtb</sub> tăng vì diện tích móng lớn hơn chịu tải tốt hơn</span></div>
+        <div class="mcq-opt" id="mco-a1b1-0" onclick="pickMCQ('a1b1',0,1,'❌ Sai. p_txtb = N₀/(B×L) + γ·h_m. Khi B×L tăng, N₀/(B×L) giảm → p_txtb giảm, không tăng.')"><span class="mkey">A</span><span>p<sub>txtb</sub> tăng vì diện tích móng lớn hơn chịu tải tốt hơn</span></div>
         <div class="mcq-opt" id="mco-a1b1-1" onclick="pickMCQ('a1b1',1,1,'✓ Đúng! p_txtb = N₀/(B×L) + γ·h_m. Tải N₀ cố định, B×L tăng → N₀/(B×L) giảm → p_txtb giảm.')"><span class="mkey">B</span><span>p<sub>txtb</sub> giảm vì tải N₀ cố định được phân bố ra diện tích lớn hơn</span></div>
-        <div class="mcq-opt" id="mco-a1b1-2" onclick="pickMCQ('a1b1',2,0,'❌ Sai. p_txtb thay đổi rõ ràng: từ 262.1 kPa (PA1) giảm xuống 144.0 kPa (PA2) — giảm 45%.')"><span class="mkey">C</span><span>p<sub>txtb</sub> không đổi vì tải trọng N₀ và M₀ không thay đổi</span></div>
-        <div class="mcq-opt" id="mco-a1b1-3" onclick="pickMCQ('a1b1',3,0,'❌ Sai. p_txtb giảm theo đúng hướng giúp đảm bảo điều kiện SCT. Cơ chế là giảm phân bố tải.')"><span class="mkey">D</span><span>p<sub>txtb</sub> giảm vì SCT của nền tăng lên</span></div>
+        <div class="mcq-opt" id="mco-a1b1-2" onclick="pickMCQ('a1b1',2,1,'❌ Sai. p_txtb thay đổi rõ ràng: từ 262.1 kPa (PA1) giảm xuống 144.0 kPa (PA2) — giảm 45%.')"><span class="mkey">C</span><span>p<sub>txtb</sub> không đổi vì tải trọng N₀ và M₀ không thay đổi</span></div>
+        <div class="mcq-opt" id="mco-a1b1-3" onclick="pickMCQ('a1b1',3,1,'❌ Sai. p_txtb giảm theo đúng hướng giúp đảm bảo điều kiện SCT. Cơ chế là giảm phân bố tải.')"><span class="mkey">D</span><span>p<sub>txtb</sub> giảm vì SCT của nền tăng lên</span></div>
       </div>
       <div class="mcq-exp" id="mce-a1b1"></div>
     </div>
     <div class="mcq-wrap">
       <div class="mcq-q"><span class="mcq-mn">b.2</span>Khi B×L tăng, sức chịu tải của nền P<sub>gh</sub> thay đổi thế nào và tại sao?</div>
       <div class="mcq-opts">
-        <div class="mcq-opt" id="mco-a1b2-0" onclick="pickMCQ('a1b2',0,0,'❌ Sai. P_gh = ½·α₁·Nγ·B·γ + ... — thành phần Nγ·B phụ thuộc B, nên P_gh tăng khi B tăng.')"><span class="mkey">A</span><span>P<sub>gh</sub> không thay đổi vì thông số đất (φ, c, γ) không đổi</span></div>
-        <div class="mcq-opt" id="mco-a1b2-1" onclick="pickMCQ('a1b2',1,0,'❌ Sai. P_gh tăng nhẹ khi B tăng (do thành phần ½·Nγ·B·γ tăng), nhưng mức tăng nhỏ hơn mức giảm p.')"><span class="mkey">B</span><span>P<sub>gh</sub> giảm vì móng lớn hơn tạo ra vùng phá hoại rộng hơn, khó huy động SCT</span></div>
-        <div class="mcq-opt" id="mco-a1b2-2" onclick="pickMCQ('a1b2',2,1,'✓ Đúng! P_gh = ½·α₁·Nγ·B·γ + Nq·q + Nc·c. Khi B tăng, thành phần đầu (Nγ·B) tăng → P_gh tăng nhẹ (từ 432 → 478 kPa ≈ tăng 11%).')"><span class="mkey">C</span><span>P<sub>gh</sub> tăng nhẹ khi B tăng, do thành phần ½·N<sub>γ</sub>·B·γ phụ thuộc trực tiếp vào B</span></div>
-        <div class="mcq-opt" id="mco-a1b2-3" onclick="pickMCQ('a1b2',3,0,'❌ Sai. Chỉ có thành phần Nγ·B phụ thuộc B; các thành phần Nq·q và Nc·c không phụ thuộc B.')"><span class="mkey">D</span><span>P<sub>gh</sub> tăng mạnh khi B tăng vì cả 3 thành phần trong công thức đều phụ thuộc B</span></div>
+        <div class="mcq-opt" id="mco-a1b2-0" onclick="pickMCQ('a1b2',0,2,'❌ Sai. P_gh = ½·α₁·Nγ·B·γ + ... — thành phần Nγ·B phụ thuộc B, nên P_gh tăng khi B tăng.')"><span class="mkey">A</span><span>P<sub>gh</sub> không thay đổi vì thông số đất (φ, c, γ) không đổi</span></div>
+        <div class="mcq-opt" id="mco-a1b2-1" onclick="pickMCQ('a1b2',1,2,'❌ Sai. P_gh tăng nhẹ khi B tăng (do thành phần ½·Nγ·B·γ tăng), nhưng mức tăng nhỏ hơn mức giảm p.')"><span class="mkey">B</span><span>P<sub>gh</sub> giảm vì móng lớn hơn tạo ra vùng phá hoại rộng hơn, khó huy động SCT</span></div>
+        <div class="mcq-opt" id="mco-a1b2-2" onclick="pickMCQ('a1b2',2,2,'✓ Đúng! P_gh = ½·α₁·Nγ·B·γ + Nq·q + Nc·c. Khi B tăng, thành phần đầu (Nγ·B) tăng → P_gh tăng nhẹ (từ 520 → 543 kPa ≈ tăng 4%).')"><span class="mkey">C</span><span>P<sub>gh</sub> tăng nhẹ khi B tăng, do thành phần ½·N<sub>γ</sub>·B·γ phụ thuộc trực tiếp vào B</span></div>
+        <div class="mcq-opt" id="mco-a1b2-3" onclick="pickMCQ('a1b2',3,2,'❌ Sai. Chỉ có thành phần Nγ·B phụ thuộc B; các thành phần Nq·q và Nc·c không phụ thuộc B.')"><span class="mkey">D</span><span>P<sub>gh</sub> tăng mạnh khi B tăng vì cả 3 thành phần trong công thức đều phụ thuộc B</span></div>
       </div>
       <div class="mcq-exp" id="mce-a1b2"></div>
     </div>
     <div class="mcq-wrap">
       <div class="mcq-q"><span class="mcq-mn">b.3</span>Tại sao khi B×L tăng, hiệu ứng lệch tâm (±6M₀/BL²) giảm đi?</div>
       <div class="mcq-opts">
-        <div class="mcq-opt" id="mco-a1b3-0" onclick="pickMCQ('a1b3',0,0,'❌ Sai. M₀ = 120 kNm không thay đổi. Sự thay đổi là do mẫu số BL² tăng.')"><span class="mkey">A</span><span>Vì M₀ giảm do móng to hơn phân bố lại moment</span></div>
-        <div class="mcq-opt" id="mco-a1b3-1" onclick="pickMCQ('a1b3',1,0,'❌ Sai. B và L đều tăng cùng lúc, cả hai đều ảnh hưởng đến mẫu số BL².')"><span class="mkey">B</span><span>Vì chỉ L tăng, mẫu số L² tăng nhanh, làm 6M₀/BL² giảm</span></div>
-        <div class="mcq-opt" id="mco-a1b3-2" onclick="pickMCQ('a1b3',2,1,'✓ Đúng! Hệ số lệch tâm = 6M₀/(BL²). M₀ cố định, khi B và L đều tăng thì BL² tăng → hiệu ứng lệch tâm (chênh lệch pmax−pmin) giảm. PA1: ±158.7 kPa → PA2: ±57.6 kPa.')"><span class="mkey">C</span><span>Vì M₀ cố định, mẫu số BL² tăng khi cả B và L tăng → hệ số lệch tâm 6M₀/BL² giảm</span></div>
-        <div class="mcq-opt" id="mco-a1b3-3" onclick="pickMCQ('a1b3',3,0,'❌ Sai. Hiệu ứng lệch tâm không liên quan đến γ_tb hay chiều sâu móng.')"><span class="mkey">D</span><span>Vì khi B tăng, γ<sub>tb</sub> đóng góp nhiều hơn vào p<sub>txtb</sub>, làm phần lệch tâm tương đối nhỏ hơn</span></div>
+        <div class="mcq-opt" id="mco-a1b3-0" onclick="pickMCQ('a1b3',0,2,'❌ Sai. M₀ = 120 kNm không thay đổi. Sự thay đổi là do mẫu số BL² tăng.')"><span class="mkey">A</span><span>Vì M₀ giảm do móng to hơn phân bố lại moment</span></div>
+        <div class="mcq-opt" id="mco-a1b3-1" onclick="pickMCQ('a1b3',1,2,'❌ Sai. B và L đều tăng cùng lúc, cả hai đều ảnh hưởng đến mẫu số BL².')"><span class="mkey">B</span><span>Vì chỉ L tăng, mẫu số L² tăng nhanh, làm 6M₀/BL² giảm</span></div>
+        <div class="mcq-opt" id="mco-a1b3-2" onclick="pickMCQ('a1b3',2,2,'✓ Đúng! Hệ số lệch tâm = 6M₀/(BL²). M₀ cố định, khi B và L đều tăng thì BL² tăng → hiệu ứng lệch tâm (chênh lệch pmax−pmin) giảm. PA1: ±158.7 kPa → PA2: ±57.6 kPa.')"><span class="mkey">C</span><span>Vì M₀ cố định, mẫu số BL² tăng khi cả B và L tăng → hệ số lệch tâm 6M₀/BL² giảm</span></div>
+        <div class="mcq-opt" id="mco-a1b3-3" onclick="pickMCQ('a1b3',3,2,'❌ Sai. Hiệu ứng lệch tâm không liên quan đến γ_tb hay chiều sâu móng.')"><span class="mkey">D</span><span>Vì khi B tăng, γ<sub>tb</sub> đóng góp nhiều hơn vào p<sub>txtb</sub>, làm phần lệch tâm tương đối nhỏ hơn</span></div>
       </div>
       <div class="mcq-exp" id="mce-a1b3"></div>
     </div>
@@ -478,30 +478,30 @@ svg text{font-family:'Plus Jakarta Sans',sans-serif}
     <div class="mcq-wrap">
       <div class="mcq-q"><span class="mcq-mn">c.1</span>Phương án nào thỏa mãn điều kiện kỹ thuật?</div>
       <div class="mcq-opts">
-        <div class="mcq-opt" id="mco-a1c1-0" onclick="pickMCQ('a1c1',0,0,'❌ Sai. PA1: p_txtb=262 kPa > [P]=173 kPa và p_max=421 > 1.2×173=207 → vi phạm cả 2 điều kiện.')"><span class="mkey">A</span><span>Cả hai phương án đều thỏa mãn kỹ thuật</span></div>
-        <div class="mcq-opt" id="mco-a1c1-1" onclick="pickMCQ('a1c1',1,0,'❌ Sai. PA1 vi phạm điều kiện SCT nghiêm trọng (p_max vượt 1.2[P] tới 203%).')"><span class="mkey">B</span><span>PA1 thỏa mãn, PA2 không thỏa mãn</span></div>
-        <div class="mcq-opt" id="mco-a1c1-2" onclick="pickMCQ('a1c1',2,1,'✓ Đúng! PA1: không đạt (p_txtb và p_max đều vượt giới hạn). PA2: đạt cả 2 điều kiện (144<191 và 202<229).')"><span class="mkey">C</span><span>PA1 không thỏa mãn, PA2 thỏa mãn kỹ thuật</span></div>
-        <div class="mcq-opt" id="mco-a1c1-3" onclick="pickMCQ('a1c1',3,0,'❌ Sai. PA2 thỏa mãn đầy đủ cả 2 điều kiện SCT.')"><span class="mkey">D</span><span>Cả hai phương án đều không thỏa mãn kỹ thuật</span></div>
+        <div class="mcq-opt" id="mco-a1c1-0" onclick="pickMCQ('a1c1',0,2,'❌ Sai. PA1: p_txtb=262 kPa > [P]=208 kPa và p_max=421 > 1.2×208=250 → vi phạm cả 2 điều kiện.')"><span class="mkey">A</span><span>Cả hai phương án đều thỏa mãn kỹ thuật</span></div>
+        <div class="mcq-opt" id="mco-a1c1-1" onclick="pickMCQ('a1c1',1,2,'❌ Sai. PA1 vi phạm điều kiện SCT nghiêm trọng (p_max=421 gấp 1.7 lần 1.2[P]=250).')"><span class="mkey">B</span><span>PA1 thỏa mãn, PA2 không thỏa mãn</span></div>
+        <div class="mcq-opt" id="mco-a1c1-2" onclick="pickMCQ('a1c1',2,2,'✓ Đúng! PA1: không đạt (p_txtb và p_max đều vượt giới hạn). PA2: đạt cả 2 điều kiện (144<217 và 202<261).')"><span class="mkey">C</span><span>PA1 không thỏa mãn, PA2 thỏa mãn kỹ thuật</span></div>
+        <div class="mcq-opt" id="mco-a1c1-3" onclick="pickMCQ('a1c1',3,2,'❌ Sai. PA2 thỏa mãn đầy đủ cả 2 điều kiện SCT.')"><span class="mkey">D</span><span>Cả hai phương án đều không thỏa mãn kỹ thuật</span></div>
       </div>
       <div class="mcq-exp" id="mce-a1c1"></div>
     </div>
     <div class="mcq-wrap">
-      <div class="mcq-q"><span class="mcq-mn">c.2</span>PA2 (2.0×2.5m) có p<sub>txtb</sub>/[P] = 144/191 ≈ 0.75. Nhận định nào về tính kinh tế là đúng nhất?</div>
+      <div class="mcq-q"><span class="mcq-mn">c.2</span>PA2 (2.0×2.5m) có p<sub>txtb</sub>/[P] = 144/217 ≈ 0.66. Nhận định nào về tính kinh tế là đúng nhất?</div>
       <div class="mcq-opts">
-        <div class="mcq-opt" id="mco-a1c2-0" onclick="pickMCQ('a1c2',0,0,'❌ Sai. p/[P] = 0.75 nghĩa là còn 25% dư thừa SCT — chứng tỏ móng có thể nhỏ hơn một chút.')"><span class="mkey">A</span><span>PA2 tối ưu về kinh tế vì p<sub>txtb</sub>/[P] ≈ 0.75 gần với giới hạn</span></div>
-        <div class="mcq-opt" id="mco-a1c2-1" onclick="pickMCQ('a1c2',1,1,'✓ Đúng! p/[P] = 0.75 cho thấy còn khoảng 25% dự trữ SCT chưa khai thác. Có thể thử giảm nhẹ B hoặc L (ví dụ B=1.7m, L=2.2m) để tối ưu kinh tế trong khi vẫn đảm bảo kỹ thuật.')"><span class="mkey">B</span><span>PA2 hơi lãng phí (≈25% dư thừa SCT); có thể thử kích thước nhỏ hơn để tối ưu</span></div>
-        <div class="mcq-opt" id="mco-a1c2-2" onclick="pickMCQ('a1c2',2,0,'❌ Sai. Nên kiểm tra lại với B×L nhỏ hơn trước khi tăng chiều sâu hm.')"><span class="mkey">C</span><span>PA2 lãng phí nghiêm trọng, cần tăng chiều sâu h<sub>m</sub> để tối ưu</span></div>
-        <div class="mcq-opt" id="mco-a1c2-3" onclick="pickMCQ('a1c2',3,0,'❌ Sai. Kinh tế là giảm kích thước khi SCT còn dư, không phải tăng thêm.')"><span class="mkey">D</span><span>PA2 là lựa chọn duy nhất có thể, không thể tối ưu thêm</span></div>
+        <div class="mcq-opt" id="mco-a1c2-0" onclick="pickMCQ('a1c2',0,1,'❌ Sai. p/[P] = 0.66 nghĩa là còn 34% dư thừa SCT — chứng tỏ móng có thể nhỏ hơn một chút.')"><span class="mkey">A</span><span>PA2 tối ưu về kinh tế vì p<sub>txtb</sub>/[P] ≈ 0.66 gần với giới hạn</span></div>
+        <div class="mcq-opt" id="mco-a1c2-1" onclick="pickMCQ('a1c2',1,1,'✓ Đúng! p/[P] = 0.66 cho thấy còn khoảng 34% dự trữ SCT chưa khai thác. Có thể thử giảm nhẹ B hoặc L (ví dụ B=1.8m, L=2.3m) để tối ưu kinh tế trong khi vẫn đảm bảo kỹ thuật.')"><span class="mkey">B</span><span>PA2 hơi lãng phí (≈34% dư thừa SCT); có thể thử kích thước nhỏ hơn để tối ưu</span></div>
+        <div class="mcq-opt" id="mco-a1c2-2" onclick="pickMCQ('a1c2',2,1,'❌ Sai. Nên kiểm tra lại với B×L nhỏ hơn trước khi tăng chiều sâu hm.')"><span class="mkey">C</span><span>PA2 lãng phí nghiêm trọng, cần tăng chiều sâu h<sub>m</sub> để tối ưu</span></div>
+        <div class="mcq-opt" id="mco-a1c2-3" onclick="pickMCQ('a1c2',3,1,'❌ Sai. Kinh tế là giảm kích thước khi SCT còn dư, không phải tăng thêm.')"><span class="mkey">D</span><span>PA2 là lựa chọn duy nhất có thể, không thể tối ưu thêm</span></div>
       </div>
       <div class="mcq-exp" id="mce-a1c2"></div>
     </div>
     <div class="mcq-wrap">
       <div class="mcq-q"><span class="mcq-mn">c.3</span>Giải pháp kỹ thuật nào hợp lý nhất để tối ưu PA2?</div>
       <div class="mcq-opts">
-        <div class="mcq-opt" id="mco-a1c3-0" onclick="pickMCQ('a1c3',0,0,'❌ Sai. Tăng F_s sẽ làm giảm [P] = Pgh/Fs → yêu cầu móng còn phải to hơn, ngược với mục tiêu tối ưu.')"><span class="mkey">A</span><span>Tăng hệ số an toàn F<sub>s</sub> lên 3.0 để có thêm dự trữ</span></div>
-        <div class="mcq-opt" id="mco-a1c3-1" onclick="pickMCQ('a1c3',1,1,'✓ Đúng! Thử kích thước trung gian (ví dụ B=1.7m, L=2.1m) sẽ cho p/[P] gần 0.85–0.95 — vừa đảm bảo kỹ thuật vừa tiết kiệm vật liệu móng.')"><span class="mkey">B</span><span>Thử kích thước trung gian (ví dụ B≈1.7m, L≈2.1m) để p<sub>txtb</sub>/[P] tiệm cận 0.85–0.95</span></div>
-        <div class="mcq-opt" id="mco-a1c3-2" onclick="pickMCQ('a1c3',2,0,'❌ Sai. Giảm h_m làm giảm SCT (q = γ·h_m giảm), móng sẽ kém an toàn hơn.')"><span class="mkey">C</span><span>Giảm chiều sâu chôn móng h<sub>m</sub> xuống 0.8m để giảm tải trọng phần đất phủ</span></div>
-        <div class="mcq-opt" id="mco-a1c3-3" onclick="pickMCQ('a1c3',3,0,'❌ Sai. Chuyển sang cọc khi nền đất yếu hoặc tải quá lớn. Trường hợp này nền đủ tốt, chỉ cần điều chỉnh kích thước móng.')"><span class="mkey">D</span><span>Chuyển sang giải pháp móng cọc thay vì móng nông</span></div>
+        <div class="mcq-opt" id="mco-a1c3-0" onclick="pickMCQ('a1c3',0,1,'❌ Sai. Tăng F_s sẽ làm giảm [P] = Pgh/Fs → yêu cầu móng còn phải to hơn, ngược với mục tiêu tối ưu.')"><span class="mkey">A</span><span>Tăng hệ số an toàn F<sub>s</sub> lên 3.0 để có thêm dự trữ</span></div>
+        <div class="mcq-opt" id="mco-a1c3-1" onclick="pickMCQ('a1c3',1,1,'✓ Đúng! Thử kích thước trung gian (ví dụ B=1.8m, L=2.3m) sẽ cho p/[P] gần 0.8–0.95 — vừa đảm bảo kỹ thuật vừa tiết kiệm vật liệu móng.')"><span class="mkey">B</span><span>Thử kích thước trung gian (ví dụ B≈1.8m, L≈2.3m) để p<sub>txtb</sub>/[P] tiệm cận 0.8–0.95</span></div>
+        <div class="mcq-opt" id="mco-a1c3-2" onclick="pickMCQ('a1c3',2,1,'❌ Sai. Giảm h_m làm giảm SCT (q = γ·h_m giảm), móng sẽ kém an toàn hơn.')"><span class="mkey">C</span><span>Giảm chiều sâu chôn móng h<sub>m</sub> xuống 0.8m để giảm tải trọng phần đất phủ</span></div>
+        <div class="mcq-opt" id="mco-a1c3-3" onclick="pickMCQ('a1c3',3,1,'❌ Sai. Chuyển sang cọc khi nền đất yếu hoặc tải quá lớn. Trường hợp này nền đủ tốt, chỉ cần điều chỉnh kích thước móng.')"><span class="mkey">D</span><span>Chuyển sang giải pháp móng cọc thay vì móng nông</span></div>
       </div>
       <div class="mcq-exp" id="mce-a1c3"></div>
     </div>
@@ -519,7 +519,7 @@ svg text{font-family:'Plus Jakarta Sans',sans-serif}
   <div class="exbd" id="bd-a2">
     <div style="background:#F8FBFF;border:1px solid var(--brd);border-radius:8px;padding:13px 16px;margin-bottom:14px">
       <div style="font-size:11px;font-weight:700;color:var(--P);text-transform:uppercase;letter-spacing:.6px;margin-bottom:9px"><i class="ti ti-file-description" style="margin-right:4px"></i>Đề bài A2 — Móng băng · Nền 1 lớp · Tải lệch tâm</div>
-      <p style="font-size:13px;margin-bottom:8px">Trên 1m dài tường: <b>N₀ = 250 kN/m</b>, <b>M₀ = 30 kNm/m</b>. Nền đất đồng nhất: <b>γ = 19 kN/m³</b>, <b>c = 25 kPa</b>, <b>φ = 22°</b>. Chiều sâu chôn móng <b>h<sub>m</sub> = 1.0m</b>, γ<sub>tb</sub> = 20 kN/m³, F<sub>s</sub> = 2.5.</p>
+      <p style="font-size:13px;margin-bottom:8px">Trên 1m dài tường: <b>N₀ = 250 kN/m</b>, <b>M₀ = 40 kNm/m</b>. Nền đất đồng nhất: <b>γ = 19 kN/m³</b>, <b>c = 25 kPa</b>, <b>φ = 22°</b>. Chiều sâu chôn móng <b>h<sub>m</sub> = 1.0m</b>, γ<sub>tb</sub> = 20 kN/m³, F<sub>s</sub> = 2.5.</p>
       <div class="tc">
         <div style="background:#E3F2FD;border-radius:7px;padding:10px;font-size:13px"><b>PA1:</b> B = 1.2m</div>
         <div style="background:#FCE4EC;border-radius:7px;padding:10px;font-size:13px"><b>PA2:</b> B = 2.0m</div>
@@ -548,8 +548,8 @@ svg text{font-family:'Plus Jakarta Sans',sans-serif}
       <b>Thay số PA1 (B=1.2m):</b>
       <div class="fml-box hint">
         <div class="frow">p<sub>txtb</sub> = 250/1.2 + 20×1.0 = 208.3 + 20 = <em>228.3 kPa</em></div>
-        <div class="frow">p<sub>max</sub> = 228.3 + 6×30/1.2² = 228.3 + 125.0 = <em>353.3 kPa</em></div>
-        <div class="frow">p<sub>min</sub> = 228.3 − 125.0 = <em>103.3 kPa</em> ≥ 0 ✓</div>
+        <div class="frow">p<sub>max</sub> = 228.3 + 6×40/1.2² = 228.3 + 166.7 = <em>395.0 kPa</em></div>
+        <div class="frow">p<sub>min</sub> = 228.3 − 166.7 = <em>61.7 kPa</em> ≥ 0 ✓</div>
       </div>
       <div style="display:flex;flex-direction:column;gap:6px;margin:8px 0 12px 32px">
         <div class="ans-row">
@@ -559,15 +559,15 @@ svg text{font-family:'Plus Jakarta Sans',sans-serif}
         </div>
         <div class="ans-row">
           <span class="ans-label">📌 p<sub>max</sub> (PA1)</span>
-          <input class="ans-inp" id="a2-pmax1" type="number" step="0.1" placeholder="?" oninput="chkFill('a2-pmax1',353.3,4)">
+          <input class="ans-inp" id="a2-pmax1" type="number" step="0.1" placeholder="?" oninput="chkFill('a2-pmax1',395.0,4)">
           <span class="ans-unit">kPa</span><span class="chip" id="ck-a2-pmax1"></span>
         </div>
       </div>
       <b>Thay số PA2 (B=2.0m):</b>
       <div class="fml-box hint">
-        <div class="frow">p<sub>txtb</sub> = 250/2.0 + 20×1.0 = 125.0 + 20 = <em>145.0 kPa</em></div>
-        <div class="frow">p<sub>max</sub> = 145.0 + 6×30/2.0² = 145.0 + 45.0 = <em>190.0 kPa</em></div>
-        <div class="frow">p<sub>min</sub> = 145.0 − 45.0 = <em>100.0 kPa</em> ≥ 0 ✓</div>
+        <div class="frow">p<sub>txtb</sub> = 250/2.0 + 20×1.0 = 166.7 + 20 = <em>145.0 kPa</em></div>
+        <div class="frow">p<sub>max</sub> = 145.0 + 6×40/2.0² = 145.0 + 60.0 = <em>205.0 kPa</em></div>
+        <div class="frow">p<sub>min</sub> = 145.0 − 60.0 = <em>85.0 kPa</em> ≥ 0 ✓</div>
       </div>
       <div style="display:flex;flex-direction:column;gap:6px;margin:8px 0 12px 32px">
         <div class="ans-row">
@@ -577,7 +577,7 @@ svg text{font-family:'Plus Jakarta Sans',sans-serif}
         </div>
         <div class="ans-row">
           <span class="ans-label">📌 p<sub>max</sub> (PA2)</span>
-          <input class="ans-inp" id="a2-pmax2" type="number" step="0.1" placeholder="?" oninput="chkFill('a2-pmax2',190.0,3)">
+          <input class="ans-inp" id="a2-pmax2" type="number" step="0.1" placeholder="?" oninput="chkFill('a2-pmax2',205.0,3)">
           <span class="ans-unit">kPa</span><span class="chip" id="ck-a2-pmax2"></span>
         </div>
       </div>
@@ -590,42 +590,42 @@ svg text{font-family:'Plus Jakarta Sans',sans-serif}
       <div class="fml-box">
         <div class="ftitle"><i class="ti ti-math-function"></i> SCT — Móng băng (φ=22° → tra bảng)</div>
         <div class="frow"><em>P<sub>gh</sub></em> = ½×1.0×N<sub>γ</sub>×B×γ + 1.0×N<sub>q</sub>×q + 1.0×N<sub>c</sub>×c</div>
-        <div class="frow">Tra bảng φ=22°: <em>N<sub>γ</sub> = 7.13</em>, <em>N<sub>q</sub> = 7.82</em>, <em>N<sub>c</sub> = 16.88</em></div>
+        <div class="frow">Tra bảng φ=22°: <em>N<sub>γ</sub> = 6.80</em>, <em>N<sub>q</sub> = 9.20</em>, <em>N<sub>c</sub> = 20.30</em></div>
         <div class="frow">q = γ×h<sub>m</sub> = 19×1.0 = <em>19.0 kPa</em></div>
       </div>
       <b>Thay số PA1 (B=1.2m):</b>
       <div class="fml-box hint">
-        <div class="frow">P<sub>gh</sub> = ½×7.13×1.2×19 + 7.82×19.0 + 16.88×25</div>
-        <div class="frow">= 81.3 + 148.6 + 422.0 = <em>651.9 kPa</em></div>
-        <div class="frow">[P] = 651.9 / 2.5 = <em>260.8 kPa</em></div>
+        <div class="frow">P<sub>gh</sub> = ½×6.80×1.2×19 + 9.20×19.0 + 20.30×25</div>
+        <div class="frow">= 77.5 + 174.8 + 507.5 = <em>759.8 kPa</em></div>
+        <div class="frow">[P] = 759.8 / 2.5 = <em>303.9 kPa</em></div>
       </div>
       <div style="display:flex;flex-direction:column;gap:6px;margin:8px 0 12px 32px">
         <div class="ans-row">
           <span class="ans-label">📌 P<sub>gh</sub> (PA1, B=1.2m)</span>
-          <input class="ans-inp" id="a2-Pgh1" type="number" step="0.1" placeholder="?" oninput="chkFill('a2-Pgh1',651.9,7)">
+          <input class="ans-inp" id="a2-Pgh1" type="number" step="0.1" placeholder="?" oninput="chkFill('a2-Pgh1',759.8,7)">
           <span class="ans-unit">kPa</span><span class="chip" id="ck-a2-Pgh1"></span>
         </div>
         <div class="ans-row">
           <span class="ans-label">📌 [P] (PA1)</span>
-          <input class="ans-inp" id="a2-P1" type="number" step="0.1" placeholder="?" oninput="chkFill('a2-P1',260.8,2)">
+          <input class="ans-inp" id="a2-P1" type="number" step="0.1" placeholder="?" oninput="chkFill('a2-P1',303.9,2)">
           <span class="ans-unit">kPa</span><span class="chip" id="ck-a2-P1"></span>
         </div>
       </div>
       <b>Thay số PA2 (B=2.0m):</b>
       <div class="fml-box hint">
-        <div class="frow">P<sub>gh</sub> = ½×7.13×2.0×19 + 7.82×19.0 + 16.88×25</div>
-        <div class="frow">= 135.5 + 148.6 + 422.0 = <em>706.1 kPa</em></div>
-        <div class="frow">[P] = 706.1 / 2.5 = <em>282.4 kPa</em></div>
+        <div class="frow">P<sub>gh</sub> = ½×6.80×2.0×19 + 9.20×19.0 + 20.30×25</div>
+        <div class="frow">= 129.2 + 174.8 + 507.5 = <em>811.5 kPa</em></div>
+        <div class="frow">[P] = 811.5 / 2.5 = <em>324.6 kPa</em></div>
       </div>
       <div style="display:flex;flex-direction:column;gap:6px;margin:8px 0 12px 32px">
         <div class="ans-row">
           <span class="ans-label">📌 P<sub>gh</sub> (PA2, B=2.0m)</span>
-          <input class="ans-inp" id="a2-Pgh2" type="number" step="0.1" placeholder="?" oninput="chkFill('a2-Pgh2',706.1,8)">
+          <input class="ans-inp" id="a2-Pgh2" type="number" step="0.1" placeholder="?" oninput="chkFill('a2-Pgh2',811.5,8)">
           <span class="ans-unit">kPa</span><span class="chip" id="ck-a2-Pgh2"></span>
         </div>
         <div class="ans-row">
           <span class="ans-label">📌 [P] (PA2)</span>
-          <input class="ans-inp" id="a2-P2" type="number" step="0.1" placeholder="?" oninput="chkFill('a2-P2',282.4,2)">
+          <input class="ans-inp" id="a2-P2" type="number" step="0.1" placeholder="?" oninput="chkFill('a2-P2',324.6,2)">
           <span class="ans-unit">kPa</span><span class="chip" id="ck-a2-P2"></span>
         </div>
       </div>
@@ -639,21 +639,21 @@ svg text{font-family:'Plus Jakarta Sans',sans-serif}
         <tr>
           <td class="lbl">PA1 B=1.2m</td><td>1.2</td>
           <td style="font-family:var(--mono);color:var(--G)">228.3</td>
-          <td style="font-family:var(--mono);color:var(--R);font-weight:700">353.3</td>
-          <td style="font-family:var(--mono)">260.8</td>
-          <td style="font-family:var(--mono)">313.0</td>
-          <td><span style="color:var(--G);font-weight:700">✅ 228&lt;261</span></td>
-          <td><span style="color:var(--R);font-weight:700">❌ 353&gt;313</span></td>
+          <td style="font-family:var(--mono);color:var(--R);font-weight:700">395.0</td>
+          <td style="font-family:var(--mono)">303.9</td>
+          <td style="font-family:var(--mono)">364.7</td>
+          <td><span style="color:var(--G);font-weight:700">✅ 228&lt;304</span></td>
+          <td><span style="color:var(--R);font-weight:700">❌ 395&gt;365</span></td>
           <td><b style="color:var(--R)">Không đạt KT</b></td>
         </tr>
         <tr>
           <td class="lbl">PA2 B=2.0m</td><td>2.0</td>
           <td style="font-family:var(--mono);color:var(--G)">145.0</td>
-          <td style="font-family:var(--mono);color:var(--G);font-weight:700">190.0</td>
-          <td style="font-family:var(--mono)">282.4</td>
-          <td style="font-family:var(--mono)">338.9</td>
-          <td><span style="color:var(--G);font-weight:700">✅ 145&lt;282</span></td>
-          <td><span style="color:var(--G);font-weight:700">✅ 190&lt;339</span></td>
+          <td style="font-family:var(--mono);color:var(--G);font-weight:700">205.0</td>
+          <td style="font-family:var(--mono)">324.6</td>
+          <td style="font-family:var(--mono)">389.5</td>
+          <td><span style="color:var(--G);font-weight:700">✅ 145&lt;325</span></td>
+          <td><span style="color:var(--G);font-weight:700">✅ 205&lt;390</span></td>
           <td><b style="color:var(--A)">Đạt KT · Xem KT</b></td>
         </tr>
       </table>
@@ -665,20 +665,20 @@ svg text{font-family:'Plus Jakarta Sans',sans-serif}
     <div class="mcq-wrap">
       <div class="mcq-q"><span class="mcq-mn">b.1</span>Tại sao SCT của móng băng ít phụ thuộc vào B hơn móng đơn?</div>
       <div class="mcq-opts">
-        <div class="mcq-opt" id="mco-a2b1-0" onclick="pickMCQ('a2b1',0,0,'❌ Sai. Móng băng có các hệ số α₁=α₂=α₃=1.0 (không phụ thuộc B/L vì L→∞). Nhưng thành phần ½·Nγ·B vẫn phụ thuộc B.')"><span class="mkey">A</span><span>Móng băng không phụ thuộc B gì cả vì các hệ số α đều bằng 1.0</span></div>
-        <div class="mcq-opt" id="mco-a2b1-1" onclick="pickMCQ('a2b1',1,1,'✓ Đúng! Trong công thức P_gh = ½·Nγ·B·γ + Nq·q + Nc·c, chỉ có thành phần đầu (½·Nγ·B) phụ thuộc B. Hai thành phần sau (Nq·q và Nc·c) không đổi khi B thay đổi. Với φ=22°, Nγ=7.13 nhỏ nên đóng góp ½·Nγ·B·γ không lớn.')"><span class="mkey">B</span><span>Chỉ thành phần ½·N<sub>γ</sub>·B·γ phụ thuộc B; hai thành phần N<sub>q</sub>·q và N<sub>c</sub>·c không đổi theo B</span></div>
-        <div class="mcq-opt" id="mco-a2b1-2" onclick="pickMCQ('a2b1',2,0,'❌ Sai. N_γ, N_q, N_c phụ thuộc φ không phụ thuộc B. Chỉ có hệ số α₁ phụ thuộc B/L (với móng đơn).')"><span class="mkey">C</span><span>Hệ số N<sub>γ</sub>, N<sub>q</sub>, N<sub>c</sub> đều phụ thuộc B nên khi B tăng cả 3 đều tăng</span></div>
-        <div class="mcq-opt" id="mco-a2b1-3" onclick="pickMCQ('a2b1',3,0,'❌ Sai. Móng băng (α=1) và móng đơn vuông (α₁≈0.4) đều có SCT phụ thuộc B qua thành phần Nγ·B, nhưng mức độ khác nhau.')"><span class="mkey">D</span><span>SCT móng băng không phụ thuộc B gì vì có c và φ lớn, phần Nγ·B nhỏ không đáng kể</span></div>
+        <div class="mcq-opt" id="mco-a2b1-0" onclick="pickMCQ('a2b1',0,1,'❌ Sai. Móng băng có các hệ số α₁=α₂=α₃=1.0 (không phụ thuộc B/L vì L→∞). Nhưng thành phần ½·Nγ·B vẫn phụ thuộc B.')"><span class="mkey">A</span><span>Móng băng không phụ thuộc B gì cả vì các hệ số α đều bằng 1.0</span></div>
+        <div class="mcq-opt" id="mco-a2b1-1" onclick="pickMCQ('a2b1',1,1,'✓ Đúng! Trong công thức P_gh = ½·Nγ·B·γ + Nq·q + Nc·c, chỉ có thành phần đầu (½·Nγ·B) phụ thuộc B. Hai thành phần sau (Nq·q và Nc·c) không đổi khi B thay đổi. Với φ=22°, Nγ=6.80 nhỏ nên đóng góp ½·Nγ·B·γ không lớn.')"><span class="mkey">B</span><span>Chỉ thành phần ½·N<sub>γ</sub>·B·γ phụ thuộc B; hai thành phần N<sub>q</sub>·q và N<sub>c</sub>·c không đổi theo B</span></div>
+        <div class="mcq-opt" id="mco-a2b1-2" onclick="pickMCQ('a2b1',2,1,'❌ Sai. N_γ, N_q, N_c phụ thuộc φ không phụ thuộc B. Chỉ có hệ số α₁ phụ thuộc B/L (với móng đơn).')"><span class="mkey">C</span><span>Hệ số N<sub>γ</sub>, N<sub>q</sub>, N<sub>c</sub> đều phụ thuộc B nên khi B tăng cả 3 đều tăng</span></div>
+        <div class="mcq-opt" id="mco-a2b1-3" onclick="pickMCQ('a2b1',3,1,'❌ Sai. Móng băng (α=1) và móng đơn vuông (α₁≈0.4) đều có SCT phụ thuộc B qua thành phần Nγ·B, nhưng mức độ khác nhau.')"><span class="mkey">D</span><span>SCT móng băng không phụ thuộc B gì vì có c và φ lớn, phần Nγ·B nhỏ không đáng kể</span></div>
       </div>
       <div class="mcq-exp" id="mce-a2b1"></div>
     </div>
     <div class="mcq-wrap">
       <div class="mcq-q"><span class="mcq-mn">b.2</span>PA1 chỉ vi phạm điều kiện ② (p_max > 1.2[P]) chứ không vi phạm điều kiện ① (p_txtb ≤ [P]). Điều này cho thấy nguyên nhân chính của sự không đảm bảo là gì?</div>
       <div class="mcq-opts">
-        <div class="mcq-opt" id="mco-a2b2-0" onclick="pickMCQ('a2b2',0,0,'❌ Sai. Tải N₀=250 kN/m không lớn bất thường — ngay cả PA1 B=1.2m cũng có p_txtb=228 < [P]=261.')"><span class="mkey">A</span><span>Tải trọng N₀ quá lớn so với khả năng chịu tải của nền</span></div>
-        <div class="mcq-opt" id="mco-a2b2-1" onclick="pickMCQ('a2b2',1,0,'❌ Sai. Nền đất φ=22°, c=25 kPa là khá tốt, [P]=261–282 kPa là hợp lý.')"><span class="mkey">B</span><span>Nền đất quá yếu nên không đủ SCT cho cả 2 điều kiện</span></div>
-        <div class="mcq-opt" id="mco-a2b2-2" onclick="pickMCQ('a2b2',2,1,'✓ Đúng! PA1: p_txtb=228 < [P]=261 (đạt ①), nhưng p_max=353 > 1.2×261=313 (vi phạm ②). Nguyên nhân chính là moment lệch tâm M₀=30 kNm/m tạo ra chênh lệch ±6M₀/B²=±125 kPa quá lớn khi B=1.2m nhỏ. Cần tăng B để giảm tập trung ứng suất do lệch tâm.')"><span class="mkey">C</span><span>Moment lệch tâm M₀ gây chênh lệch ứng suất quá lớn (±125 kPa) khi B nhỏ; cần tăng B</span></div>
-        <div class="mcq-opt" id="mco-a2b2-3" onclick="pickMCQ('a2b2',3,0,'❌ Sai. Điều kiện ① (p_txtb ≤ [P]) thỏa mãn. Vấn đề là điều kiện ② bị vi phạm do ứng suất cục bộ tập trung tại mép móng phía lệch tâm.')"><span class="mkey">D</span><span>Cả hai điều kiện đều vi phạm nên không xác định được nguyên nhân chính</span></div>
+        <div class="mcq-opt" id="mco-a2b2-0" onclick="pickMCQ('a2b2',0,2,'❌ Sai. Tải N₀=250 kN/m không lớn bất thường — ngay cả PA1 B=1.2m cũng có p_txtb=228 < [P]=304.')"><span class="mkey">A</span><span>Tải trọng N₀ quá lớn so với khả năng chịu tải của nền</span></div>
+        <div class="mcq-opt" id="mco-a2b2-1" onclick="pickMCQ('a2b2',1,2,'❌ Sai. Nền đất φ=22°, c=25 kPa là khá tốt, [P]=304–325 kPa là hợp lý.')"><span class="mkey">B</span><span>Nền đất quá yếu nên không đủ SCT cho cả 2 điều kiện</span></div>
+        <div class="mcq-opt" id="mco-a2b2-2" onclick="pickMCQ('a2b2',2,2,'✓ Đúng! PA1: p_txtb=228 < [P]=304 (đạt ①), nhưng p_max=395 > 1.2×304=365 (vi phạm ②). Nguyên nhân chính là moment lệch tâm M₀=40 kNm/m tạo ra chênh lệch ±6M₀/B²=±167 kPa quá lớn khi B=1.2m nhỏ. Cần tăng B để giảm tập trung ứng suất do lệch tâm.')"><span class="mkey">C</span><span>Moment lệch tâm M₀ gây chênh lệch ứng suất quá lớn (±167 kPa) khi B nhỏ; cần tăng B</span></div>
+        <div class="mcq-opt" id="mco-a2b2-3" onclick="pickMCQ('a2b2',3,2,'❌ Sai. Điều kiện ① (p_txtb ≤ [P]) thỏa mãn. Vấn đề là điều kiện ② bị vi phạm do ứng suất cục bộ tập trung tại mép móng phía lệch tâm.')"><span class="mkey">D</span><span>Cả hai điều kiện đều vi phạm nên không xác định được nguyên nhân chính</span></div>
       </div>
       <div class="mcq-exp" id="mce-a2b2"></div>
     </div>
@@ -686,22 +686,22 @@ svg text{font-family:'Plus Jakarta Sans',sans-serif}
     <!-- Câu c -->
     <div class="step-hd"><span class="snum">6</span><span class="sname">Kết luận và đề xuất — Câu (c)</span></div>
     <div class="mcq-wrap">
-      <div class="mcq-q"><span class="mcq-mn">c.1</span>PA2 (B=2.0m) đạt kỹ thuật với p_txtb/[P] = 145/282 ≈ 0.51. Đề xuất nào tối ưu nhất?</div>
+      <div class="mcq-q"><span class="mcq-mn">c.1</span>PA2 (B=2.0m) đạt kỹ thuật với p_txtb/[P] = 145/325 ≈ 0.45. Đề xuất nào tối ưu nhất?</div>
       <div class="mcq-opts">
-        <div class="mcq-opt" id="mco-a2c1-0" onclick="pickMCQ('a2c1',0,0,'❌ Sai. Giữ nguyên PA2 lãng phí đến 49% SCT — không tối ưu kinh tế.')"><span class="mkey">A</span><span>Giữ nguyên PA2 B=2.0m vì đã đảm bảo kỹ thuật</span></div>
-        <div class="mcq-opt" id="mco-a2c1-1" onclick="pickMCQ('a2c1',1,1,'✓ Đúng! Thử B khoảng 1.5–1.6m: p_txtb ≈ 250/1.5+20=187 kPa < [P]≈275 kPa; p_max ≈ 187+6×30/2.25=187+80=267 < 1.2×275=330. Đạt cả 2 điều kiện với p/[P]≈0.68 — cân bằng tốt hơn.')"><span class="mkey">B</span><span>Thử B ≈ 1.5m — giảm kích thước, giảm chi phí nhưng vẫn đảm bảo cả 2 điều kiện</span></div>
-        <div class="mcq-opt" id="mco-a2c1-2" onclick="pickMCQ('a2c1',2,0,'❌ Sai. Tăng B sẽ làm lãng phí hơn nữa. PA2 đã đạt kỹ thuật — cần giảm B, không phải tăng.')"><span class="mkey">C</span><span>Tăng B lên 2.5m để có thêm dự trữ an toàn</span></div>
-        <div class="mcq-opt" id="mco-a2c1-3" onclick="pickMCQ('a2c1',3,0,'❌ Sai. Giảm h_m sẽ giảm q → giảm [P] → cần B lớn hơn. Ngược chiều cần thiết.')"><span class="mkey">D</span><span>Giảm chiều sâu h<sub>m</sub> để giảm tải trọng bản thân móng</span></div>
+        <div class="mcq-opt" id="mco-a2c1-0" onclick="pickMCQ('a2c1',0,1,'❌ Sai. Giữ nguyên PA2 lãng phí đến 55% SCT — không tối ưu kinh tế.')"><span class="mkey">A</span><span>Giữ nguyên PA2 B=2.0m vì đã đảm bảo kỹ thuật</span></div>
+        <div class="mcq-opt" id="mco-a2c1-1" onclick="pickMCQ('a2c1',1,1,'✓ Đúng! Thử B khoảng 1.5–1.6m: p_txtb ≈ 250/1.5+20=187 kPa < [P]≈311 kPa; p_max ≈ 187+6×40/2.25=187+107=294 < 1.2×311=373. Đạt cả 2 điều kiện với p/[P]≈0.60 — cân bằng tốt hơn.')"><span class="mkey">B</span><span>Thử B ≈ 1.5m — giảm kích thước, giảm chi phí nhưng vẫn đảm bảo cả 2 điều kiện</span></div>
+        <div class="mcq-opt" id="mco-a2c1-2" onclick="pickMCQ('a2c1',2,1,'❌ Sai. Tăng B sẽ làm lãng phí hơn nữa. PA2 đã đạt kỹ thuật — cần giảm B, không phải tăng.')"><span class="mkey">C</span><span>Tăng B lên 2.5m để có thêm dự trữ an toàn</span></div>
+        <div class="mcq-opt" id="mco-a2c1-3" onclick="pickMCQ('a2c1',3,1,'❌ Sai. Giảm h_m sẽ giảm q → giảm [P] → cần B lớn hơn. Ngược chiều cần thiết.')"><span class="mkey">D</span><span>Giảm chiều sâu h<sub>m</sub> để giảm tải trọng bản thân móng</span></div>
       </div>
       <div class="mcq-exp" id="mce-a2c1"></div>
     </div>
     <div class="mcq-wrap">
       <div class="mcq-q"><span class="mcq-mn">c.2</span>Ngoài việc điều chỉnh B, còn giải pháp nào khác có thể cải thiện điều kiện lệch tâm?</div>
       <div class="mcq-opts">
-        <div class="mcq-opt" id="mco-a2c2-0" onclick="pickMCQ('a2c2',0,0,'❌ Sai. Thay đổi thông số đất không thực hiện được trong thiết kế thông thường (trừ khi gia cố nền).')"><span class="mkey">A</span><span>Thay đổi thông số đất (tăng c, φ) bằng cách chọn lại địa điểm xây dựng</span></div>
+        <div class="mcq-opt" id="mco-a2c2-0" onclick="pickMCQ('a2c2',0,1,'❌ Sai. Thay đổi thông số đất không thực hiện được trong thiết kế thông thường (trừ khi gia cố nền).')"><span class="mkey">A</span><span>Thay đổi thông số đất (tăng c, φ) bằng cách chọn lại địa điểm xây dựng</span></div>
         <div class="mcq-opt" id="mco-a2c2-1" onclick="pickMCQ('a2c2',1,1,'✓ Đúng! Tăng chiều sâu h_m làm tăng q → tăng [P]. Đồng thời, nếu tải M₀ gây ra do điều kiện kết cấu bên trên, có thể cải tiến kết cấu để giảm M₀ xuống, từ đó giảm tác động lệch tâm.')"><span class="mkey">B</span><span>Tăng chiều sâu chôn móng h<sub>m</sub> để tăng [P]; hoặc giảm moment M₀ bằng cải tiến kết cấu bên trên</span></div>
-        <div class="mcq-opt" id="mco-a2c2-2" onclick="pickMCQ('a2c2',2,0,'❌ Sai. Tăng F_s chỉ làm [P] giảm hơn, yêu cầu B còn phải to hơn.')"><span class="mkey">C</span><span>Tăng hệ số an toàn F<sub>s</sub> lên 3.5 để đảm bảo điều kiện lệch tâm</span></div>
-        <div class="mcq-opt" id="mco-a2c2-3" onclick="pickMCQ('a2c2',3,0,'❌ Sai. Giảm N₀ đòi hỏi thay đổi thiết kế kết cấu bên trên — không phải giải pháp nền móng.')"><span class="mkey">D</span><span>Giảm tải trọng N₀ bằng cách dùng vật liệu nhẹ hơn cho tường</span></div>
+        <div class="mcq-opt" id="mco-a2c2-2" onclick="pickMCQ('a2c2',2,1,'❌ Sai. Tăng F_s chỉ làm [P] giảm hơn, yêu cầu B còn phải to hơn.')"><span class="mkey">C</span><span>Tăng hệ số an toàn F<sub>s</sub> lên 3.5 để đảm bảo điều kiện lệch tâm</span></div>
+        <div class="mcq-opt" id="mco-a2c2-3" onclick="pickMCQ('a2c2',3,1,'❌ Sai. Giảm N₀ đòi hỏi thay đổi thiết kế kết cấu bên trên — không phải giải pháp nền móng.')"><span class="mkey">D</span><span>Giảm tải trọng N₀ bằng cách dùng vật liệu nhẹ hơn cho tường</span></div>
       </div>
       <div class="mcq-exp" id="mce-a2c2"></div>
     </div>
@@ -718,7 +718,7 @@ svg text{font-family:'Plus Jakarta Sans',sans-serif}
   <div class="exbd" id="bd-a3">
     <div style="background:#F8FBFF;border:1px solid var(--brd);border-radius:8px;padding:13px 16px;margin-bottom:14px">
       <div style="font-size:11px;font-weight:700;color:var(--P);text-transform:uppercase;letter-spacing:.6px;margin-bottom:9px"><i class="ti ti-file-description" style="margin-right:4px"></i>Đề bài A3 — Móng đơn · Nền 2 lớp · Tải lệch tâm</div>
-      <p style="font-size:13px;margin-bottom:8px">Tại chân cột: <b>N₀ = 800 kN</b>, <b>M₀ = 150 kNm</b>. Nền đất gồm 2 lớp, đặt móng vào lớp 2 tại <b>h<sub>m</sub> = 1.2m</b>, F<sub>s</sub> = 2.5.</p>
+      <p style="font-size:13px;margin-bottom:8px">Tại chân cột: <b>N₀ = 800 kN</b>, <b>M₀ = 250 kNm</b>. Nền đất gồm 2 lớp, đặt móng vào lớp 2 tại <b>h<sub>m</sub> = 1.2m</b>, F<sub>s</sub> = 2.5.</p>
       <table class="dt">
         <tr><th>Lớp</th><th>Mô tả</th><th>h (m)</th><th>γ (kN/m³)</th><th>c (kPa)</th><th>φ (°)</th></tr>
         <tr><td>1</td><td class="ln">Đất đắp, yếu — không đặt móng</td><td>0.8</td><td>17</td><td>—</td><td>—</td></tr>
@@ -760,8 +760,8 @@ svg text{font-family:'Plus Jakarta Sans',sans-serif}
       <b>PA1 (B=1.6m, L=2.0m):</b>
       <div class="fml-box hint">
         <div class="frow">p<sub>txtb</sub> = 800/(1.6×2.0) + 17.67×1.2 = 250 + 21.2 = <em>271.2 kPa</em></div>
-        <div class="frow">±6M₀/(BL²) = ±6×150/(1.6×4.0) = ±900/6.4 = ±<em>140.6 kPa</em></div>
-        <div class="frow">p<sub>max</sub> = <em>411.8 kPa</em>&nbsp;&nbsp;·&nbsp;&nbsp;p<sub>min</sub> = <em>130.6 kPa</em> ≥ 0 ✓</div>
+        <div class="frow">±6M₀/(BL²) = ±6×250/(1.6×4.0) = ±1500/6.4 = ±<em>234.4 kPa</em></div>
+        <div class="frow">p<sub>max</sub> = <em>505.6 kPa</em>&nbsp;&nbsp;·&nbsp;&nbsp;p<sub>min</sub> = <em>36.8 kPa</em> ≥ 0 ✓</div>
       </div>
       <div style="display:flex;flex-direction:column;gap:6px;margin:8px 0 12px 32px">
         <div class="ans-row">
@@ -771,15 +771,15 @@ svg text{font-family:'Plus Jakarta Sans',sans-serif}
         </div>
         <div class="ans-row">
           <span class="ans-label">📌 p<sub>max</sub> (PA1)</span>
-          <input class="ans-inp" id="a3-pmax1" type="number" step="0.1" placeholder="?" oninput="chkFill('a3-pmax1',411.8,4)">
+          <input class="ans-inp" id="a3-pmax1" type="number" step="0.1" placeholder="?" oninput="chkFill('a3-pmax1',505.6,4)">
           <span class="ans-unit">kPa</span><span class="chip" id="ck-a3-pmax1"></span>
         </div>
       </div>
       <b>PA2 (B=2.2m, L=2.6m):</b>
       <div class="fml-box hint">
         <div class="frow">p<sub>txtb</sub> = 800/(2.2×2.6) + 21.2 = 800/5.72 + 21.2 = 139.9 + 21.2 = <em>161.1 kPa</em></div>
-        <div class="frow">±6M₀/(BL²) = ±6×150/(2.2×6.76) = ±900/14.87 = ±<em>60.5 kPa</em></div>
-        <div class="frow">p<sub>max</sub> = <em>221.6 kPa</em>&nbsp;&nbsp;·&nbsp;&nbsp;p<sub>min</sub> = <em>100.6 kPa</em> ≥ 0 ✓</div>
+        <div class="frow">±6M₀/(BL²) = ±6×250/(2.2×6.76) = ±1500/14.87 = ±<em>100.9 kPa</em></div>
+        <div class="frow">p<sub>max</sub> = <em>261.9 kPa</em>&nbsp;&nbsp;·&nbsp;&nbsp;p<sub>min</sub> = <em>60.2 kPa</em> ≥ 0 ✓</div>
       </div>
       <div style="display:flex;flex-direction:column;gap:6px;margin:8px 0 12px 32px">
         <div class="ans-row">
@@ -789,7 +789,7 @@ svg text{font-family:'Plus Jakarta Sans',sans-serif}
         </div>
         <div class="ans-row">
           <span class="ans-label">📌 p<sub>max</sub> (PA2)</span>
-          <input class="ans-inp" id="a3-pmax2" type="number" step="0.1" placeholder="?" oninput="chkFill('a3-pmax2',221.6,3)">
+          <input class="ans-inp" id="a3-pmax2" type="number" step="0.1" placeholder="?" oninput="chkFill('a3-pmax2',261.9,3)">
           <span class="ans-unit">kPa</span><span class="chip" id="ck-a3-pmax2"></span>
         </div>
       </div>
@@ -800,40 +800,40 @@ svg text{font-family:'Plus Jakarta Sans',sans-serif}
     <div class="stxt">
       <div class="fml-box">
         <div class="ftitle"><i class="ti ti-math-function"></i> Tra bảng φ₂=25°</div>
-        <div class="frow"><em>N<sub>γ</sub> = 10.88</em>&nbsp;&nbsp;·&nbsp;&nbsp;<em>N<sub>q</sub> = 10.66</em>&nbsp;&nbsp;·&nbsp;&nbsp;<em>N<sub>c</sub> = 20.72</em></div>
+        <div class="frow"><em>N<sub>γ</sub> = 10.90</em>&nbsp;&nbsp;·&nbsp;&nbsp;<em>N<sub>q</sub> = 12.70</em>&nbsp;&nbsp;·&nbsp;&nbsp;<em>N<sub>c</sub> = 25.10</em></div>
         <div class="frow">q = γ₁×h₁ + γ₂×(h<sub>m</sub>−h₁) = 17×0.8 + 19×0.4 = 13.6 + 7.6 = <em>21.2 kPa</em></div>
       </div>
       <b>PA1 (B=1.6m, L=2.0m): α₁=1−0.2×0.8=0.84, α₃=1+0.16=1.16</b>
       <div class="fml-box hint">
-        <div class="frow">P<sub>gh</sub> = ½×0.84×10.88×1.6×19 + 1.0×10.66×21.2 + 1.16×20.72×20</div>
-        <div class="frow">= 139.0 + 226.0 + 480.7 = <em>845.7 kPa</em>&nbsp;&nbsp;→&nbsp;&nbsp;[P] = <em>338.3 kPa</em></div>
+        <div class="frow">P<sub>gh</sub> = ½×0.84×10.90×1.6×19 + 1.0×12.70×21.2 + 1.16×25.10×20</div>
+        <div class="frow">= 139.2 + 269.2 + 582.3 = <em>990.7 kPa</em>&nbsp;&nbsp;→&nbsp;&nbsp;[P] = <em>396.3 kPa</em></div>
       </div>
       <div style="display:flex;flex-direction:column;gap:6px;margin:8px 0 12px 32px">
         <div class="ans-row">
           <span class="ans-label">📌 P<sub>gh</sub> (PA1)</span>
-          <input class="ans-inp" id="a3-Pgh1" type="number" step="1" placeholder="?" oninput="chkFill('a3-Pgh1',845.7,10)">
+          <input class="ans-inp" id="a3-Pgh1" type="number" step="1" placeholder="?" oninput="chkFill('a3-Pgh1',990.7,10)">
           <span class="ans-unit">kPa</span><span class="chip" id="ck-a3-Pgh1"></span>
         </div>
         <div class="ans-row">
           <span class="ans-label">📌 [P] = P<sub>gh</sub>/2.5 (PA1)</span>
-          <input class="ans-inp" id="a3-P1" type="number" step="0.1" placeholder="?" oninput="chkFill('a3-P1',338.3,3)">
+          <input class="ans-inp" id="a3-P1" type="number" step="0.1" placeholder="?" oninput="chkFill('a3-P1',396.3,3)">
           <span class="ans-unit">kPa</span><span class="chip" id="ck-a3-P1"></span>
         </div>
       </div>
       <b>PA2 (B=2.2m, L=2.6m): α₁=1−0.2×0.846=0.831, α₃=1.169</b>
       <div class="fml-box hint">
-        <div class="frow">P<sub>gh</sub> = ½×0.831×10.88×2.2×19 + 226.0 + 1.169×20.72×20</div>
-        <div class="frow">= 190.5 + 226.0 + 484.4 = <em>900.9 kPa</em>&nbsp;&nbsp;→&nbsp;&nbsp;[P] = <em>360.4 kPa</em></div>
+        <div class="frow">P<sub>gh</sub> = ½×0.831×10.90×2.2×19 + 269.2 + 1.169×25.10×20</div>
+        <div class="frow">= 189.3 + 269.2 + 587.0 = <em>1045.5 kPa</em>&nbsp;&nbsp;→&nbsp;&nbsp;[P] = <em>418.2 kPa</em></div>
       </div>
       <div style="display:flex;flex-direction:column;gap:6px;margin:8px 0 12px 32px">
         <div class="ans-row">
           <span class="ans-label">📌 P<sub>gh</sub> (PA2)</span>
-          <input class="ans-inp" id="a3-Pgh2" type="number" step="1" placeholder="?" oninput="chkFill('a3-Pgh2',900.9,12)">
+          <input class="ans-inp" id="a3-Pgh2" type="number" step="1" placeholder="?" oninput="chkFill('a3-Pgh2',1045.5,12)">
           <span class="ans-unit">kPa</span><span class="chip" id="ck-a3-Pgh2"></span>
         </div>
         <div class="ans-row">
           <span class="ans-label">📌 [P] = P<sub>gh</sub>/2.5 (PA2)</span>
-          <input class="ans-inp" id="a3-P2" type="number" step="0.1" placeholder="?" oninput="chkFill('a3-P2',360.4,3)">
+          <input class="ans-inp" id="a3-P2" type="number" step="0.1" placeholder="?" oninput="chkFill('a3-P2',418.2,3)">
           <span class="ans-unit">kPa</span><span class="chip" id="ck-a3-P2"></span>
         </div>
       </div>
@@ -847,19 +847,19 @@ svg text{font-family:'Plus Jakarta Sans',sans-serif}
         <tr>
           <td class="lbl">PA1 1.6×2.0m</td><td>3.2m²</td>
           <td style="font-family:var(--mono);color:var(--R)">271.2</td>
-          <td style="font-family:var(--mono);color:var(--R);font-weight:700">411.8</td>
-          <td style="font-family:var(--mono)">338.3</td><td style="font-family:var(--mono)">406</td>
+          <td style="font-family:var(--mono);color:var(--R);font-weight:700">505.6</td>
+          <td style="font-family:var(--mono)">396.3</td><td style="font-family:var(--mono)">476</td>
           <td><span style="color:var(--G);font-weight:700">✅</span></td>
-          <td><span style="color:var(--R);font-weight:700">❌ 412&gt;406</span></td>
+          <td><span style="color:var(--R);font-weight:700">❌ 506&gt;476</span></td>
           <td><b style="color:var(--R)">Không đạt</b></td>
         </tr>
         <tr>
           <td class="lbl">PA2 2.2×2.6m</td><td>5.72m²</td>
           <td style="font-family:var(--mono);color:var(--G)">161.1</td>
-          <td style="font-family:var(--mono);color:var(--G);font-weight:700">221.6</td>
-          <td style="font-family:var(--mono)">360.4</td><td style="font-family:var(--mono)">432</td>
+          <td style="font-family:var(--mono);color:var(--G);font-weight:700">261.9</td>
+          <td style="font-family:var(--mono)">418.2</td><td style="font-family:var(--mono)">502</td>
           <td><span style="color:var(--G);font-weight:700">✅</span></td>
-          <td><span style="color:var(--G);font-weight:700">✅ 222&lt;432</span></td>
+          <td><span style="color:var(--G);font-weight:700">✅ 262&lt;502</span></td>
           <td><b style="color:var(--A)">Đạt KT</b></td>
         </tr>
       </table>
@@ -870,31 +870,31 @@ svg text{font-family:'Plus Jakarta Sans',sans-serif}
     <div class="mcq-wrap">
       <div class="mcq-q"><span class="mcq-mn">b.1</span>Trong bài nền 2 lớp này, lớp 1 (đất đắp) đóng vai trò gì trong tính toán?</div>
       <div class="mcq-opts">
-        <div class="mcq-opt" id="mco-a3b1-0" onclick="pickMCQ('a3b1',0,0,'❌ Sai. Lớp 1 yếu không đóng vai trò chịu tải. Toàn bộ thông số c₁, φ₁ của lớp 1 bị bỏ qua trong công thức P_gh.')"><span class="mkey">A</span><span>Lớp 1 đóng góp c₁, φ₁ vào công thức tính P<sub>gh</sub></span></div>
+        <div class="mcq-opt" id="mco-a3b1-0" onclick="pickMCQ('a3b1',0,1,'❌ Sai. Lớp 1 yếu không đóng vai trò chịu tải. Toàn bộ thông số c₁, φ₁ của lớp 1 bị bỏ qua trong công thức P_gh.')"><span class="mkey">A</span><span>Lớp 1 đóng góp c₁, φ₁ vào công thức tính P<sub>gh</sub></span></div>
         <div class="mcq-opt" id="mco-a3b1-1" onclick="pickMCQ('a3b1',1,1,'✓ Đúng! Lớp 1 (đất đắp yếu) chỉ đóng vai trò tạo tải trọng tầng phủ q và đóng góp γ₁×h₁ vào γ_tb. Toàn bộ khả năng chịu lực của nền do lớp 2 quyết định (c₂, φ₂, γ₂).')"><span class="mkey">B</span><span>Lớp 1 chỉ đóng góp vào γ<sub>tb</sub> và áp lực tầng phủ q; SCT hoàn toàn do lớp 2 quyết định</span></div>
-        <div class="mcq-opt" id="mco-a3b1-2" onclick="pickMCQ('a3b1',2,0,'❌ Sai. Lớp 1 ảnh hưởng đến γ_tb và q, nhưng không kiểm soát SCT. Lớp 1 yếu nên không đặt móng vào đây.')"><span class="mkey">C</span><span>Lớp 1 kiểm soát SCT vì móng đặt qua lớp này trước khi vào lớp 2</span></div>
-        <div class="mcq-opt" id="mco-a3b1-3" onclick="pickMCQ('a3b1',3,0,'❌ Sai. Lớp 1 có ảnh hưởng đến γ_tb và do đó ảnh hưởng đến p_txtb và q trong công thức P_gh.')"><span class="mkey">D</span><span>Lớp 1 hoàn toàn không ảnh hưởng đến tính toán vì bị bỏ qua</span></div>
+        <div class="mcq-opt" id="mco-a3b1-2" onclick="pickMCQ('a3b1',2,1,'❌ Sai. Lớp 1 ảnh hưởng đến γ_tb và q, nhưng không kiểm soát SCT. Lớp 1 yếu nên không đặt móng vào đây.')"><span class="mkey">C</span><span>Lớp 1 kiểm soát SCT vì móng đặt qua lớp này trước khi vào lớp 2</span></div>
+        <div class="mcq-opt" id="mco-a3b1-3" onclick="pickMCQ('a3b1',3,1,'❌ Sai. Lớp 1 có ảnh hưởng đến γ_tb và do đó ảnh hưởng đến p_txtb và q trong công thức P_gh.')"><span class="mkey">D</span><span>Lớp 1 hoàn toàn không ảnh hưởng đến tính toán vì bị bỏ qua</span></div>
       </div>
       <div class="mcq-exp" id="mce-a3b1"></div>
     </div>
     <div class="mcq-wrap">
-      <div class="mcq-q"><span class="mcq-mn">b.2</span>PA1 chỉ vi phạm điều kiện ② (p_max > 1.2[P]) với chênh lệch rất nhỏ (412 > 406). Đây là tình huống thường gặp trong thực tế — cần xử lý thế nào?</div>
+      <div class="mcq-q"><span class="mcq-mn">b.2</span>PA1 chỉ vi phạm điều kiện ② (p_max > 1.2[P]) với chênh lệch rất nhỏ (506 > 476). Đây là tình huống thường gặp trong thực tế — cần xử lý thế nào?</div>
       <div class="mcq-opts">
-        <div class="mcq-opt" id="mco-a3b2-0" onclick="pickMCQ('a3b2',0,0,'❌ Sai. Vi phạm điều kiện SCT dù nhỏ cũng không được chấp nhận — nguy cơ phá hoại nền cục bộ tại vùng ứng suất cao.')"><span class="mkey">A</span><span>Chấp nhận PA1 vì vi phạm nhỏ (1.5%), trong giới hạn sai số tính toán</span></div>
+        <div class="mcq-opt" id="mco-a3b2-0" onclick="pickMCQ('a3b2',0,1,'❌ Sai. Vi phạm điều kiện SCT dù nhỏ cũng không được chấp nhận — nguy cơ phá hoại nền cục bộ tại vùng ứng suất cao.')"><span class="mkey">A</span><span>Chấp nhận PA1 vì vi phạm nhỏ (6%), trong giới hạn sai số tính toán</span></div>
         <div class="mcq-opt" id="mco-a3b2-1" onclick="pickMCQ('a3b2',1,1,'✓ Đúng! Khi PA1 vi phạm rất nhỏ và PA2 quá thừa, giải pháp tối ưu là thử kích thước trung gian: ví dụ B=1.8m, L=2.2m — có thể vừa đảm bảo kỹ thuật (p_max < 1.2[P]) vừa tiết kiệm hơn PA2.')"><span class="mkey">B</span><span>Thử kích thước trung gian (B≈1.8m, L≈2.2m) để vừa đạt kỹ thuật vừa không lãng phí như PA2</span></div>
-        <div class="mcq-opt" id="mco-a3b2-2" onclick="pickMCQ('a3b2',2,0,'❌ Sai. Tăng h_m sẽ tăng q và do đó tăng [P], nhưng cũng tăng p_txtb theo γ_tb·h_m — cần tính toán lại cẩn thận.')"><span class="mkey">C</span><span>Tăng chiều sâu h<sub>m</sub> thêm 0.5m để tăng [P] vượt ngưỡng vi phạm</span></div>
-        <div class="mcq-opt" id="mco-a3b2-3" onclick="pickMCQ('a3b2',3,0,'❌ Sai. Giảm F_s xuống dưới 2.5 là không được phép theo tiêu chuẩn thiết kế.')"><span class="mkey">D</span><span>Giảm hệ số an toàn F<sub>s</sub> từ 2.5 xuống 2.3 để [P] tăng lên đủ</span></div>
+        <div class="mcq-opt" id="mco-a3b2-2" onclick="pickMCQ('a3b2',2,1,'❌ Sai. Tăng h_m sẽ tăng q và do đó tăng [P], nhưng cũng tăng p_txtb theo γ_tb·h_m — cần tính toán lại cẩn thận.')"><span class="mkey">C</span><span>Tăng chiều sâu h<sub>m</sub> thêm 0.5m để tăng [P] vượt ngưỡng vi phạm</span></div>
+        <div class="mcq-opt" id="mco-a3b2-3" onclick="pickMCQ('a3b2',3,1,'❌ Sai. Giảm F_s xuống dưới 2.5 là không được phép theo tiêu chuẩn thiết kế.')"><span class="mkey">D</span><span>Giảm hệ số an toàn F<sub>s</sub> từ 2.5 xuống 2.3 để [P] tăng lên đủ</span></div>
       </div>
       <div class="mcq-exp" id="mce-a3b2"></div>
     </div>
     <div class="step-hd"><span class="snum">6</span><span class="sname">Kết luận — Câu (c)</span></div>
     <div class="mcq-wrap">
-      <div class="mcq-q"><span class="mcq-mn">c.1</span>PA2 (2.2×2.6m) đạt kỹ thuật với p_txtb/[P] = 161/360 ≈ 0.45. Phương án nào là tối ưu nhất?</div>
+      <div class="mcq-q"><span class="mcq-mn">c.1</span>PA2 (2.2×2.6m) đạt kỹ thuật với p_txtb/[P] = 161/418 ≈ 0.39. Phương án nào là tối ưu nhất?</div>
       <div class="mcq-opts">
-        <div class="mcq-opt" id="mco-a3c1-0" onclick="pickMCQ('a3c1',0,0,'❌ Sai. PA1 vi phạm điều kiện ② — không được phép sử dụng.')"><span class="mkey">A</span><span>Chọn PA1 (1.6×2.0m) vì nhỏ hơn, tiết kiệm vật liệu</span></div>
-        <div class="mcq-opt" id="mco-a3c1-1" onclick="pickMCQ('a3c1',1,0,'❌ Sai. PA2 đạt kỹ thuật nhưng hệ số khai thác SCT chỉ 0.45 — còn 55% dư thừa, quá lãng phí.')"><span class="mkey">B</span><span>Chọn PA2 (2.2×2.6m) vì đảm bảo kỹ thuật</span></div>
-        <div class="mcq-opt" id="mco-a3c1-2" onclick="pickMCQ('a3c1',2,1,'✓ Đúng! Cả PA1 (vi phạm nhỏ) và PA2 (lãng phí 55%) đều chưa tối ưu. Kích thước lý tưởng nằm trong khoảng B≈1.8–2.0m, L≈2.2–2.4m — cần kiểm tra lại để tìm kích thước kinh tế nhất đảm bảo kỹ thuật.')"><span class="mkey">C</span><span>Cả hai chưa tối ưu; cần thử kích thước trung gian B≈1.8–2.0m để đạt cân bằng kỹ thuật–kinh tế</span></div>
-        <div class="mcq-opt" id="mco-a3c1-3" onclick="pickMCQ('a3c1',3,0,'❌ Sai. Móng cọc chỉ dùng khi nền quá yếu hoặc tải quá lớn. Với nền lớp 2 φ=25°, c=20 kPa là đủ tốt cho móng nông.')"><span class="mkey">D</span><span>Chuyển sang móng cọc vì không tìm được kích thước phù hợp</span></div>
+        <div class="mcq-opt" id="mco-a3c1-0" onclick="pickMCQ('a3c1',0,2,'❌ Sai. PA1 vi phạm điều kiện ② — không được phép sử dụng.')"><span class="mkey">A</span><span>Chọn PA1 (1.6×2.0m) vì nhỏ hơn, tiết kiệm vật liệu</span></div>
+        <div class="mcq-opt" id="mco-a3c1-1" onclick="pickMCQ('a3c1',1,2,'❌ Sai. PA2 đạt kỹ thuật nhưng hệ số khai thác SCT chỉ 0.39 — còn 55% dư thừa, quá lãng phí.')"><span class="mkey">B</span><span>Chọn PA2 (2.2×2.6m) vì đảm bảo kỹ thuật</span></div>
+        <div class="mcq-opt" id="mco-a3c1-2" onclick="pickMCQ('a3c1',2,2,'✓ Đúng! Cả PA1 (vi phạm nhỏ) và PA2 (lãng phí 55%) đều chưa tối ưu. Kích thước lý tưởng nằm trong khoảng B≈1.8–2.0m, L≈2.2–2.4m — cần kiểm tra lại để tìm kích thước kinh tế nhất đảm bảo kỹ thuật.')"><span class="mkey">C</span><span>Cả hai chưa tối ưu; cần thử kích thước trung gian B≈1.8–2.0m để đạt cân bằng kỹ thuật–kinh tế</span></div>
+        <div class="mcq-opt" id="mco-a3c1-3" onclick="pickMCQ('a3c1',3,2,'❌ Sai. Móng cọc chỉ dùng khi nền quá yếu hoặc tải quá lớn. Với nền lớp 2 φ=25°, c=20 kPa là đủ tốt cho móng nông.')"><span class="mkey">D</span><span>Chuyển sang móng cọc vì không tìm được kích thước phù hợp</span></div>
       </div>
       <div class="mcq-exp" id="mce-a3c1"></div>
     </div>
@@ -983,22 +983,22 @@ svg text{font-family:'Plus Jakarta Sans',sans-serif}
     <div class="step-hd"><span class="snum">3</span><span class="sname">SCT nền — Dùng thông số lớp 2 (φ₂=22°)</span></div>
     <div class="stxt">
       <div class="fml-box hint">
-        <div class="frow">Tra bảng φ₂=22°: N<sub>γ</sub>=7.13, N<sub>q</sub>=7.82, N<sub>c</sub>=16.88. Băng: α=1.0</div>
+        <div class="frow">Tra bảng φ₂=22°: N<sub>γ</sub>=6.80, N<sub>q</sub>=9.20, N<sub>c</sub>=20.30. Băng: α=1.0</div>
         <div class="frow">q = γ₁×h₁ + γ₂×(h<sub>m</sub>−h₁) = 18×1.0 + 20×0.2 = <em>22.0 kPa</em></div>
-        <div class="frow">PA1 (B=2.0m): P<sub>gh</sub> = ½×7.13×2.0×20 + 7.82×22.0 + 16.88×10 = 142.6 + 172.0 + 168.8 = <em>483.4 kPa</em></div>
-        <div class="frow">[P]₁ = 483.4/2.5 = <em>193.4 kPa</em></div>
-        <div class="frow">PA2 (B=3.5m): P<sub>gh</sub> = ½×7.13×3.5×20 + 172.0 + 168.8 = 249.6 + 340.8 = <em>590.4 kPa</em></div>
-        <div class="frow">[P]₂ = 590.4/2.5 = <em>236.2 kPa</em></div>
+        <div class="frow">PA1 (B=2.0m): P<sub>gh</sub> = ½×6.80×2.0×20 + 9.20×22.0 + 20.30×10 = 136.0 + 202.4 + 203.0 = <em>541.4 kPa</em></div>
+        <div class="frow">[P]₁ = 541.4/2.5 = <em>216.6 kPa</em></div>
+        <div class="frow">PA2 (B=3.5m): P<sub>gh</sub> = ½×6.80×3.5×20 + 202.4 + 203.0 = 238.0 + 405.4 = <em>643.4 kPa</em></div>
+        <div class="frow">[P]₂ = 643.4/2.5 = <em>257.4 kPa</em></div>
       </div>
       <div style="display:flex;flex-direction:column;gap:6px;margin:8px 0 12px 32px">
         <div class="ans-row">
           <span class="ans-label">📌 [P] (PA1, B=2.0m)</span>
-          <input class="ans-inp" id="a4-P1" type="number" step="0.1" placeholder="?" oninput="chkFill('a4-P1',193.4,3)">
+          <input class="ans-inp" id="a4-P1" type="number" step="0.1" placeholder="?" oninput="chkFill('a4-P1',216.6,3)">
           <span class="ans-unit">kPa</span><span class="chip" id="ck-a4-P1"></span>
         </div>
         <div class="ans-row">
           <span class="ans-label">📌 [P] (PA2, B=3.5m)</span>
-          <input class="ans-inp" id="a4-P2" type="number" step="0.1" placeholder="?" oninput="chkFill('a4-P2',236.2,3)">
+          <input class="ans-inp" id="a4-P2" type="number" step="0.1" placeholder="?" oninput="chkFill('a4-P2',257.4,3)">
           <span class="ans-unit">kPa</span><span class="chip" id="ck-a4-P2"></span>
         </div>
       </div>
@@ -1012,7 +1012,7 @@ svg text{font-family:'Plus Jakarta Sans',sans-serif}
           <td class="lbl">PA1 B=2.0m</td><td>2.0</td>
           <td style="color:var(--R);font-weight:700">322.0</td>
           <td style="color:var(--R);font-weight:700">472.0</td>
-          <td>193.4</td><td>232.1</td>
+          <td>216.6</td><td>259.9</td>
           <td><span style="color:var(--R);font-weight:700">❌</span></td>
           <td><span style="color:var(--R);font-weight:700">❌</span></td>
           <td><b style="color:var(--R)">Không đạt</b></td>
@@ -1021,13 +1021,13 @@ svg text{font-family:'Plus Jakarta Sans',sans-serif}
           <td class="lbl">PA2 B=3.5m</td><td>3.5</td>
           <td style="color:var(--R);font-weight:700">193.4</td>
           <td style="color:var(--R);font-weight:700">242.4</td>
-          <td>236.2</td><td>283.4</td>
-          <td><span style="color:var(--G);font-weight:700">✅ 193≤236</span></td>
-          <td><span style="color:var(--R);font-weight:700">❌ 242&gt;283? <i style="font-size:10px">Sát giới hạn</i></span></td>
+          <td>257.4</td><td>308.8</td>
+          <td><span style="color:var(--G);font-weight:700">✅ 193≤257</span></td>
+          <td><span style="color:var(--R);font-weight:700">✅ 242&lt;309</span></td>
           <td><b style="color:var(--A)">Sát ngưỡng</b></td>
         </tr>
       </table>
-      <div class="err-box">✗ PA2 B=3.5m: p_max = 242.4 kPa ≤ 1.2×[P] = 283.4 kPa → <b>đạt điều kiện ②</b> nhưng p_txtb/[P] = 0.82 — tương đối hợp lý kinh tế. Tuy nhiên, lớp 3 bùn sét rất yếu bên dưới (φ=2°, c=3 kPa) là mối nguy hiểm tiềm ẩn cần kiểm tra thêm.</div>
+      <div class="err-box">✗ PA2 B=3.5m: p_max = 242.4 kPa ≤ 1.2×[P] = 308.8 kPa → <b>đạt điều kiện ②</b> nhưng p_txtb/[P] = 0.75 — tương đối hợp lý kinh tế. Tuy nhiên, lớp 3 bùn sét rất yếu bên dưới (φ=2°, c=3 kPa) là mối nguy hiểm tiềm ẩn cần kiểm tra thêm.</div>
     </div>
 
     <!-- Câu b và c -->
@@ -1035,17 +1035,17 @@ svg text{font-family:'Plus Jakarta Sans',sans-serif}
     <div class="mcq-wrap">
       <div class="mcq-q"><span class="mcq-mn">b.1</span>Tại sao khi tăng B từ 2.0m → 3.5m, SCT lớp 2 tăng nhưng vẫn không giải quyết được toàn bộ vấn đề?</div>
       <div class="mcq-opts">
-        <div class="mcq-opt" id="mco-a4b1-0" onclick="pickMCQ('a4b1',0,0,'❌ Sai. SCT lớp 2 phụ thuộc B qua thành phần ½·Nγ·B·γ₂ — tăng đáng kể khi B tăng từ 2→3.5m.')"><span class="mkey">A</span><span>SCT lớp 2 không thay đổi khi B tăng nên không có ích gì</span></div>
+        <div class="mcq-opt" id="mco-a4b1-0" onclick="pickMCQ('a4b1',0,1,'❌ Sai. SCT lớp 2 phụ thuộc B qua thành phần ½·Nγ·B·γ₂ — tăng đáng kể khi B tăng từ 2→3.5m.')"><span class="mkey">A</span><span>SCT lớp 2 không thay đổi khi B tăng nên không có ích gì</span></div>
         <div class="mcq-opt" id="mco-a4b1-1" onclick="pickMCQ('a4b1',1,1,'✓ Đúng! Tăng B giúp: (1) giảm p_txtb và p_max (phân bố tải rộng hơn), (2) tăng [P]₂ (lớp 2). Nhưng bên dưới lớp 2 có lớp 3 bùn sét φ=2°, c=3 kPa cực yếu — đây là nguy cơ lún dài hạn và SCT lớp 3 rất nhỏ. Cần kiểm tra cả lớp 3.')"><span class="mkey">B</span><span>Tăng B cải thiện được lớp 2, nhưng lớp 3 bùn sét φ=2°, c=3 kPa bên dưới vẫn là mối nguy; cần kiểm tra thêm</span></div>
-        <div class="mcq-opt" id="mco-a4b1-2" onclick="pickMCQ('a4b1',2,0,'❌ Sai. Tải trọng N₀ và M₀ không thay đổi khi tăng B. Chính B tăng làm p giảm và [P] tăng.')"><span class="mkey">C</span><span>Tăng B làm tăng tải trọng bản thân móng nên p_txtb không giảm như kỳ vọng</span></div>
-        <div class="mcq-opt" id="mco-a4b1-3" onclick="pickMCQ('a4b1',3,0,'❌ Sai. Tăng B thực sự cải thiện cả p và [P]₂ — vấn đề chính là lớp 3 yếu bên dưới.')"><span class="mkey">D</span><span>Công thức Terzaghi không phù hợp cho nền nhiều lớp nên kết quả không có nghĩa</span></div>
+        <div class="mcq-opt" id="mco-a4b1-2" onclick="pickMCQ('a4b1',2,1,'❌ Sai. Tải trọng N₀ và M₀ không thay đổi khi tăng B. Chính B tăng làm p giảm và [P] tăng.')"><span class="mkey">C</span><span>Tăng B làm tăng tải trọng bản thân móng nên p_txtb không giảm như kỳ vọng</span></div>
+        <div class="mcq-opt" id="mco-a4b1-3" onclick="pickMCQ('a4b1',3,1,'❌ Sai. Tăng B thực sự cải thiện cả p và [P]₂ — vấn đề chính là lớp 3 yếu bên dưới.')"><span class="mkey">D</span><span>Công thức Terzaghi không phù hợp cho nền nhiều lớp nên kết quả không có nghĩa</span></div>
       </div>
       <div class="mcq-exp" id="mce-a4b1"></div>
     </div>
     <div class="mcq-wrap">
       <div class="mcq-q"><span class="mcq-mn">b.2</span>Có "mâu thuẫn" nào khi tăng B trong bài toán có lớp 3 yếu bên dưới?</div>
       <div class="mcq-opts">
-        <div class="mcq-opt" id="mco-a4b2-0" onclick="pickMCQ('a4b2',0,1,'✓ Đúng! Mâu thuẫn điển hình: (1) Muốn giảm p_txtb lên lớp 2 → cần tăng B. (2) Nhưng tăng B → ứng suất phân bố ra vùng rộng hơn → tác động đến lớp 3 yếu nhiều hơn. Thực tế với lớp bùn yếu, nguy cơ lún cố kết dài hạn là vấn đề lớn hơn SCT tức thời.')"><span class="mkey">A</span><span>Tăng B giảm p_txtb lên lớp 2 (tốt), nhưng lại tác động lên vùng rộng hơn của lớp 3 yếu — mâu thuẫn giữa giảm ứng suất cục bộ và tăng vùng ảnh hưởng</span></div>
+        <div class="mcq-opt" id="mco-a4b2-0" onclick="pickMCQ('a4b2',0,0,'✓ Đúng! Mâu thuẫn điển hình: (1) Muốn giảm p_txtb lên lớp 2 → cần tăng B. (2) Nhưng tăng B → ứng suất phân bố ra vùng rộng hơn → tác động đến lớp 3 yếu nhiều hơn. Thực tế với lớp bùn yếu, nguy cơ lún cố kết dài hạn là vấn đề lớn hơn SCT tức thời.')"><span class="mkey">A</span><span>Tăng B giảm p_txtb lên lớp 2 (tốt), nhưng lại tác động lên vùng rộng hơn của lớp 3 yếu — mâu thuẫn giữa giảm ứng suất cục bộ và tăng vùng ảnh hưởng</span></div>
         <div class="mcq-opt" id="mco-a4b2-1" onclick="pickMCQ('a4b2',1,0,'❌ Sai. Tăng B không làm móng nặng hơn đáng kể so với tải trọng công trình N₀=600 kN/m.')"><span class="mkey">B</span><span>Tăng B làm móng nặng hơn, tăng p_txtb — mâu thuẫn với mục tiêu giảm áp lực</span></div>
         <div class="mcq-opt" id="mco-a4b2-2" onclick="pickMCQ('a4b2',2,0,'❌ Sai. Lệch tâm M₀ không phải vấn đề chính ở bài này (p_min > 0 trong cả 2 PA).')"><span class="mkey">C</span><span>Tăng B làm lệch tâm tăng vì M₀ cố định và B lớn hơn</span></div>
         <div class="mcq-opt" id="mco-a4b2-3" onclick="pickMCQ('a4b2',3,0,'❌ Sai. Thực sự có mâu thuẫn về cơ học khi có lớp yếu bên dưới — không phải vấn đề công thức.')"><span class="mkey">D</span><span>Không có mâu thuẫn; tăng B luôn cải thiện cả 2 điều kiện SCT</span></div>
@@ -1056,20 +1056,20 @@ svg text{font-family:'Plus Jakarta Sans',sans-serif}
     <div class="mcq-wrap">
       <div class="mcq-q"><span class="mcq-mn">c.1</span>Với lớp 3 bùn sét yếu (φ=2°, c=3 kPa) ngay dưới lớp 2 dày 1.2m, giải pháp nền móng nào là khả thi nhất?</div>
       <div class="mcq-opts">
-        <div class="mcq-opt" id="mco-a4c1-0" onclick="pickMCQ('a4c1',0,0,'❌ Sai. Tiếp tục tăng B sẽ tăng ảnh hưởng đến lớp 3 và chi phí móng tăng theo — không hiệu quả và lãng phí.')"><span class="mkey">A</span><span>Tiếp tục tăng B lên 5m để giảm p xuống dưới [P] lớp 2</span></div>
-        <div class="mcq-opt" id="mco-a4c1-1" onclick="pickMCQ('a4c1',1,0,'❌ Sai. Gia cố vữa xi măng (grouting) không hiệu quả với bùn sét yếu dày — chi phí cao, kết quả không đảm bảo.')"><span class="mkey">B</span><span>Gia cố nền bằng vữa xi măng phun áp lực vào lớp 3</span></div>
-        <div class="mcq-opt" id="mco-a4c1-2" onclick="pickMCQ('a4c1',2,1,'✓ Đúng! Móng cọc xuyên qua lớp 1, 2 và lớp 3 bùn để ngàm vào tầng đất tốt bên dưới. Đây là giải pháp tiêu chuẩn khi nền có lớp yếu. Tải trọng truyền trực tiếp qua ma sát thân cọc và sức chịu tải mũi cọc vào tầng đất cứng.')"><span class="mkey">C</span><span>Móng cọc xuyên qua lớp 3 bùn yếu, ngàm vào tầng đất tốt bên dưới</span></div>
-        <div class="mcq-opt" id="mco-a4c1-3" onclick="pickMCQ('a4c1',3,0,'❌ Sai. Đào toàn bộ lớp 3 là không thực tế về mặt kinh tế và kỹ thuật (lớp 3 vô hạn chiều sâu).')"><span class="mkey">D</span><span>Đào bỏ toàn bộ lớp 3 bùn yếu và thay bằng đất đắp</span></div>
+        <div class="mcq-opt" id="mco-a4c1-0" onclick="pickMCQ('a4c1',0,2,'❌ Sai. Tiếp tục tăng B sẽ tăng ảnh hưởng đến lớp 3 và chi phí móng tăng theo — không hiệu quả và lãng phí.')"><span class="mkey">A</span><span>Tiếp tục tăng B lên 5m để giảm p xuống dưới [P] lớp 2</span></div>
+        <div class="mcq-opt" id="mco-a4c1-1" onclick="pickMCQ('a4c1',1,2,'❌ Sai. Gia cố vữa xi măng (grouting) không hiệu quả với bùn sét yếu dày — chi phí cao, kết quả không đảm bảo.')"><span class="mkey">B</span><span>Gia cố nền bằng vữa xi măng phun áp lực vào lớp 3</span></div>
+        <div class="mcq-opt" id="mco-a4c1-2" onclick="pickMCQ('a4c1',2,2,'✓ Đúng! Móng cọc xuyên qua lớp 1, 2 và lớp 3 bùn để ngàm vào tầng đất tốt bên dưới. Đây là giải pháp tiêu chuẩn khi nền có lớp yếu. Tải trọng truyền trực tiếp qua ma sát thân cọc và sức chịu tải mũi cọc vào tầng đất cứng.')"><span class="mkey">C</span><span>Móng cọc xuyên qua lớp 3 bùn yếu, ngàm vào tầng đất tốt bên dưới</span></div>
+        <div class="mcq-opt" id="mco-a4c1-3" onclick="pickMCQ('a4c1',3,2,'❌ Sai. Đào toàn bộ lớp 3 là không thực tế về mặt kinh tế và kỹ thuật (lớp 3 vô hạn chiều sâu).')"><span class="mkey">D</span><span>Đào bỏ toàn bộ lớp 3 bùn yếu và thay bằng đất đắp</span></div>
       </div>
       <div class="mcq-exp" id="mce-a4c1"></div>
     </div>
     <div class="mcq-wrap">
       <div class="mcq-q"><span class="mcq-mn">c.2</span>Tăng B có thể không phải lúc nào cũng là giải pháp tốt. Khi nào thì tăng B không hiệu quả?</div>
       <div class="mcq-opts">
-        <div class="mcq-opt" id="mco-a4c2-0" onclick="pickMCQ('a4c2',0,0,'❌ Sai. Đất rời (cát, sỏi) không phải lý do tăng B không hiệu quả. Tăng B vẫn có tác dụng với đất rời.')"><span class="mkey">A</span><span>Khi đất là cát (đất rời) vì N<sub>c</sub>=0</span></div>
-        <div class="mcq-opt" id="mco-a4c2-1" onclick="pickMCQ('a4c2',1,0,'❌ Sai. Dù móng đơn hay băng, nguyên tắc tăng B vẫn cải thiện được cả p lẫn [P] nếu nền đồng nhất.')"><span class="mkey">B</span><span>Khi dùng móng băng thay vì móng đơn vì α₁=α₂=α₃=1.0 cố định</span></div>
-        <div class="mcq-opt" id="mco-a4c2-2" onclick="pickMCQ('a4c2',2,1,'✓ Đúng! Khi có lớp đất yếu (bùn, sét yếu) ngay dưới lớp chịu tải, tăng B không hiệu quả vì: (1) [P] của lớp yếu gần như cố định (c≈0, φ≈2° → Nγ, Nq, Nc rất nhỏ); (2) Tải truyền xuống lớp yếu không giảm được bằng cách mở rộng móng trên. Phải dùng cọc.')"><span class="mkey">C</span><span>Khi có lớp yếu ngay dưới lớp chịu tải — [P] lớp yếu cực nhỏ và cố định, không cải thiện được bằng cách tăng B</span></div>
-        <div class="mcq-opt" id="mco-a4c2-3" onclick="pickMCQ('a4c2',3,0,'❌ Sai. Moment lệch tâm có thể giảm bằng cách tăng B (hệ số 6M₀/B² giảm). Đây không phải lý do tăng B không hiệu quả.')"><span class="mkey">D</span><span>Khi có moment lệch tâm lớn, tăng B sẽ làm mất cân bằng phân bố ứng suất</span></div>
+        <div class="mcq-opt" id="mco-a4c2-0" onclick="pickMCQ('a4c2',0,2,'❌ Sai. Đất rời (cát, sỏi) không phải lý do tăng B không hiệu quả. Tăng B vẫn có tác dụng với đất rời.')"><span class="mkey">A</span><span>Khi đất là cát (đất rời) vì N<sub>c</sub>=0</span></div>
+        <div class="mcq-opt" id="mco-a4c2-1" onclick="pickMCQ('a4c2',1,2,'❌ Sai. Dù móng đơn hay băng, nguyên tắc tăng B vẫn cải thiện được cả p lẫn [P] nếu nền đồng nhất.')"><span class="mkey">B</span><span>Khi dùng móng băng thay vì móng đơn vì α₁=α₂=α₃=1.0 cố định</span></div>
+        <div class="mcq-opt" id="mco-a4c2-2" onclick="pickMCQ('a4c2',2,2,'✓ Đúng! Khi có lớp đất yếu (bùn, sét yếu) ngay dưới lớp chịu tải, tăng B không hiệu quả vì: (1) [P] của lớp yếu gần như cố định (c≈0, φ≈2° → Nγ, Nq, Nc rất nhỏ); (2) Tải truyền xuống lớp yếu không giảm được bằng cách mở rộng móng trên. Phải dùng cọc.')"><span class="mkey">C</span><span>Khi có lớp yếu ngay dưới lớp chịu tải — [P] lớp yếu cực nhỏ và cố định, không cải thiện được bằng cách tăng B</span></div>
+        <div class="mcq-opt" id="mco-a4c2-3" onclick="pickMCQ('a4c2',3,2,'❌ Sai. Moment lệch tâm có thể giảm bằng cách tăng B (hệ số 6M₀/B² giảm). Đây không phải lý do tăng B không hiệu quả.')"><span class="mkey">D</span><span>Khi có moment lệch tâm lớn, tăng B sẽ làm mất cân bằng phân bố ứng suất</span></div>
       </div>
       <div class="mcq-exp" id="mce-a4c2"></div>
     </div>
@@ -1102,7 +1102,7 @@ svg text{font-family:'Plus Jakarta Sans',sans-serif}
     <div class="sec-lbl"><i class="ti ti-math-function" style="font-size:13px"></i>Công thức sử dụng</div>
     <div class="fml-box">
       <div class="frow"><em>p<sub>txtb</sub></em> = N₀/B² + γ<sub>tb</sub>·h<sub>m</sub>&nbsp;&nbsp;(đúng tâm, móng vuông)</div>
-      <div class="frow"><em>P<sub>gh</sub></em> = ½·α₁·N<sub>γ</sub>·B·γ + α₂·N<sub>q</sub>·q + α₃·N<sub>c</sub>·c&nbsp;&nbsp;(móng đơn vuông: α₁=0.4, α₂=1, α₃=1.3)</div>
+      <div class="frow"><em>P<sub>gh</sub></em> = ½·α₁·N<sub>γ</sub>·B·γ + α₂·N<sub>q</sub>·q + α₃·N<sub>c</sub>·c&nbsp;&nbsp;(móng đơn vuông: α₁=0.8, α₂=1, α₃=1.2)</div>
       <div class="frow">q = γ·h<sub>m</sub>&nbsp;&nbsp;·&nbsp;&nbsp;<em>[P]</em> = P<sub>gh</sub>/F<sub>s</sub></div>
     </div>
 
@@ -1110,17 +1110,17 @@ svg text{font-family:'Plus Jakarta Sans',sans-serif}
     <div style="display:flex;flex-direction:column;gap:6px;margin:0 0 12px 0">
       <div class="ans-row">
         <span class="ans-label">📌 Tra bảng φ=20°: N<sub>γ</sub> =</span>
-        <input class="ans-inp" id="f-b1-Ng" type="number" step="0.01" placeholder="?" oninput="chkFill('f-b1-Ng',5.39,0.3)">
+        <input class="ans-inp" id="f-b1-Ng" type="number" step="0.01" placeholder="?" oninput="chkFill('f-b1-Ng',5.00,0.3)">
         <span class="chip" id="ck-f-b1-Ng"></span>
       </div>
       <div class="ans-row">
         <span class="ans-label">📌 N<sub>q</sub> =</span>
-        <input class="ans-inp" id="f-b1-Nq" type="number" step="0.01" placeholder="?" oninput="chkFill('f-b1-Nq',6.40,0.3)">
+        <input class="ans-inp" id="f-b1-Nq" type="number" step="0.01" placeholder="?" oninput="chkFill('f-b1-Nq',7.40,0.3)">
         <span class="chip" id="ck-f-b1-Nq"></span>
       </div>
       <div class="ans-row">
         <span class="ans-label">📌 N<sub>c</sub> =</span>
-        <input class="ans-inp" id="f-b1-Nc" type="number" step="0.01" placeholder="?" oninput="chkFill('f-b1-Nc',14.83,0.3)">
+        <input class="ans-inp" id="f-b1-Nc" type="number" step="0.01" placeholder="?" oninput="chkFill('f-b1-Nc',17.70,0.3)">
         <span class="chip" id="ck-f-b1-Nc"></span>
       </div>
       <div class="ans-row">
@@ -1133,23 +1133,23 @@ svg text{font-family:'Plus Jakarta Sans',sans-serif}
     <div class="sec-lbl"><i class="ti ti-calculator" style="font-size:13px"></i>Bước 2 — Tính [P] cho từng phương án</div>
     <div style="display:flex;flex-direction:column;gap:6px;margin:0 0 12px 0">
       <div class="ans-row">
-        <span class="ans-label">📌 P<sub>gh</sub> (PA1, B=1.8m) — Tính α₁=1−0.2×1=0.8, α₃=1.2</span>
-        <input class="ans-inp" id="f-b1-Pgh1" type="number" step="0.1" placeholder="?" oninput="chkFill('f-b1-Pgh1',595.6,10)">
+        <span class="ans-label">📌 P<sub>gh</sub> (PA1, B=1.8m) — α₁=0.8, α₃=1.2</span>
+        <input class="ans-inp" id="f-b1-Pgh1" type="number" step="0.1" placeholder="?" oninput="chkFill('f-b1-Pgh1',654.3,10)">
         <span class="ans-unit">kPa</span><span class="chip" id="ck-f-b1-Pgh1"></span>
       </div>
       <div class="ans-row">
         <span class="ans-label">📌 [P] = P<sub>gh</sub>/2.5 (PA1)</span>
-        <input class="ans-inp" id="f-b1-Rn1" type="number" step="0.1" placeholder="?" oninput="chkFill('f-b1-Rn1',238.2,3)">
+        <input class="ans-inp" id="f-b1-Rn1" type="number" step="0.1" placeholder="?" oninput="chkFill('f-b1-Rn1',261.7,3)">
         <span class="ans-unit">kPa</span><span class="chip" id="ck-f-b1-Rn1"></span>
       </div>
       <div class="ans-row">
-        <span class="ans-label">📌 P<sub>gh</sub> (PA2, B=2.5m) — α₁=1−0.2=0.8, α₃=1.2</span>
-        <input class="ans-inp" id="f-b1-Pgh2" type="number" step="0.1" placeholder="?" oninput="chkFill('f-b1-Pgh2',623.6,10)">
+        <span class="ans-label">📌 P<sub>gh</sub> (PA2, B=2.5m) — α₁=0.8, α₃=1.2</span>
+        <input class="ans-inp" id="f-b1-Pgh2" type="number" step="0.1" placeholder="?" oninput="chkFill('f-b1-Pgh2',680.2,10)">
         <span class="ans-unit">kPa</span><span class="chip" id="ck-f-b1-Pgh2"></span>
       </div>
       <div class="ans-row">
         <span class="ans-label">📌 [P] = P<sub>gh</sub>/2.5 (PA2)</span>
-        <input class="ans-inp" id="f-b1-Rn2" type="number" step="0.1" placeholder="?" oninput="chkFill('f-b1-Rn2',249.4,3)">
+        <input class="ans-inp" id="f-b1-Rn2" type="number" step="0.1" placeholder="?" oninput="chkFill('f-b1-Rn2',272.1,3)">
         <span class="ans-unit">kPa</span><span class="chip" id="ck-f-b1-Rn2"></span>
       </div>
     </div>
@@ -1172,16 +1172,16 @@ svg text{font-family:'Plus Jakarta Sans',sans-serif}
       <tr><th>PA</th><th>B (m)</th><th>p<sub>txtb</sub></th><th>[P]</th><th>p<sub>txtb</sub>≤[P]?</th><th>p/[P]</th><th>Kết luận</th></tr>
       <tr>
         <td class="lbl">PA1 B=1.8m</td><td>1.8</td>
-        <td style="color:var(--R);font-weight:700">305.5</td><td>238.2</td>
-        <td><span style="color:var(--R);font-weight:700">❌ 306&gt;238</span></td>
-        <td style="color:var(--R)">1.28 &gt; 1</td>
+        <td style="color:var(--R);font-weight:700">305.5</td><td>261.7</td>
+        <td><span style="color:var(--R);font-weight:700">❌ 306&gt;262</span></td>
+        <td style="color:var(--R)">1.17 &gt; 1</td>
         <td><b style="color:var(--R)">Không đạt KT</b></td>
       </tr>
       <tr>
         <td class="lbl">PA2 B=2.5m</td><td>2.5</td>
-        <td style="color:var(--G);font-weight:700">171.8</td><td>249.4</td>
-        <td><span style="color:var(--G);font-weight:700">✅ 172&lt;249</span></td>
-        <td style="color:var(--A)">0.69 — xem xét</td>
+        <td style="color:var(--G);font-weight:700">171.8</td><td>272.1</td>
+        <td><span style="color:var(--G);font-weight:700">✅ 172&lt;272</span></td>
+        <td style="color:var(--A)">0.63 — xem xét</td>
         <td><b style="color:var(--A)">Đạt KT · Xem KT</b></td>
       </tr>
     </table>
@@ -1191,20 +1191,20 @@ svg text{font-family:'Plus Jakarta Sans',sans-serif}
     <div class="mcq-wrap">
       <div class="mcq-q"><span class="mcq-mn">b.1</span>Theo lý thuyết, khi diện tích đáy móng B² tăng (tải đúng tâm M₀=0), điều gì xảy ra với p và [P]?</div>
       <div class="mcq-opts">
-        <div class="mcq-opt" id="mco-b1b1-0" onclick="pickMCQ('b1b1',0,0,'❌ Sai. p = N₀/B² + const → khi B² tăng, N₀/B² giảm → p giảm.')"><span class="mkey">A</span><span>p tăng vì móng lớn hơn → nền phải chịu nhiều tải hơn</span></div>
+        <div class="mcq-opt" id="mco-b1b1-0" onclick="pickMCQ('b1b1',0,1,'❌ Sai. p = N₀/B² + const → khi B² tăng, N₀/B² giảm → p giảm.')"><span class="mkey">A</span><span>p tăng vì móng lớn hơn → nền phải chịu nhiều tải hơn</span></div>
         <div class="mcq-opt" id="mco-b1b1-1" onclick="pickMCQ('b1b1',1,1,'✓ Đúng! p = N₀/B² + γ·h_m. B tăng → N₀/B² giảm → p giảm. [P] = P_gh/Fs, trong đó P_gh có thành phần ½·Nγ·B·γ tăng → [P] tăng nhẹ. Kết quả: p giảm mạnh, [P] tăng nhẹ → điều kiện p ≤ [P] dễ thỏa mãn hơn.')"><span class="mkey">B</span><span>p giảm (N₀ phân bố trên diện tích lớn hơn) và [P] tăng nhẹ (do thành phần Nγ·B tăng)</span></div>
-        <div class="mcq-opt" id="mco-b1b1-2" onclick="pickMCQ('b1b1',2,0,'❌ Sai. [P] thay đổi theo B qua thành phần Nγ·B trong công thức Terzaghi.')"><span class="mkey">C</span><span>p giảm nhưng [P] không đổi vì thông số đất (φ, c, γ) không thay đổi</span></div>
-        <div class="mcq-opt" id="mco-b1b1-3" onclick="pickMCQ('b1b1',3,0,'❌ Sai. Khi B tăng từ 1.8 → 2.5m: p giảm từ 306 → 172 kPa (giảm 44%); [P] tăng từ 238 → 249 kPa (tăng 5%). Cả hai đều thay đổi.')"><span class="mkey">D</span><span>Cả p và [P] đều không thay đổi đáng kể</span></div>
+        <div class="mcq-opt" id="mco-b1b1-2" onclick="pickMCQ('b1b1',2,1,'❌ Sai. [P] thay đổi theo B qua thành phần Nγ·B trong công thức Terzaghi.')"><span class="mkey">C</span><span>p giảm nhưng [P] không đổi vì thông số đất (φ, c, γ) không thay đổi</span></div>
+        <div class="mcq-opt" id="mco-b1b1-3" onclick="pickMCQ('b1b1',3,1,'❌ Sai. Khi B tăng từ 1.8 → 2.5m: p giảm từ 306 → 172 kPa (giảm 44%); [P] tăng từ 262 → 272 kPa (tăng 5%). Cả hai đều thay đổi.')"><span class="mkey">D</span><span>Cả p và [P] đều không thay đổi đáng kể</span></div>
       </div>
       <div class="mcq-exp" id="mce-b1b1"></div>
     </div>
     <div class="mcq-wrap">
-      <div class="mcq-q"><span class="mcq-mn">b.2</span>PA2 (B=2.5m) có p/[P] ≈ 0.69. Điều này có nghĩa gì về mặt kinh tế?</div>
+      <div class="mcq-q"><span class="mcq-mn">b.2</span>PA2 (B=2.5m) có p/[P] ≈ 0.63. Điều này có nghĩa gì về mặt kinh tế?</div>
       <div class="mcq-opts">
-        <div class="mcq-opt" id="mco-b1b2-0" onclick="pickMCQ('b1b2',0,0,'❌ Sai. p/[P]=0.69 cho thấy còn 31% SCT chưa được khai thác — có thể dùng móng nhỏ hơn.')"><span class="mkey">A</span><span>Hoàn toàn tối ưu — hệ số khai thác SCT 69% là mức lý tưởng</span></div>
-        <div class="mcq-opt" id="mco-b1b2-1" onclick="pickMCQ('b1b2',1,1,'✓ Đúng! p/[P]=0.69 nghĩa là chỉ khai thác 69% SCT của nền, còn 31% dự trữ chưa dùng đến. Về kinh tế, nên thử B nhỏ hơn (khoảng 2.0–2.2m) để p/[P] tiệm cận 0.85–0.95 — vừa đảm bảo kỹ thuật vừa tiết kiệm.')"><span class="mkey">B</span><span>Hơi lãng phí (còn 31% SCT dự trữ chưa dùng); nên thử B ≈ 2.0–2.2m để tối ưu hơn</span></div>
-        <div class="mcq-opt" id="mco-b1b2-2" onclick="pickMCQ('b1b2',2,0,'❌ Sai. Hệ số khai thác 0.69 không phải nguy hiểm — vẫn đạt kỹ thuật. Chỉ là chưa tối ưu kinh tế.')"><span class="mkey">C</span><span>Nguy hiểm — p/[P] gần 1.0 nghĩa là sắp đạt giới hạn phá hoại</span></div>
-        <div class="mcq-opt" id="mco-b1b2-3" onclick="pickMCQ('b1b2',3,0,'❌ Sai. Tiêu chí kinh tế quan trọng là p/[P] không quá nhỏ (lãng phí) và không quá lớn (không đạt KT).')"><span class="mkey">D</span><span>Hoàn toàn không có ý nghĩa — chỉ cần đạt điều kiện kỹ thuật là đủ</span></div>
+        <div class="mcq-opt" id="mco-b1b2-0" onclick="pickMCQ('b1b2',0,1,'❌ Sai. p/[P]=0.63 cho thấy còn 37% SCT chưa được khai thác — có thể dùng móng nhỏ hơn.')"><span class="mkey">A</span><span>Hoàn toàn tối ưu — hệ số khai thác SCT 63% là mức lý tưởng</span></div>
+        <div class="mcq-opt" id="mco-b1b2-1" onclick="pickMCQ('b1b2',1,1,'✓ Đúng! p/[P]=0.63 nghĩa là chỉ khai thác 63% SCT của nền, còn 37% dự trữ chưa dùng đến. Về kinh tế, nên thử B nhỏ hơn (khoảng 2.0–2.2m) để p/[P] tiệm cận 0.85–0.95 — vừa đảm bảo kỹ thuật vừa tiết kiệm.')"><span class="mkey">B</span><span>Hơi lãng phí (còn 37% SCT dự trữ chưa dùng); nên thử B ≈ 2.0–2.2m để tối ưu hơn</span></div>
+        <div class="mcq-opt" id="mco-b1b2-2" onclick="pickMCQ('b1b2',2,1,'❌ Sai. Hệ số khai thác 0.63 không phải nguy hiểm — vẫn đạt kỹ thuật. Chỉ là chưa tối ưu kinh tế.')"><span class="mkey">C</span><span>Nguy hiểm — p/[P] gần 1.0 nghĩa là sắp đạt giới hạn phá hoại</span></div>
+        <div class="mcq-opt" id="mco-b1b2-3" onclick="pickMCQ('b1b2',3,1,'❌ Sai. Tiêu chí kinh tế quan trọng là p/[P] không quá nhỏ (lãng phí) và không quá lớn (không đạt KT).')"><span class="mkey">D</span><span>Hoàn toàn không có ý nghĩa — chỉ cần đạt điều kiện kỹ thuật là đủ</span></div>
       </div>
       <div class="mcq-exp" id="mce-b1b2"></div>
     </div>
@@ -1214,20 +1214,20 @@ svg text{font-family:'Plus Jakarta Sans',sans-serif}
     <div class="mcq-wrap">
       <div class="mcq-q"><span class="mcq-mn">c.1</span>Kết luận nào đúng nhất về PA1 và PA2?</div>
       <div class="mcq-opts">
-        <div class="mcq-opt" id="mco-b1c1-0" onclick="pickMCQ('b1c1',0,0,'❌ Sai. PA1 không đạt (p>Rn). PA2 đạt nhưng hơi lãng phí.')"><span class="mkey">A</span><span>Cả hai đều đạt kỹ thuật; chọn PA1 nhỏ hơn để tiết kiệm</span></div>
-        <div class="mcq-opt" id="mco-b1c1-1" onclick="pickMCQ('b1c1',1,1,'✓ Đúng! PA1 B=1.8m: p=306 > [P]=238 → không đạt. PA2 B=2.5m: p=172 < [P]=249 → đạt nhưng p/[P]=0.69 chưa tối ưu. Kích thước B≈2.0–2.1m sẽ cho p/[P] ≈ 0.85 — cân bằng tốt hơn.')"><span class="mkey">B</span><span>PA1 không đạt KT; PA2 đạt nhưng lãng phí 31% SCT; kích thước B≈2.0–2.1m là tối ưu</span></div>
-        <div class="mcq-opt" id="mco-b1c1-2" onclick="pickMCQ('b1c1',2,0,'❌ Sai. Cả hai có kết quả rất khác nhau: PA1 không đạt, PA2 đạt.')"><span class="mkey">C</span><span>Cả hai đều không đạt kỹ thuật; cần tăng B lên 3.0m</span></div>
-        <div class="mcq-opt" id="mco-b1c1-3" onclick="pickMCQ('b1c1',3,0,'❌ Sai. PA2 hoàn toàn đạt kỹ thuật, chỉ là chưa tối ưu kinh tế.')"><span class="mkey">D</span><span>PA2 không đạt vì p/[P]=0.69 quá nhỏ, phải đạt ít nhất 0.9</span></div>
+        <div class="mcq-opt" id="mco-b1c1-0" onclick="pickMCQ('b1c1',0,1,'❌ Sai. PA1 không đạt (p>Rn). PA2 đạt nhưng hơi lãng phí.')"><span class="mkey">A</span><span>Cả hai đều đạt kỹ thuật; chọn PA1 nhỏ hơn để tiết kiệm</span></div>
+        <div class="mcq-opt" id="mco-b1c1-1" onclick="pickMCQ('b1c1',1,1,'✓ Đúng! PA1 B=1.8m: p=306 > [P]=262 → không đạt. PA2 B=2.5m: p=172 < [P]=272 → đạt nhưng p/[P]=0.63 chưa tối ưu. Kích thước B≈2.0–2.1m sẽ cho p/[P] ≈ 0.9 — cân bằng tốt hơn.')"><span class="mkey">B</span><span>PA1 không đạt KT; PA2 đạt nhưng lãng phí 37% SCT; kích thước B≈2.0–2.1m là tối ưu</span></div>
+        <div class="mcq-opt" id="mco-b1c1-2" onclick="pickMCQ('b1c1',2,1,'❌ Sai. Cả hai có kết quả rất khác nhau: PA1 không đạt, PA2 đạt.')"><span class="mkey">C</span><span>Cả hai đều không đạt kỹ thuật; cần tăng B lên 3.0m</span></div>
+        <div class="mcq-opt" id="mco-b1c1-3" onclick="pickMCQ('b1c1',3,1,'❌ Sai. PA2 hoàn toàn đạt kỹ thuật, chỉ là chưa tối ưu kinh tế.')"><span class="mkey">D</span><span>PA2 không đạt vì p/[P]=0.63 quá nhỏ, phải đạt ít nhất 0.9</span></div>
       </div>
       <div class="mcq-exp" id="mce-b1c1"></div>
     </div>
     <div class="mcq-wrap">
       <div class="mcq-q"><span class="mcq-mn">c.2</span>Khi tải hoàn toàn đúng tâm (M₀=0), yếu tố nào quan trọng nhất quyết định kích thước móng cần thiết?</div>
       <div class="mcq-opts">
-        <div class="mcq-opt" id="mco-b1c2-0" onclick="pickMCQ('b1c2',0,0,'❌ Sai. Chiều sâu h_m ảnh hưởng đến [P] qua q=γ·h_m và ảnh hưởng đến p qua γ_tb·h_m — quan trọng nhưng không quyết định duy nhất.')"><span class="mkey">A</span><span>Chiều sâu chôn móng h<sub>m</sub> — quyết định SCT của nền</span></div>
+        <div class="mcq-opt" id="mco-b1c2-0" onclick="pickMCQ('b1c2',0,1,'❌ Sai. Chiều sâu h_m ảnh hưởng đến [P] qua q=γ·h_m và ảnh hưởng đến p qua γ_tb·h_m — quan trọng nhưng không quyết định duy nhất.')"><span class="mkey">A</span><span>Chiều sâu chôn móng h<sub>m</sub> — quyết định SCT của nền</span></div>
         <div class="mcq-opt" id="mco-b1c2-1" onclick="pickMCQ('b1c2',1,1,'✓ Đúng! Khi M₀=0, điều kiện duy nhất là p_txtb = N₀/B² + const ≤ [P]. Tải trọng dọc N₀ là yếu tố chính quyết định B cần thiết: B_min ≈ √(N₀/([P]−γ·h_m)). Nền tốt hơn (φ lớn, c lớn) cho [P] lớn hơn → B có thể nhỏ hơn.')"><span class="mkey">B</span><span>Tải trọng N₀ và SCT của nền [P] — cùng nhau quyết định B tối thiểu cần thiết</span></div>
-        <div class="mcq-opt" id="mco-b1c2-2" onclick="pickMCQ('b1c2',2,0,'❌ Sai. Hệ số an toàn Fs ảnh hưởng đến [P]=Pgh/Fs nhưng không phải yếu tố chính khi M₀=0.')"><span class="mkey">C</span><span>Hệ số an toàn F<sub>s</sub> — quyết định mức độ dự trữ an toàn</span></div>
-        <div class="mcq-opt" id="mco-b1c2-3" onclick="pickMCQ('b1c2',3,0,'❌ Sai. γ_tb ảnh hưởng nhỏ đến p_txtb qua thành phần γ·h_m — không phải yếu tố quyết định.')"><span class="mkey">D</span><span>Trọng lượng riêng trung bình γ<sub>tb</sub> — vì quyết định tải trọng bản thân móng</span></div>
+        <div class="mcq-opt" id="mco-b1c2-2" onclick="pickMCQ('b1c2',2,1,'❌ Sai. Hệ số an toàn Fs ảnh hưởng đến [P]=Pgh/Fs nhưng không phải yếu tố chính khi M₀=0.')"><span class="mkey">C</span><span>Hệ số an toàn F<sub>s</sub> — quyết định mức độ dự trữ an toàn</span></div>
+        <div class="mcq-opt" id="mco-b1c2-3" onclick="pickMCQ('b1c2',3,1,'❌ Sai. γ_tb ảnh hưởng nhỏ đến p_txtb qua thành phần γ·h_m — không phải yếu tố quyết định.')"><span class="mkey">D</span><span>Trọng lượng riêng trung bình γ<sub>tb</sub> — vì quyết định tải trọng bản thân móng</span></div>
       </div>
       <div class="mcq-exp" id="mce-b1c2"></div>
     </div>
@@ -1261,17 +1261,17 @@ svg text{font-family:'Plus Jakarta Sans',sans-serif}
     <div style="display:flex;flex-direction:column;gap:6px;margin:0 0 12px 0">
       <div class="ans-row">
         <span class="ans-label">📌 N<sub>γ</sub> (φ=18°)</span>
-        <input class="ans-inp" id="f-b2-Ng" type="number" step="0.01" placeholder="?" oninput="chkFill('f-b2-Ng',3.07,0.3)">
+        <input class="ans-inp" id="f-b2-Ng" type="number" step="0.01" placeholder="?" oninput="chkFill('f-b2-Ng',4.00,0.3)">
         <span class="chip" id="ck-f-b2-Ng"></span>
       </div>
       <div class="ans-row">
         <span class="ans-label">📌 N<sub>q</sub></span>
-        <input class="ans-inp" id="f-b2-Nq" type="number" step="0.01" placeholder="?" oninput="chkFill('f-b2-Nq',5.26,0.3)">
+        <input class="ans-inp" id="f-b2-Nq" type="number" step="0.01" placeholder="?" oninput="chkFill('f-b2-Nq',6.00,0.3)">
         <span class="chip" id="ck-f-b2-Nq"></span>
       </div>
       <div class="ans-row">
         <span class="ans-label">📌 N<sub>c</sub></span>
-        <input class="ans-inp" id="f-b2-Nc" type="number" step="0.01" placeholder="?" oninput="chkFill('f-b2-Nc',13.10,0.3)">
+        <input class="ans-inp" id="f-b2-Nc" type="number" step="0.01" placeholder="?" oninput="chkFill('f-b2-Nc',15.50,0.3)">
         <span class="chip" id="ck-f-b2-Nc"></span>
       </div>
       <div class="ans-row">
@@ -1295,7 +1295,7 @@ svg text{font-family:'Plus Jakarta Sans',sans-serif}
       </div>
       <div class="ans-row">
         <span class="ans-label">📌 [P] (PA1, B=1.0m)</span>
-        <input class="ans-inp" id="f-b2-Rn1" type="number" step="0.1" placeholder="?" oninput="chkFill('f-b2-Rn1',149.6,3)">
+        <input class="ans-inp" id="f-b2-Rn1" type="number" step="0.1" placeholder="?" oninput="chkFill('f-b2-Rn1',153.6,3)">
         <span class="ans-unit">kPa</span><span class="chip" id="ck-f-b2-Rn1"></span>
       </div>
       <div class="ans-row">
@@ -1310,7 +1310,7 @@ svg text{font-family:'Plus Jakarta Sans',sans-serif}
       </div>
       <div class="ans-row">
         <span class="ans-label">📌 [P] (PA2, B=1.8m)</span>
-        <input class="ans-inp" id="f-b2-Rn2" type="number" step="0.1" placeholder="?" oninput="chkFill('f-b2-Rn2',173.3,3)">
+        <input class="ans-inp" id="f-b2-Rn2" type="number" step="0.1" placeholder="?" oninput="chkFill('f-b2-Rn2',165.1,3)">
         <span class="ans-unit">kPa</span><span class="chip" id="ck-f-b2-Rn2"></span>
       </div>
     </div>
@@ -1320,17 +1320,17 @@ svg text{font-family:'Plus Jakarta Sans',sans-serif}
       <tr>
         <td class="lbl">PA1 B=1.0m</td><td>1.0</td>
         <td style="color:var(--G)">177.0</td><td style="color:var(--R);font-weight:700">327.0</td>
-        <td>149.6</td><td>179.5</td>
-        <td><span style="color:var(--R);font-weight:700">❌ 177&gt;150</span></td>
-        <td><span style="color:var(--R);font-weight:700">❌ 327&gt;180</span></td>
+        <td>153.6</td><td>184.3</td>
+        <td><span style="color:var(--R);font-weight:700">❌ 177&gt;154</span></td>
+        <td><span style="color:var(--R);font-weight:700">❌ 327&gt;184</span></td>
         <td><b style="color:var(--R)">Không đạt</b></td>
       </tr>
       <tr>
         <td class="lbl">PA2 B=1.8m</td><td>1.8</td>
         <td style="color:var(--G)">110.3</td><td style="color:var(--G);font-weight:700">156.6</td>
-        <td>173.3</td><td>208.0</td>
+        <td>165.1</td><td>198.1</td>
         <td><span style="color:var(--G);font-weight:700">✅</span></td>
-        <td><span style="color:var(--G);font-weight:700">✅ 157&lt;208</span></td>
+        <td><span style="color:var(--G);font-weight:700">✅ 157&lt;198</span></td>
         <td><b style="color:var(--A)">Đạt · Xem KT</b></td>
       </tr>
     </table>
@@ -1338,17 +1338,17 @@ svg text{font-family:'Plus Jakarta Sans',sans-serif}
     <div class="mcq-wrap">
       <div class="mcq-q"><span class="mcq-mn">b.1</span>PA1 vi phạm cả 2 điều kiện (①và②). Nguyên nhân chính của sự không đảm bảo là gì?</div>
       <div class="mcq-opts">
-        <div class="mcq-opt" id="mco-b2b1-0" onclick="pickMCQ('b2b1',0,0,'❌ Sai. c=12, φ=18° là đất ở mức trung bình — [P]=150 kPa hơi thấp nhưng không phải cực yếu. Nguyên nhân chính là B quá nhỏ.')"><span class="mkey">A</span><span>Nền đất quá yếu (c=12, φ=18°) nên [P] rất thấp</span></div>
-        <div class="mcq-opt" id="mco-b2b1-1" onclick="pickMCQ('b2b1',1,1,'✓ Đúng! Với B=1.0m quá nhỏ: (1) p_txtb = 150+27 = 177 kPa vượt [P]=150 kPa (điều kiện ①). (2) Lệch tâm ±6×25/1.0² = ±150 kPa cực lớn → p_max = 177+150 = 327 kPa >> 1.2×150 = 180 kPa (điều kiện ②). Khi B nhỏ, cả hai vấn đề trở nên nghiêm trọng.')"><span class="mkey">B</span><span>B=1.0m quá nhỏ: vừa làm p_txtb lớn (①), vừa làm hiệu ứng lệch tâm ±6M/B² cực lớn (②)</span></div>
-        <div class="mcq-opt" id="mco-b2b1-2" onclick="pickMCQ('b2b1',2,0,'❌ Sai. M₀=25 kNm/m không lớn bất thường — khi B=1.8m (PA2) thì ±6×25/1.8² = ±46 kPa, hoàn toàn kiểm soát được.')"><span class="mkey">C</span><span>Moment M₀=25 kNm/m quá lớn gây ra lệch tâm vượt giới hạn</span></div>
-        <div class="mcq-opt" id="mco-b2b1-3" onclick="pickMCQ('b2b1',3,0,'❌ Sai. h_m=1.5m là hợp lý, không phải nguyên nhân vi phạm.')"><span class="mkey">D</span><span>Chiều sâu chôn móng h<sub>m</sub>=1.5m không đủ để tạo [P] lớn</span></div>
+        <div class="mcq-opt" id="mco-b2b1-0" onclick="pickMCQ('b2b1',0,1,'❌ Sai. c=12, φ=18° là đất ở mức trung bình — [P]=154 kPa hơi thấp nhưng không phải cực yếu. Nguyên nhân chính là B quá nhỏ.')"><span class="mkey">A</span><span>Nền đất quá yếu (c=12, φ=18°) nên [P] rất thấp</span></div>
+        <div class="mcq-opt" id="mco-b2b1-1" onclick="pickMCQ('b2b1',1,1,'✓ Đúng! Với B=1.0m quá nhỏ: (1) p_txtb = 150+27 = 177 kPa vượt [P]=154 kPa (điều kiện ①). (2) Lệch tâm ±6×25/1.0² = ±150 kPa cực lớn → p_max = 177+150 = 327 kPa >> 1.2×154 = 184 kPa (điều kiện ②). Khi B nhỏ, cả hai vấn đề trở nên nghiêm trọng.')"><span class="mkey">B</span><span>B=1.0m quá nhỏ: vừa làm p_txtb lớn (①), vừa làm hiệu ứng lệch tâm ±6M/B² cực lớn (②)</span></div>
+        <div class="mcq-opt" id="mco-b2b1-2" onclick="pickMCQ('b2b1',2,1,'❌ Sai. M₀=25 kNm/m không lớn bất thường — khi B=1.8m (PA2) thì ±6×25/1.8² = ±46 kPa, hoàn toàn kiểm soát được.')"><span class="mkey">C</span><span>Moment M₀=25 kNm/m quá lớn gây ra lệch tâm vượt giới hạn</span></div>
+        <div class="mcq-opt" id="mco-b2b1-3" onclick="pickMCQ('b2b1',3,1,'❌ Sai. h_m=1.5m là hợp lý, không phải nguyên nhân vi phạm.')"><span class="mkey">D</span><span>Chiều sâu chôn móng h<sub>m</sub>=1.5m không đủ để tạo [P] lớn</span></div>
       </div>
       <div class="mcq-exp" id="mce-b2b1"></div>
     </div>
     <div class="mcq-wrap">
-      <div class="mcq-q"><span class="mcq-mn">c.1</span>PA2 (B=1.8m) đạt kỹ thuật với p_txtb/[P] = 110/173 ≈ 0.64. Nhận xét và đề xuất:</div>
+      <div class="mcq-q"><span class="mcq-mn">c.1</span>PA2 (B=1.8m) đạt kỹ thuật với p_txtb/[P] = 110/165 ≈ 0.67. Nhận xét và đề xuất:</div>
       <div class="mcq-opts">
-        <div class="mcq-opt" id="mco-b2c1-0" onclick="pickMCQ('b2c1',0,1,'✓ Đúng! PA2 đạt kỹ thuật nhưng p/[P]=0.64 là hơi lãng phí. Thử B≈1.4m: p_txtb=150/1.4+27=134 kPa < [P]≈162 kPa ✓; p_max=134+6×25/1.96=134+76.5=210 kPa < 1.2×162=194 kPa — cần kiểm tra thêm. Khoảng B=1.5–1.6m là hợp lý nhất.')"><span class="mkey">A</span><span>PA2 đạt nhưng lãng phí 36% SCT; thử B≈1.4–1.5m để tối ưu</span></div>
+        <div class="mcq-opt" id="mco-b2c1-0" onclick="pickMCQ('b2c1',0,0,'✓ Đúng! PA2 đạt kỹ thuật nhưng p/[P]=0.67 còn dư khoảng 33%. Thử B≈1.5m: p_max=127+6×25/1.5²=194 kPa > 1.2[P]=1.2×161=193 kPa → vừa vi phạm ②. Thử B≈1.6m: p_max≈179 kPa < 1.2×162=195 kPa → đạt. Vậy B hợp lý nằm khoảng 1.6–1.8m.')"><span class="mkey">A</span><span>PA2 đạt, còn dư khoảng 33% SCT; có thể thử B≈1.6m nhưng phải kiểm lại điều kiện ②</span></div>
         <div class="mcq-opt" id="mco-b2c1-1" onclick="pickMCQ('b2c1',1,0,'❌ Sai. Chọn PA2 là đúng về kỹ thuật, nhưng có thể tối ưu hơn với kích thước nhỏ hơn một chút.')"><span class="mkey">B</span><span>Giữ nguyên PA2 B=1.8m vì đã đạt kỹ thuật, không cần điều chỉnh</span></div>
         <div class="mcq-opt" id="mco-b2c1-2" onclick="pickMCQ('b2c1',2,0,'❌ Sai. Tăng chiều sâu h_m giúp tăng [P] nhưng cũng tăng p_txtb — hiệu quả không rõ ràng và không giải quyết vấn đề lệch tâm.')"><span class="mkey">C</span><span>Tăng h<sub>m</sub> lên 2.0m để tăng [P] thêm</span></div>
         <div class="mcq-opt" id="mco-b2c1-3" onclick="pickMCQ('b2c1',3,0,'❌ Sai. Dùng móng bè khi tải rất lớn hoặc nền rất yếu — trường hợp này chưa cần thiết.')"><span class="mkey">D</span><span>Chuyển sang móng bè do lệch tâm gây khó khăn cho thiết kế</span></div>
@@ -1381,7 +1381,7 @@ svg text{font-family:'Plus Jakarta Sans',sans-serif}
       <div class="ftitle"><i class="ti ti-math-function"></i> Công thức — Nền 2 lớp, đúng tâm</div>
       <div class="frow"><em>γ<sub>tb</sub></em> = (γ₁·h₁ + γ₂·Δh) / h<sub>m</sub>&nbsp;&nbsp;·&nbsp;&nbsp;Δh = h<sub>m</sub> − h₁</div>
       <div class="frow"><em>p<sub>txtb</sub></em> = N₀/B² + γ<sub>tb</sub>·h<sub>m</sub>&nbsp;&nbsp;·&nbsp;&nbsp;q = γ₁·h₁ + γ₂·Δh</div>
-      <div class="frow"><em>P<sub>gh</sub></em> dùng thông số lớp 2 (c₂, φ₂, γ₂)&nbsp;&nbsp;·&nbsp;&nbsp;Móng vuông: α₁=1−0.2, α₂=1, α₃=1.2</div>
+      <div class="frow"><em>P<sub>gh</sub></em> dùng thông số lớp 2 (c₂, φ₂, γ₂)&nbsp;&nbsp;·&nbsp;&nbsp;Móng vuông: α₁=0.8, α₂=1, α₃=1.2</div>
     </div>
 
     <div class="sec-lbl"><i class="ti ti-calculator" style="font-size:13px"></i>Điền từng bước</div>
@@ -1393,17 +1393,17 @@ svg text{font-family:'Plus Jakarta Sans',sans-serif}
       </div>
       <div class="ans-row">
         <span class="ans-label">📌 N<sub>γ</sub> (φ₂=22°)</span>
-        <input class="ans-inp" id="f-b3-Ng" type="number" step="0.01" placeholder="?" oninput="chkFill('f-b3-Ng',7.13,0.3)">
+        <input class="ans-inp" id="f-b3-Ng" type="number" step="0.01" placeholder="?" oninput="chkFill('f-b3-Ng',6.80,0.3)">
         <span class="chip" id="ck-f-b3-Ng"></span>
       </div>
       <div class="ans-row">
         <span class="ans-label">📌 N<sub>q</sub></span>
-        <input class="ans-inp" id="f-b3-Nq" type="number" step="0.01" placeholder="?" oninput="chkFill('f-b3-Nq',7.82,0.3)">
+        <input class="ans-inp" id="f-b3-Nq" type="number" step="0.01" placeholder="?" oninput="chkFill('f-b3-Nq',9.20,0.3)">
         <span class="chip" id="ck-f-b3-Nq"></span>
       </div>
       <div class="ans-row">
         <span class="ans-label">📌 N<sub>c</sub></span>
-        <input class="ans-inp" id="f-b3-Nc" type="number" step="0.01" placeholder="?" oninput="chkFill('f-b3-Nc',16.88,0.3)">
+        <input class="ans-inp" id="f-b3-Nc" type="number" step="0.01" placeholder="?" oninput="chkFill('f-b3-Nc',20.30,0.3)">
         <span class="chip" id="ck-f-b3-Nc"></span>
       </div>
       <div class="ans-row">
@@ -1413,7 +1413,7 @@ svg text{font-family:'Plus Jakarta Sans',sans-serif}
       </div>
       <div class="ans-row">
         <span class="ans-label">📌 [P] (PA1, B=2.0m) — α₁=0.8, α₃=1.2</span>
-        <input class="ans-inp" id="f-b3-Rn1" type="number" step="0.1" placeholder="?" oninput="chkFill('f-b3-Rn1',375.3,5)">
+        <input class="ans-inp" id="f-b3-Rn1" type="number" step="0.1" placeholder="?" oninput="chkFill('f-b3-Rn1',419.5,5)">
         <span class="ans-unit">kPa</span><span class="chip" id="ck-f-b3-Rn1"></span>
       </div>
       <div class="ans-row">
@@ -1422,8 +1422,8 @@ svg text{font-family:'Plus Jakarta Sans',sans-serif}
         <span class="ans-unit">kPa</span><span class="chip" id="ck-f-b3-ptc1"></span>
       </div>
       <div class="ans-row">
-        <span class="ans-label">📌 [P] (PA2, B=2.8m) — α₁=1−0.2×2.8/2.8=0.8, α₃=1.2</span>
-        <input class="ans-inp" id="f-b3-Rn2" type="number" step="0.1" placeholder="?" oninput="chkFill('f-b3-Rn2',392.6,5)">
+        <span class="ans-label">📌 [P] (PA2, B=2.8m) — α₁=0.8, α₃=1.2</span>
+        <input class="ans-inp" id="f-b3-Rn2" type="number" step="0.1" placeholder="?" oninput="chkFill('f-b3-Rn2',436.0,5)">
         <span class="ans-unit">kPa</span><span class="chip" id="ck-f-b3-Rn2"></span>
       </div>
       <div class="ans-row">
@@ -1435,25 +1435,25 @@ svg text{font-family:'Plus Jakarta Sans',sans-serif}
 
     <table class="cmp-tbl">
       <tr><th>PA</th><th>B</th><th>p<sub>txtb</sub></th><th>[P]</th><th>p/[P]</th><th>① p≤[P]?</th><th>KL</th></tr>
-      <tr><td class="lbl">PA1 B=2.0m</td><td>2.0</td><td style="color:var(--G)">319.5</td><td>375.3</td><td style="color:var(--A)">0.85 ✓</td><td><span style="color:var(--G);font-weight:700">✅ Đạt</span></td><td><b style="color:var(--G)">Tối ưu KT</b></td></tr>
-      <tr><td class="lbl">PA2 B=2.8m</td><td>2.8</td><td style="color:var(--G)">184.8</td><td>392.6</td><td style="color:var(--A)">0.47 ⚠</td><td><span style="color:var(--G);font-weight:700">✅ Đạt</span></td><td><b style="color:var(--A)">Đạt · Lãng phí</b></td></tr>
+      <tr><td class="lbl">PA1 B=2.0m</td><td>2.0</td><td style="color:var(--G)">319.5</td><td>419.5</td><td style="color:var(--A)">0.76 ✓</td><td><span style="color:var(--G);font-weight:700">✅ Đạt</span></td><td><b style="color:var(--G)">Tối ưu KT</b></td></tr>
+      <tr><td class="lbl">PA2 B=2.8m</td><td>2.8</td><td style="color:var(--G)">184.8</td><td>436.0</td><td style="color:var(--A)">0.42 ⚠</td><td><span style="color:var(--G);font-weight:700">✅ Đạt</span></td><td><b style="color:var(--A)">Đạt · Lãng phí</b></td></tr>
     </table>
 
     <div class="mcq-wrap">
-      <div class="mcq-q"><span class="mcq-mn">b.1</span>Cả 2 PA đều đạt KT nhưng PA1 tối ưu hơn. Tại sao p/[P] của PA2 lại thấp đến 0.47?</div>
+      <div class="mcq-q"><span class="mcq-mn">b.1</span>Cả 2 PA đều đạt KT nhưng PA1 tối ưu hơn. Tại sao p/[P] của PA2 lại thấp đến 0.42?</div>
       <div class="mcq-opts">
-        <div class="mcq-opt" id="mco-b3b1-0" onclick="pickMCQ('b3b1',0,0,'❌ Sai. Đất lớp 2 không tốt hơn ở PA2 — thông số c₂, φ₂ như nhau ở cả 2 PA.')"><span class="mkey">A</span><span>Vì lớp 2 ở PA2 tốt hơn (tính ra [P] lớn hơn nhiều)</span></div>
-        <div class="mcq-opt" id="mco-b3b1-1" onclick="pickMCQ('b3b1',1,1,'✓ Đúng! Khi B tăng từ 2.0 → 2.8m: p = N₀/B² giảm mạnh (1100/4=275 → 1100/7.84=140); [P] tăng nhẹ (375 → 393). Kết quả p/[P] giảm từ 0.85 → 0.47. Móng quá rộng so với tải trọng gây lãng phí vật liệu.')"><span class="mkey">B</span><span>B tăng mạnh (2.0→2.8m) làm p giảm nhanh theo N₀/B², trong khi [P] tăng chậm → p/[P] giảm mạnh</span></div>
-        <div class="mcq-opt" id="mco-b3b1-2" onclick="pickMCQ('b3b1',2,0,'❌ Sai. Cả 2 PA có h_m=2.5m như nhau → γ_tb và q hoàn toàn giống nhau.')"><span class="mkey">C</span><span>Vì PA2 có γ<sub>tb</sub> lớn hơn làm tăng [P]</span></div>
-        <div class="mcq-opt" id="mco-b3b1-3" onclick="pickMCQ('b3b1',3,0,'❌ Sai. N₀=1100 kN là cố định không thay đổi theo PA.')"><span class="mkey">D</span><span>Vì N₀ của PA2 nhỏ hơn do phân bổ ra diện tích lớn hơn</span></div>
+        <div class="mcq-opt" id="mco-b3b1-0" onclick="pickMCQ('b3b1',0,1,'❌ Sai. Đất lớp 2 không tốt hơn ở PA2 — thông số c₂, φ₂ như nhau ở cả 2 PA.')"><span class="mkey">A</span><span>Vì lớp 2 ở PA2 tốt hơn (tính ra [P] lớn hơn nhiều)</span></div>
+        <div class="mcq-opt" id="mco-b3b1-1" onclick="pickMCQ('b3b1',1,1,'✓ Đúng! Khi B tăng từ 2.0 → 2.8m: p = N₀/B² giảm mạnh (1100/4=275 → 1100/7.84=140); [P] tăng nhẹ (419 → 436). Kết quả p/[P] giảm từ 0.76 → 0.42. Móng quá rộng so với tải trọng gây lãng phí vật liệu.')"><span class="mkey">B</span><span>B tăng mạnh (2.0→2.8m) làm p giảm nhanh theo N₀/B², trong khi [P] tăng chậm → p/[P] giảm mạnh</span></div>
+        <div class="mcq-opt" id="mco-b3b1-2" onclick="pickMCQ('b3b1',2,1,'❌ Sai. Cả 2 PA có h_m=2.5m như nhau → γ_tb và q hoàn toàn giống nhau.')"><span class="mkey">C</span><span>Vì PA2 có γ<sub>tb</sub> lớn hơn làm tăng [P]</span></div>
+        <div class="mcq-opt" id="mco-b3b1-3" onclick="pickMCQ('b3b1',3,1,'❌ Sai. N₀=1100 kN là cố định không thay đổi theo PA.')"><span class="mkey">D</span><span>Vì N₀ của PA2 nhỏ hơn do phân bổ ra diện tích lớn hơn</span></div>
       </div>
       <div class="mcq-exp" id="mce-b3b1"></div>
     </div>
     <div class="mcq-wrap">
       <div class="mcq-q"><span class="mcq-mn">c.1</span>Kết luận: Phương án nào được chọn và lý do?</div>
       <div class="mcq-opts">
-        <div class="mcq-opt" id="mco-b3c1-0" onclick="pickMCQ('b3c1',0,1,'✓ Đúng! PA1 B=2.0m: p/[P]=0.85 — hệ số khai thác tốt, cân bằng giữa an toàn (85% SCT đã dùng) và kinh tế. PA2 B=2.8m: p/[P]=0.47 — lãng phí 53% SCT, tốn thêm vật liệu bê tông và cốt thép móng không cần thiết.')"><span class="mkey">A</span><span>Chọn PA1 (B=2.0m) vì p/[P]=0.85 — khai thác SCT tốt hơn, tiết kiệm vật liệu hơn PA2</span></div>
-        <div class="mcq-opt" id="mco-b3c1-1" onclick="pickMCQ('b3c1',1,0,'❌ Sai. PA2 đạt kỹ thuật nhưng lãng phí nghiêm trọng (53% SCT chưa khai thác).')"><span class="mkey">B</span><span>Chọn PA2 (B=2.8m) vì an toàn hơn (p/[P] nhỏ hơn)</span></div>
+        <div class="mcq-opt" id="mco-b3c1-0" onclick="pickMCQ('b3c1',0,0,'✓ Đúng! PA1 B=2.0m: p/[P]=0.76 — hệ số khai thác tốt, cân bằng giữa an toàn (76% SCT đã dùng) và kinh tế. PA2 B=2.8m: p/[P]=0.42 — lãng phí 58% SCT, tốn thêm vật liệu bê tông và cốt thép móng không cần thiết.')"><span class="mkey">A</span><span>Chọn PA1 (B=2.0m) vì p/[P]=0.76 — khai thác SCT tốt hơn, tiết kiệm vật liệu hơn PA2</span></div>
+        <div class="mcq-opt" id="mco-b3c1-1" onclick="pickMCQ('b3c1',1,0,'❌ Sai. PA2 đạt kỹ thuật nhưng lãng phí nghiêm trọng (58% SCT chưa khai thác).')"><span class="mkey">B</span><span>Chọn PA2 (B=2.8m) vì an toàn hơn (p/[P] nhỏ hơn)</span></div>
         <div class="mcq-opt" id="mco-b3c1-2" onclick="pickMCQ('b3c1',2,0,'❌ Sai. Cả hai PA đều đạt kỹ thuật; chỉ là PA1 tối ưu hơn về kinh tế.')"><span class="mkey">C</span><span>Cả hai không đạt, cần dùng cọc</span></div>
         <div class="mcq-opt" id="mco-b3c1-3" onclick="pickMCQ('b3c1',3,0,'❌ Sai. Lớp 1 yếu (h₁=2.0m) nên không đặt móng ở đó. Đặt vào lớp 2 (h_m=2.5m) là đúng.')"><span class="mkey">D</span><span>Thay đổi h<sub>m</sub> để đặt móng vào lớp 1 và giảm kích thước</span></div>
       </div>
@@ -1495,13 +1495,13 @@ svg text{font-family:'Plus Jakarta Sans',sans-serif}
       </div>
       <div class="ans-row">
         <span class="ans-label">📌 N<sub>γ</sub> (φ₂=22°)</span>
-        <input class="ans-inp" id="f-b4-Ng" type="number" step="0.01" placeholder="?" oninput="chkFill('f-b4-Ng',7.13,0.3)">
+        <input class="ans-inp" id="f-b4-Ng" type="number" step="0.01" placeholder="?" oninput="chkFill('f-b4-Ng',6.80,0.3)">
         <span class="chip" id="ck-f-b4-Ng"></span>
       </div>
       <div class="ans-row">
         <span class="ans-label">📌 N<sub>q</sub>, N<sub>c</sub> tra bảng φ=22°</span>
-        <input class="ans-inp" id="f-b4-Nq" type="number" step="0.01" placeholder="N_q?" oninput="chkFill('f-b4-Nq',7.82,0.3)">
-        <input class="ans-inp" id="f-b4-Nc" type="number" step="0.01" placeholder="N_c?" oninput="chkFill('f-b4-Nc',16.88,0.3)">
+        <input class="ans-inp" id="f-b4-Nq" type="number" step="0.01" placeholder="N_q?" oninput="chkFill('f-b4-Nq',9.20,0.3)">
+        <input class="ans-inp" id="f-b4-Nc" type="number" step="0.01" placeholder="N_c?" oninput="chkFill('f-b4-Nc',20.30,0.3)">
         <span class="chip" id="ck-f-b4-Nq"></span><span class="chip" id="ck-f-b4-Nc"></span>
       </div>
       <div class="ans-row">
@@ -1511,7 +1511,7 @@ svg text{font-family:'Plus Jakarta Sans',sans-serif}
       </div>
       <div class="ans-row">
         <span class="ans-label">📌 [P] (PA1, B=1.0m) — băng α=1.0</span>
-        <input class="ans-inp" id="f-b4-Rn1" type="number" step="0.1" placeholder="?" oninput="chkFill('f-b4-Rn1',354.6,5)">
+        <input class="ans-inp" id="f-b4-Rn1" type="number" step="0.1" placeholder="?" oninput="chkFill('f-b4-Rn1',383.6,5)">
         <span class="ans-unit">kPa</span><span class="chip" id="ck-f-b4-Rn1"></span>
       </div>
       <div class="ans-row">
@@ -1522,7 +1522,7 @@ svg text{font-family:'Plus Jakarta Sans',sans-serif}
       </div>
       <div class="ans-row">
         <span class="ans-label">📌 [P] (PA2, B=1.6m) — băng α=1.0</span>
-        <input class="ans-inp" id="f-b4-Rn2" type="number" step="0.1" placeholder="?" oninput="chkFill('f-b4-Rn2',387.8,5)">
+        <input class="ans-inp" id="f-b4-Rn2" type="number" step="0.1" placeholder="?" oninput="chkFill('f-b4-Rn2',399.5,5)">
         <span class="ans-unit">kPa</span><span class="chip" id="ck-f-b4-Rn2"></span>
       </div>
       <div class="ans-row">
@@ -1535,29 +1535,29 @@ svg text{font-family:'Plus Jakarta Sans',sans-serif}
 
     <table class="cmp-tbl">
       <tr><th>PA</th><th>B</th><th>p<sub>txtb</sub></th><th>p<sub>max</sub></th><th>[P]</th><th>1.2[P]</th><th>①</th><th>②</th><th>KL</th></tr>
-      <tr><td class="lbl">PA1 B=1.0m</td><td>1.0</td><td>235.3</td><td style="color:var(--G);font-weight:700">415.3</td><td>354.6</td><td>425.5</td>
-        <td><span style="color:var(--G);font-weight:700">✅</span></td><td><span style="color:var(--G);font-weight:700">✅ 415&lt;426</span></td><td><b style="color:var(--G)">Đạt · Tối ưu</b></td></tr>
-      <tr><td class="lbl">PA2 B=1.6m</td><td>1.6</td><td>160.3</td><td style="color:var(--G);font-weight:700">230.6</td><td>387.8</td><td>465.4</td>
-        <td><span style="color:var(--G);font-weight:700">✅</span></td><td><span style="color:var(--G);font-weight:700">✅</span></td><td><b style="color:var(--A)">Đạt · Lãng phí</b></td></tr>
+      <tr><td class="lbl">PA1 B=1.0m</td><td>1.0</td><td>235.3</td><td style="color:var(--G);font-weight:700">415.3</td><td>383.6</td><td>460.3</td>
+        <td><span style="color:var(--G);font-weight:700">✅</span></td><td><span style="color:var(--G);font-weight:700">✅ 415&lt;460</span></td><td><b style="color:var(--G)">Đạt · Tối ưu</b></td></tr>
+      <tr><td class="lbl">PA2 B=1.6m</td><td>1.6</td><td>160.3</td><td style="color:var(--G);font-weight:700">230.6</td><td>399.5</td><td>479.4</td>
+        <td><span style="color:var(--G);font-weight:700">✅</span></td><td><span style="color:var(--G);font-weight:700">✅ 231&lt;479</span></td><td><b style="color:var(--A)">Đạt · Lãng phí</b></td></tr>
     </table>
 
     <div class="mcq-wrap">
-      <div class="mcq-q"><span class="mcq-mn">b.1</span>PA1 (B=1.0m) đạt cả 2 điều kiện với p_txtb/[P]=0.66 và p_max/1.2[P]=0.98 (sát ngưỡng). Điều này cho thấy điều kiện nào là "giới hạn tới hạn" ở bài này?</div>
+      <div class="mcq-q"><span class="mcq-mn">b.1</span>PA1 (B=1.0m) đạt cả 2 điều kiện với p_txtb/[P]=0.61 và p_max/1.2[P]=0.90 (dự trữ chỉ 10%). Điều kiện nào là “tới hạn” ở bài này?</div>
       <div class="mcq-opts">
-        <div class="mcq-opt" id="mco-b4b1-0" onclick="pickMCQ('b4b1',0,0,'❌ Sai. Điều kiện ① (p_txtb≤[P]) = 235/355 = 0.66 — còn dư 34%, không phải tới hạn.')"><span class="mkey">A</span><span>Điều kiện ① (p<sub>txtb</sub> ≤ [P]) là tới hạn vì gần đạt giới hạn</span></div>
-        <div class="mcq-opt" id="mco-b4b1-1" onclick="pickMCQ('b4b1',1,1,'✓ Đúng! Điều kiện ② (p_max ≤ 1.2[P]) = 415/425.5 = 0.975 — chỉ còn 2.5% dự trữ. Đây là điều kiện "quyết định" (governing condition) trong bài toán lệch tâm. Nếu B giảm nhỏ hơn một chút, p_max sẽ vượt ngưỡng.')"><span class="mkey">B</span><span>Điều kiện ② (p<sub>max</sub> ≤ 1.2[P]) là tới hạn — p_max/1.2[P]=0.975, chỉ còn 2.5% dự trữ</span></div>
-        <div class="mcq-opt" id="mco-b4b1-2" onclick="pickMCQ('b4b1',2,0,'❌ Sai. Cả 2 điều kiện đều được kiểm tra; điều kiện ② mới là tới hạn ở bài này.')"><span class="mkey">C</span><span>Cả 2 điều kiện đều tới hạn như nhau</span></div>
-        <div class="mcq-opt" id="mco-b4b1-3" onclick="pickMCQ('b4b1',3,0,'❌ Sai. Trong tính toán SCT móng nông, không có điều kiện nào về moment đứng độc lập.')"><span class="mkey">D</span><span>Điều kiện về moment (M₀ ≤ [M]) mới là tới hạn</span></div>
+        <div class="mcq-opt" id="mco-b4b1-0" onclick="pickMCQ('b4b1',0,1,'❌ Sai. Điều kiện ① (p_txtb≤[P]) = 235/384 = 0.61 — còn dư 39%, không phải tới hạn.')"><span class="mkey">A</span><span>Điều kiện ① (p<sub>txtb</sub> ≤ [P]) là tới hạn vì gần đạt giới hạn</span></div>
+        <div class="mcq-opt" id="mco-b4b1-1" onclick="pickMCQ('b4b1',1,1,'✓ Đúng! Điều kiện ② (p_max ≤ 1.2[P]) = 415/460 = 0.90 — chỉ còn 10% dự trữ. Lệch tâm ±6M₀/B² = ±180 kPa rất lớn khi B=1.0m. Đây là điều kiện “quyết định” (governing condition) trong bài toán lệch tâm. Nếu B giảm nhỏ hơn một chút, p_max sẽ vượt ngưỡng.')"><span class="mkey">B</span><span>Điều kiện ② (p<sub>max</sub> ≤ 1.2[P]) là tới hạn — p_max/1.2[P]=0.90, chỉ còn 10% dự trữ</span></div>
+        <div class="mcq-opt" id="mco-b4b1-2" onclick="pickMCQ('b4b1',2,1,'❌ Sai. Cả 2 điều kiện đều được kiểm tra; điều kiện ② mới là tới hạn ở bài này.')"><span class="mkey">C</span><span>Cả 2 điều kiện đều tới hạn như nhau</span></div>
+        <div class="mcq-opt" id="mco-b4b1-3" onclick="pickMCQ('b4b1',3,1,'❌ Sai. Trong tính toán SCT móng nông, không có điều kiện nào về moment đứng độc lập.')"><span class="mkey">D</span><span>Điều kiện về moment (M₀ ≤ [M]) mới là tới hạn</span></div>
       </div>
       <div class="mcq-exp" id="mce-b4b1"></div>
     </div>
     <div class="mcq-wrap">
       <div class="mcq-q"><span class="mcq-mn">c.1</span>Kết luận và đề xuất PA tối ưu?</div>
       <div class="mcq-opts">
-        <div class="mcq-opt" id="mco-b4c1-0" onclick="pickMCQ('b4c1',0,1,'✓ Đúng! PA1 B=1.0m: p_max/1.2[P]=0.975 — gần ngưỡng (an toàn nhưng cần chú ý thi công chính xác B). p_txtb/[P]=0.66. Về kinh tế: PA1 nhỏ hơn PA2 → ít vật liệu hơn. PA2 B=1.6m: p_max/1.2[P]=0.50 — quá thừa. Kết luận: chọn PA1, lưu ý kiểm soát chất lượng thi công.')"><span class="mkey">A</span><span>Chọn PA1 (B=1.0m) — kinh tế hơn, đạt KT với p_max sát ngưỡng (cần kiểm soát thi công tốt)</span></div>
-        <div class="mcq-opt" id="mco-b4c1-1" onclick="pickMCQ('b4c1',1,0,'❌ Sai. PA2 đạt kỹ thuật nhưng lãng phí quá nhiều (p_max/1.2[P]=0.50 → còn 50% dự trữ chưa dùng).')"><span class="mkey">B</span><span>Chọn PA2 (B=1.6m) — an toàn hơn với nhiều dự trữ</span></div>
+        <div class="mcq-opt" id="mco-b4c1-0" onclick="pickMCQ('b4c1',0,0,'✓ Đúng! PA1 B=1.0m: p_max/1.2[P]=0.90 — dự trữ 10% (an toàn nhưng cần kiểm soát thi công chính xác B). p_txtb/[P]=0.61. Về kinh tế: PA1 nhỏ hơn PA2 → ít vật liệu hơn. PA2 B=1.6m: p_max/1.2[P]=0.48 — quá thừa. Kết luận: chọn PA1, lưu ý kiểm soát chất lượng thi công.')"><span class="mkey">A</span><span>Chọn PA1 (B=1.0m) — kinh tế hơn, đạt KT với p_max sát ngưỡng (cần kiểm soát thi công tốt)</span></div>
+        <div class="mcq-opt" id="mco-b4c1-1" onclick="pickMCQ('b4c1',1,0,'❌ Sai. PA2 đạt kỹ thuật nhưng lãng phí (p_max/1.2[P]=0.48 → còn 52% dự trữ chưa dùng).')"><span class="mkey">B</span><span>Chọn PA2 (B=1.6m) — an toàn hơn với nhiều dự trữ</span></div>
         <div class="mcq-opt" id="mco-b4c1-2" onclick="pickMCQ('b4c1',2,0,'❌ Sai. Cả 2 đều đạt kỹ thuật — không cần cọc.')"><span class="mkey">C</span><span>Không PA nào tối ưu; chuyển sang cọc</span></div>
-        <div class="mcq-opt" id="mco-b4c1-3" onclick="pickMCQ('b4c1',3,0,'❌ Sai. PA1 B=1.0m đạt cả 2 điều kiện. Không cần tăng lên 1.2m.')"><span class="mkey">D</span><span>Thử B=1.2m làm PA trung gian</span></div>
+        <div class="mcq-opt" id="mco-b4c1-3" onclick="pickMCQ('b4c1',3,0,'❌ Sai. PA1 B=1.0m đã đạt cả 2 điều kiện. Không cần tăng lên 1.2m.')"><span class="mkey">D</span><span>Thử B=1.2m làm PA trung gian</span></div>
       </div>
       <div class="mcq-exp" id="mce-b4c1"></div>
     </div>
@@ -1602,12 +1602,12 @@ svg text{font-family:'Plus Jakarta Sans',sans-serif}
     <div style="display:flex;flex-direction:column;gap:6px;margin:0 0 12px 0">
       <div class="ans-row">
         <span class="ans-label">📌 [P] (PA1, B=1.2m)</span>
-        <input class="ans-inp" id="f-c1-Rn1" type="number" step="0.1" placeholder="?" oninput="chkFill('f-c1-Rn1',127.4,3)">
+        <input class="ans-inp" id="f-c1-Rn1" type="number" step="0.1" placeholder="?" oninput="chkFill('f-c1-Rn1',139.3,3)">
         <span class="ans-unit">kPa</span><span class="chip" id="ck-f-c1-Rn1"></span>
       </div>
       <div class="ans-row">
         <span class="ans-label">📌 [P] (PA2, B=1.5m)</span>
-        <input class="ans-inp" id="f-c1-Rn2" type="number" step="0.1" placeholder="?" oninput="chkFill('f-c1-Rn2',130.9,3)">
+        <input class="ans-inp" id="f-c1-Rn2" type="number" step="0.1" placeholder="?" oninput="chkFill('f-c1-Rn2',142.8,3)">
         <span class="ans-unit">kPa</span><span class="chip" id="ck-f-c1-Rn2"></span>
       </div>
     </div>
@@ -1615,17 +1615,17 @@ svg text{font-family:'Plus Jakarta Sans',sans-serif}
     <div class="mcq-wrap">
       <div class="mcq-q"><span class="mcq-mn">b.1</span>Tại sao cả PA1 và PA2 đều không đạt kỹ thuật dù B đã tăng lên?</div>
       <div class="mcq-opts">
-        <div class="mcq-opt" id="mco-c1b1-0" onclick="pickMCQ('c1b1',0,0,'❌ Sai. Nền cát pha φ=18°, c=10 kPa là trung bình — [P]≈128–131 kPa là thấp nhưng nguyên nhân chính là N₀/B² quá lớn.')"><span class="mkey">A</span><span>Nền đất cát pha quá yếu nên [P] rất thấp</span></div>
-        <div class="mcq-opt" id="mco-c1b1-1" onclick="pickMCQ('c1b1',1,1,'✓ Đúng! Với N₀=600 kN và h_m=1.2m nhỏ: p_txtb = 600/B² + 17.8×1.2 = 600/B² + 21.4. Khi B=1.2m: 600/1.44 = 417 kPa >> [P]=127. Khi B=1.5m: 600/2.25 = 267 >> 131. Cần B ≥ 2.2–2.5m mới đạt. Lý do: N₀ lớn + h_m nhỏ (q nhỏ → [P] nhỏ).')"><span class="mkey">B</span><span>N₀=600 kN lớn + h_m=1.2m nhỏ làm [P] thấp (q nhỏ) và p rất lớn (N₀/B²); cả 2 kích thước đều quá nhỏ</span></div>
-        <div class="mcq-opt" id="mco-c1b1-2" onclick="pickMCQ('c1b1',2,0,'❌ Sai. Đây là tải đúng tâm M₀=0, không có ảnh hưởng lệch tâm.')"><span class="mkey">C</span><span>Vì có lệch tâm M₀ làm p_max vượt giới hạn</span></div>
-        <div class="mcq-opt" id="mco-c1b1-3" onclick="pickMCQ('c1b1',3,0,'❌ Sai. Tăng B từ 1.2 → 1.5m giúp giảm p nhưng [P] thay đổi rất ít → vẫn không đủ.')"><span class="mkey">D</span><span>Vì [P] giảm khi B tăng, tình trạng ngày càng tệ hơn</span></div>
+        <div class="mcq-opt" id="mco-c1b1-0" onclick="pickMCQ('c1b1',0,1,'❌ Sai. Nền cát pha φ=18°, c=10 kPa là trung bình — [P]≈139–143 kPa là thấp nhưng nguyên nhân chính là N₀/B² quá lớn.')"><span class="mkey">A</span><span>Nền đất cát pha quá yếu nên [P] rất thấp</span></div>
+        <div class="mcq-opt" id="mco-c1b1-1" onclick="pickMCQ('c1b1',1,1,'✓ Đúng! Với N₀=600 kN và h_m=1.2m nhỏ: p_txtb = 600/B² + 17.8×1.2 = 600/B² + 21.4. Khi B=1.2m: 600/1.44 = 417 kPa >> [P]=139. Khi B=1.5m: 600/2.25 = 267 >> 143. Cần B ≈ 2.2–2.5m mới đạt. Lý do: N₀ lớn + h_m nhỏ (q nhỏ → [P] nhỏ).')"><span class="mkey">B</span><span>N₀=600 kN lớn + h_m=1.2m nhỏ làm [P] thấp (q nhỏ) và p rất lớn (N₀/B²); cả 2 kích thước đều quá nhỏ</span></div>
+        <div class="mcq-opt" id="mco-c1b1-2" onclick="pickMCQ('c1b1',2,1,'❌ Sai. Đây là tải đúng tâm M₀=0, không có ảnh hưởng lệch tâm.')"><span class="mkey">C</span><span>Vì có lệch tâm M₀ làm p_max vượt giới hạn</span></div>
+        <div class="mcq-opt" id="mco-c1b1-3" onclick="pickMCQ('c1b1',3,1,'❌ Sai. Tăng B từ 1.2 → 1.5m giúp giảm p nhưng [P] thay đổi rất ít → vẫn không đủ.')"><span class="mkey">D</span><span>Vì [P] giảm khi B tăng, tình trạng ngày càng tệ hơn</span></div>
       </div>
       <div class="mcq-exp" id="mce-c1b1"></div>
     </div>
     <div class="mcq-wrap">
       <div class="mcq-q"><span class="mcq-mn">c.1</span>Cả 2 PA không đạt. Giải pháp nào hợp lý nhất?</div>
       <div class="mcq-opts">
-        <div class="mcq-opt" id="mco-c1c1-0" onclick="pickMCQ('c1c1',0,1,'✓ Đúng! Cần tăng B đến ≈2.0–2.2m. Ước tính: B=2.0m → p = 600/4+21.4 = 171.4 kPa; [P] = (1/2.5)×[0.8×3.07×2.0×17.8 + 5.26×21.4 + 1.2×13.10×10] = (1/2.5)×[87.6+112.6+157.2] = 142.6 kPa. Còn chưa đủ. B=2.5m: p=117 kPa, [P]≈150 kPa → đạt!')"><span class="mkey">A</span><span>Tăng B đến khoảng 2.0–2.5m để p giảm xuống dưới [P]</span></div>
+        <div class="mcq-opt" id="mco-c1c1-0" onclick="pickMCQ('c1c1',0,0,'✓ Đúng! Cần tăng B đến ≈2.2–2.5m. Ước tính: B=2.0m → p = 600/4+21.4 = 171.4 kPa; [P] = (1/2.5)×[½×0.8×4.0×2.0×17.8 + 6.0×21.4 + 1.2×15.5×10] = (1/2.5)×[57.0+128.4+186.0] = 148.6 kPa. Còn chưa đủ. B=2.5m: p=117 kPa, [P]≈154 kPa → đạt!')"><span class="mkey">A</span><span>Tăng B đến khoảng 2.2–2.5m để p giảm xuống dưới [P]</span></div>
         <div class="mcq-opt" id="mco-c1c1-1" onclick="pickMCQ('c1c1',1,0,'❌ Sai. Giảm N₀ đòi hỏi thay đổi thiết kế kết cấu bên trên — không thực tế trong bài toán cho trước.')"><span class="mkey">B</span><span>Giảm tải N₀ bằng cách thay đổi vật liệu kết cấu</span></div>
         <div class="mcq-opt" id="mco-c1c1-2" onclick="pickMCQ('c1c1',2,0,'❌ Sai. Tăng h_m từ 1.2 → 1.5m làm tăng q → tăng [P], đồng thời tăng γ_tb·h_m → tăng p. Hiệu quả chưa chắc đã đủ.')"><span class="mkey">C</span><span>Tăng chiều sâu h<sub>m</sub> để tăng [P]</span></div>
         <div class="mcq-opt" id="mco-c1c1-3" onclick="pickMCQ('c1c1',3,0,'❌ Sai. Nền cát pha φ=18° không phải quá yếu — chỉ cần B đủ lớn là đạt. Không nhất thiết phải dùng cọc.')"><span class="mkey">D</span><span>Dùng cọc vì nền cát pha không đủ SCT</span></div>
@@ -1661,7 +1661,7 @@ svg text{font-family:'Plus Jakarta Sans',sans-serif}
       </div>
       <div class="ans-row">
         <span class="ans-label">📌 [P] (PA1, B=1.0m)</span>
-        <input class="ans-inp" id="f-c2-Rn1" type="number" step="0.1" placeholder="?" oninput="chkFill('f-c2-Rn1',311.9,4)">
+        <input class="ans-inp" id="f-c2-Rn1" type="number" step="0.1" placeholder="?" oninput="chkFill('f-c2-Rn1',333.7,4)">
         <span class="ans-unit">kPa</span><span class="chip" id="ck-f-c2-Rn1"></span>
       </div>
       <div class="ans-row">
@@ -1671,7 +1671,7 @@ svg text{font-family:'Plus Jakarta Sans',sans-serif}
       </div>
       <div class="ans-row">
         <span class="ans-label">📌 [P] (PA2, B=1.6m)</span>
-        <input class="ans-inp" id="f-c2-Rn2" type="number" step="0.1" placeholder="?" oninput="chkFill('f-c2-Rn2',344.3,4)">
+        <input class="ans-inp" id="f-c2-Rn2" type="number" step="0.1" placeholder="?" oninput="chkFill('f-c2-Rn2',349.2,4)">
         <span class="ans-unit">kPa</span><span class="chip" id="ck-f-c2-Rn2"></span>
       </div>
     </div>
@@ -1679,20 +1679,20 @@ svg text{font-family:'Plus Jakarta Sans',sans-serif}
     <div class="mcq-wrap">
       <div class="mcq-q"><span class="mcq-mn">b.1</span>Cả 2 PA đều đạt kỹ thuật với hệ số khai thác thấp. Tại sao [P] của nền này lại rất cao?</div>
       <div class="mcq-opts">
-        <div class="mcq-opt" id="mco-c2b1-0" onclick="pickMCQ('c2b1',0,0,'❌ Sai. h_m=1.5m là bình thường. Nguyên nhân [P] cao là do thông số đất tốt (φ=22°, c=25 kPa).')"><span class="mkey">A</span><span>Vì h<sub>m</sub>=1.5m lớn nên q lớn → [P] lớn</span></div>
-        <div class="mcq-opt" id="mco-c2b1-1" onclick="pickMCQ('c2b1',1,1,'✓ Đúng! Sét nửa cứng φ=22°, c=25 kPa là nền tốt. N_c=16.88, N_q=7.82, N_γ=7.13. Thành phần N_c·c = 16.88×25 = 422 kPa chiếm phần lớn trong P_gh → [P] ≈ 312–344 kPa rất cao. Tải N₀=100 kN/m nhỏ → p chỉ 91–128 kPa → cả 2 PA đều đạt dễ dàng.')"><span class="mkey">B</span><span>Nền sét nửa cứng (c=25 kPa, φ=22°) tốt → P_gh lớn, nhất là thành phần N_c·c chiếm ưu thế</span></div>
-        <div class="mcq-opt" id="mco-c2b1-2" onclick="pickMCQ('c2b1',2,0,'❌ Sai. γ=19 kN/m³ là bình thường. Nguyên nhân chính là c=25 kPa và φ=22° tốt.')"><span class="mkey">C</span><span>Vì γ=19 kN/m³ lớn hơn các loại đất khác nên trọng lượng riêng đóng góp nhiều vào [P]</span></div>
-        <div class="mcq-opt" id="mco-c2b1-3" onclick="pickMCQ('c2b1',3,0,'❌ Sai. Nền tốt thì [P] lớn, nhưng cần kiểm tra cụ thể từng trường hợp.')"><span class="mkey">D</span><span>Vì F_s=2.5 nhỏ nên [P]=P_gh/2.5 lớn hơn khi dùng F_s=3.0</span></div>
+        <div class="mcq-opt" id="mco-c2b1-0" onclick="pickMCQ('c2b1',0,1,'❌ Sai. h_m=1.5m là bình thường. Nguyên nhân [P] cao là do thông số đất tốt (φ=22°, c=25 kPa).')"><span class="mkey">A</span><span>Vì h<sub>m</sub>=1.5m lớn nên q lớn → [P] lớn</span></div>
+        <div class="mcq-opt" id="mco-c2b1-1" onclick="pickMCQ('c2b1',1,1,'✓ Đúng! Sét nửa cứng φ=22°, c=25 kPa là nền tốt. N_c=20.30, N_q=9.20, N_γ=6.80. Thành phần N_c·c = 20.30×25 = 508 kPa chiếm phần lớn trong P_gh → [P] ≈ 334–349 kPa rất cao. Tải N₀=100 kN/m nhỏ → p chỉ 91–128 kPa → cả 2 PA đều đạt dễ dàng.')"><span class="mkey">B</span><span>Nền sét nửa cứng (c=25 kPa, φ=22°) tốt → P_gh lớn, nhất là thành phần N_c·c chiếm ưu thế</span></div>
+        <div class="mcq-opt" id="mco-c2b1-2" onclick="pickMCQ('c2b1',2,1,'❌ Sai. γ=19 kN/m³ là bình thường. Nguyên nhân chính là c=25 kPa và φ=22° tốt.')"><span class="mkey">C</span><span>Vì γ=19 kN/m³ lớn hơn các loại đất khác nên trọng lượng riêng đóng góp nhiều vào [P]</span></div>
+        <div class="mcq-opt" id="mco-c2b1-3" onclick="pickMCQ('c2b1',3,1,'❌ Sai. Nền tốt thì [P] lớn, nhưng cần kiểm tra cụ thể từng trường hợp.')"><span class="mkey">D</span><span>Vì F_s=2.5 nhỏ nên [P]=P_gh/2.5 lớn hơn khi dùng F_s=3.0</span></div>
       </div>
       <div class="mcq-exp" id="mce-c2b1"></div>
     </div>
     <div class="mcq-wrap">
       <div class="mcq-q"><span class="mcq-mn">c.1</span>Cả 2 PA đều đạt, nhưng phương án nào kinh tế hơn?</div>
       <div class="mcq-opts">
-        <div class="mcq-opt" id="mco-c2c1-0" onclick="pickMCQ('c2c1',0,0,'❌ Sai. PA2 B=1.6m cho p/[P]=91/344=0.26 — lãng phí 74% SCT. Tốn thêm vật liệu, diện tích đào đất mà không cần thiết.')"><span class="mkey">A</span><span>PA2 (B=1.6m) kinh tế hơn vì móng to hơn giảm lún về sau</span></div>
-        <div class="mcq-opt" id="mco-c2c1-1" onclick="pickMCQ('c2c1',1,1,'✓ Đúng! PA1 B=1.0m: p/[P]=128/312=0.41. PA2 B=1.6m: p/[P]=91/344=0.26. Cả 2 đều lãng phí nhưng PA1 nhỏ hơn → ít vật liệu hơn → kinh tế hơn. Thực ra với tải N₀=100 kN/m và nền tốt này, B thậm chí có thể nhỏ hơn 1.0m (chỉ cần ≥ yêu cầu cấu tạo tối thiểu).')"><span class="mkey">B</span><span>PA1 (B=1.0m) kinh tế hơn — ít vật liệu hơn, p/[P]=0.41 cao hơn PA2 (0.26 — quá lãng phí)</span></div>
-        <div class="mcq-opt" id="mco-c2c1-2" onclick="pickMCQ('c2c1',2,0,'❌ Sai. Trong bài toán SCT, khi cả 2 đạt kỹ thuật thì PA nhỏ hơn luôn kinh tế hơn về vật liệu móng.')"><span class="mkey">C</span><span>Hai PA có kinh tế tương đương nhau</span></div>
-        <div class="mcq-opt" id="mco-c2c1-3" onclick="pickMCQ('c2c1',3,0,'❌ Sai. Không cần móng bè ở đây — tải nhỏ và nền tốt, chỉ cần B nhỏ là đủ.')"><span class="mkey">D</span><span>Nên dùng móng bè để tối ưu hơn cả 2 PA</span></div>
+        <div class="mcq-opt" id="mco-c2c1-0" onclick="pickMCQ('c2c1',0,1,'❌ Sai. PA2 B=1.6m cho p/[P]=91/349=0.26 — lãng phí 70% SCT. Tốn thêm vật liệu, diện tích đào đất mà không cần thiết.')"><span class="mkey">A</span><span>PA2 (B=1.6m) kinh tế hơn vì móng to hơn giảm lún về sau</span></div>
+        <div class="mcq-opt" id="mco-c2c1-1" onclick="pickMCQ('c2c1',1,1,'✓ Đúng! PA1 B=1.0m: p/[P]=128/334=0.39. PA2 B=1.6m: p/[P]=91/349=0.26. Cả 2 đều lãng phí nhưng PA1 nhỏ hơn → ít vật liệu hơn → kinh tế hơn. Thực ra với tải N₀=100 kN/m và nền tốt này, B thậm chí có thể nhỏ hơn 1.0m (chỉ cần ≥ yêu cầu cấu tạo tối thiểu).')"><span class="mkey">B</span><span>PA1 (B=1.0m) kinh tế hơn — ít vật liệu hơn, p/[P]=0.39 cao hơn PA2 (0.26 — quá lãng phí)</span></div>
+        <div class="mcq-opt" id="mco-c2c1-2" onclick="pickMCQ('c2c1',2,1,'❌ Sai. Trong bài toán SCT, khi cả 2 đạt kỹ thuật thì PA nhỏ hơn luôn kinh tế hơn về vật liệu móng.')"><span class="mkey">C</span><span>Hai PA có kinh tế tương đương nhau</span></div>
+        <div class="mcq-opt" id="mco-c2c1-3" onclick="pickMCQ('c2c1',3,1,'❌ Sai. Không cần móng bè ở đây — tải nhỏ và nền tốt, chỉ cần B nhỏ là đủ.')"><span class="mkey">D</span><span>Nên dùng móng bè để tối ưu hơn cả 2 PA</span></div>
       </div>
       <div class="mcq-exp" id="mce-c2c1"></div>
     </div>
@@ -1710,7 +1710,7 @@ svg text{font-family:'Plus Jakarta Sans',sans-serif}
   <div class="exbd" id="bd-c3">
     <div style="background:#F8FBFF;border:1px solid var(--brd);border-radius:8px;padding:13px 16px;margin-bottom:14px">
       <div style="font-size:11px;font-weight:700;color:var(--P);text-transform:uppercase;margin-bottom:9px"><i class="ti ti-file-description" style="margin-right:4px"></i>Đề bài C3</div>
-      <p style="font-size:13px;margin-bottom:8px">Móng đơn (vuông), <b>N₀ = 800 kN</b>, <b>M₀ = 60 kNm</b>. h<sub>m</sub> = 2.0m, F<sub>s</sub> = 2.5.</p>
+      <p style="font-size:13px;margin-bottom:8px">Móng đơn (vuông), <b>N₀ = 900 kN</b>, <b>M₀ = 100 kNm</b>. h<sub>m</sub> = 2.0m, F<sub>s</sub> = 2.5.</p>
       <table class="dt"><tr><th>Lớp</th><th>Tên đất</th><th>h (m)</th><th>γ (kN/m³)</th><th>c (kPa)</th><th>φ (°)</th></tr>
         <tr><td>1</td><td class="ln">Sét pha dẻo mềm</td><td>1.5</td><td>17.5</td><td>12</td><td>12</td></tr>
         <tr><td>2</td><td class="ln">Sét pha dẻo cứng</td><td>∞</td><td>19.0</td><td>20</td><td>20</td></tr>
@@ -1726,51 +1726,51 @@ svg text{font-family:'Plus Jakarta Sans',sans-serif}
       </div>
       <div class="ans-row">
         <span class="ans-label">📌 [P] (PA1, B=1.8m)</span>
-        <input class="ans-inp" id="f-c3-Rn1" type="number" step="0.1" placeholder="?" oninput="chkFill('f-c3-Rn1',275.0,4)">
+        <input class="ans-inp" id="f-c3-Rn1" type="number" step="0.1" placeholder="?" oninput="chkFill('f-c3-Rn1',303.1,4)">
         <span class="ans-unit">kPa</span><span class="chip" id="ck-f-c3-Rn1"></span>
       </div>
       <div class="ans-row">
         <span class="ans-label">📌 p<sub>txtb</sub> (PA1)</span>
-        <input class="ans-inp" id="f-c3-ptc1" type="number" step="0.1" placeholder="?" oninput="chkFill('f-c3-ptc1',282.7,3)">
+        <input class="ans-inp" id="f-c3-ptc1" type="number" step="0.1" placeholder="?" oninput="chkFill('f-c3-ptc1',313.5,3)">
         <span class="ans-unit">kPa</span><span class="chip" id="ck-f-c3-ptc1"></span>
       </div>
       <div class="ans-row">
         <span class="ans-label">📌 p<sub>max</sub> (PA1)</span>
-        <input class="ans-inp" id="f-c3-pmax1" type="number" step="0.1" placeholder="?" oninput="chkFill('f-c3-pmax1',344.4,4)">
+        <input class="ans-inp" id="f-c3-pmax1" type="number" step="0.1" placeholder="?" oninput="chkFill('f-c3-pmax1',416.4,4)">
         <span class="ans-unit">kPa</span><span class="chip" id="ck-f-c3-pmax1"></span>
       </div>
       <div class="ans-row">
         <span class="ans-label">📌 [P] (PA2, B=2.4m)</span>
-        <input class="ans-inp" id="f-c3-Rn2" type="number" step="0.1" placeholder="?" oninput="chkFill('f-c3-Rn2',284.9,4)">
+        <input class="ans-inp" id="f-c3-Rn2" type="number" step="0.1" placeholder="?" oninput="chkFill('f-c3-Rn2',312.2,4)">
         <span class="ans-unit">kPa</span><span class="chip" id="ck-f-c3-Rn2"></span>
       </div>
       <div class="ans-row">
         <span class="ans-label">📌 p<sub>txtb</sub> (PA2)</span>
-        <input class="ans-inp" id="f-c3-ptc2" type="number" step="0.1" placeholder="?" oninput="chkFill('f-c3-ptc2',174.6,2)">
+        <input class="ans-inp" id="f-c3-ptc2" type="number" step="0.1" placeholder="?" oninput="chkFill('f-c3-ptc2',192.0,2)">
         <span class="ans-unit">kPa</span><span class="chip" id="ck-f-c3-ptc2"></span>
       </div>
       <div class="ans-row">
         <span class="ans-label">📌 p<sub>max</sub> (PA2)</span>
-        <input class="ans-inp" id="f-c3-pmax2" type="number" step="0.1" placeholder="?" oninput="chkFill('f-c3-pmax2',200.7,3)">
+        <input class="ans-inp" id="f-c3-pmax2" type="number" step="0.1" placeholder="?" oninput="chkFill('f-c3-pmax2',235.4,3)">
         <span class="ans-unit">kPa</span><span class="chip" id="ck-f-c3-pmax2"></span>
       </div>
     </div>
 
     <div class="mcq-wrap">
-      <div class="mcq-q"><span class="mcq-mn">b.1</span>PA1 vi phạm cả 2 điều kiện (p_txtb=283 > [P]=275 và p_max=344 > 1.2×275=330). Phân tích nguyên nhân?</div>
+      <div class="mcq-q"><span class="mcq-mn">b.1</span>PA1 vi phạm cả 2 điều kiện (p_txtb=314 > [P]=303 và p_max=416 > 1.2×303=364). Phân tích nguyên nhân?</div>
       <div class="mcq-opts">
-        <div class="mcq-opt" id="mco-c3b1-0" onclick="pickMCQ('c3b1',0,0,'❌ Sai. Lớp 2 (c=20 kPa, φ=20°) là đất tốt trung bình — không phải quá yếu.')"><span class="mkey">A</span><span>Lớp 2 đất quá yếu không đủ SCT</span></div>
-        <div class="mcq-opt" id="mco-c3b1-1" onclick="pickMCQ('c3b1',1,1,'✓ Đúng! PA1 vi phạm kép vì B=1.8m quá nhỏ cho tải N₀=800 kN + M₀=60 kNm: (1) p_txtb=800/3.24+35.8=283 > [P]=275 (vi phạm ① dù sát biên); (2) Lệch tâm ±6×60/1.8³=±61.7 → p_max=345 > 1.2×275=330 (vi phạm ②). Tăng B lên 2.4m giải quyết được cả 2.')"><span class="mkey">B</span><span>B=1.8m quá nhỏ: cả p_txtb lẫn hiệu ứng lệch tâm đều vượt giới hạn; tăng B→2.4m giải quyết được</span></div>
-        <div class="mcq-opt" id="mco-c3b1-2" onclick="pickMCQ('c3b1',2,0,'❌ Sai. γ_tb ảnh hưởng cả p và [P] — không phải nguyên nhân vi phạm ở đây.')"><span class="mkey">C</span><span>γ<sub>tb</sub> tính sai do 2 lớp đất gây ra sai số trong p<sub>txtb</sub></span></div>
-        <div class="mcq-opt" id="mco-c3b1-3" onclick="pickMCQ('c3b1',3,0,'❌ Sai. M₀=60 kNm là vừa phải — khi B=2.4m đã giải quyết được. Không phải M₀ quá lớn.')"><span class="mkey">D</span><span>M₀=60 kNm quá lớn so với khả năng chịu của nền</span></div>
+        <div class="mcq-opt" id="mco-c3b1-0" onclick="pickMCQ('c3b1',0,1,'❌ Sai. Lớp 2 (c=20 kPa, φ=20°) là đất tốt trung bình — không phải quá yếu.')"><span class="mkey">A</span><span>Lớp 2 đất quá yếu không đủ SCT</span></div>
+        <div class="mcq-opt" id="mco-c3b1-1" onclick="pickMCQ('c3b1',1,1,'✓ Đúng! PA1 vi phạm kép vì B=1.8m quá nhỏ cho tải N₀=900 kN + M₀=100 kNm: (1) p_txtb=900/3.24+35.8=314 > [P]=303 (vi phạm ① dù sát biên); (2) Lệch tâm ±6×100/1.8³=±102.9 → p_max=416 > 1.2×303=364 (vi phạm ②). Tăng B lên 2.4m giải quyết được cả 2.')"><span class="mkey">B</span><span>B=1.8m quá nhỏ: cả p_txtb lẫn hiệu ứng lệch tâm đều vượt giới hạn; tăng B→2.4m giải quyết được</span></div>
+        <div class="mcq-opt" id="mco-c3b1-2" onclick="pickMCQ('c3b1',2,1,'❌ Sai. γ_tb ảnh hưởng cả p và [P] — không phải nguyên nhân vi phạm ở đây.')"><span class="mkey">C</span><span>γ<sub>tb</sub> tính sai do 2 lớp đất gây ra sai số trong p<sub>txtb</sub></span></div>
+        <div class="mcq-opt" id="mco-c3b1-3" onclick="pickMCQ('c3b1',3,1,'❌ Sai. M₀=100 kNm là vừa phải — khi B=2.4m đã giải quyết được. Không phải M₀ quá lớn.')"><span class="mkey">D</span><span>M₀=100 kNm quá lớn so với khả năng chịu của nền</span></div>
       </div>
       <div class="mcq-exp" id="mce-c3b1"></div>
     </div>
     <div class="mcq-wrap">
       <div class="mcq-q"><span class="mcq-mn">c.1</span>Kết luận đúng nhất về PA2 (B=2.4m)?</div>
       <div class="mcq-opts">
-        <div class="mcq-opt" id="mco-c3c1-0" onclick="pickMCQ('c3c1',0,1,'✓ Đúng! PA2 B=2.4m: p_txtb=174.6 < [P]=284.9 (✅ ①); p_max=200.7 < 1.2×284.9=341.9 (✅ ②). Hệ số khai thác p/[P]=0.61 — còn hơi lãng phí nhưng chấp nhận được. Có thể thử B=2.1–2.2m để tối ưu hơn.')"><span class="mkey">A</span><span>PA2 đạt cả 2 điều kiện kỹ thuật với p/[P]≈0.61 — đạt nhưng còn có thể tối ưu thêm</span></div>
-        <div class="mcq-opt" id="mco-c3c1-1" onclick="pickMCQ('c3c1',1,0,'❌ Sai. PA2 hoàn toàn đạt kỹ thuật: p_txtb=175<285 và p_max=201<342.')"><span class="mkey">B</span><span>PA2 không đạt vì p/[P]<0.7 chưa khai thác đủ SCT</span></div>
+        <div class="mcq-opt" id="mco-c3c1-0" onclick="pickMCQ('c3c1',0,0,'✓ Đúng! PA2 B=2.4m: p_txtb=192.0 < [P]=312.2 (✅ ①); p_max=235.4 < 1.2×312.2=374.7 (✅ ②). Hệ số khai thác p/[P]=0.61 — còn hơi lãng phí nhưng chấp nhận được. Có thể thử B=2.1–2.2m để tối ưu hơn.')"><span class="mkey">A</span><span>PA2 đạt cả 2 điều kiện kỹ thuật với p/[P]≈0.61 — đạt nhưng còn có thể tối ưu thêm</span></div>
+        <div class="mcq-opt" id="mco-c3c1-1" onclick="pickMCQ('c3c1',1,0,'❌ Sai. PA2 hoàn toàn đạt kỹ thuật: p_txtb=192<312 và p_max=235<375.')"><span class="mkey">B</span><span>PA2 không đạt vì p/[P]<0.7 chưa khai thác đủ SCT</span></div>
         <div class="mcq-opt" id="mco-c3c1-2" onclick="pickMCQ('c3c1',2,0,'❌ Sai. PA2 đạt kỹ thuật. Không cần tăng B nữa — thậm chí có thể giảm đôi chút.')"><span class="mkey">C</span><span>PA2 cần tăng thêm B lên 2.8m để an toàn hơn</span></div>
         <div class="mcq-opt" id="mco-c3c1-3" onclick="pickMCQ('c3c1',3,0,'❌ Sai. Lớp 2 (φ=20°, c=20 kPa) là đất đủ tốt cho móng nông, không nhất thiết phải dùng cọc.')"><span class="mkey">D</span><span>Cả 2 không đạt; nên dùng móng cọc vì nền có 2 lớp</span></div>
       </div>
@@ -1806,7 +1806,7 @@ svg text{font-family:'Plus Jakarta Sans',sans-serif}
       </div>
       <div class="ans-row">
         <span class="ans-label">📌 [P] (PA1, B=1.2m)</span>
-        <input class="ans-inp" id="f-c4-Rn1" type="number" step="0.1" placeholder="?" oninput="chkFill('f-c4-Rn1',225.7,4)">
+        <input class="ans-inp" id="f-c4-Rn1" type="number" step="0.1" placeholder="?" oninput="chkFill('f-c4-Rn1',231.3,4)">
         <span class="ans-unit">kPa</span><span class="chip" id="ck-f-c4-Rn1"></span>
       </div>
       <div class="ans-row">
@@ -1821,7 +1821,7 @@ svg text{font-family:'Plus Jakarta Sans',sans-serif}
       </div>
       <div class="ans-row">
         <span class="ans-label">📌 [P] (PA2, B=2.0m)</span>
-        <input class="ans-inp" id="f-c4-Rn2" type="number" step="0.1" placeholder="?" oninput="chkFill('f-c4-Rn2',257.7,4)">
+        <input class="ans-inp" id="f-c4-Rn2" type="number" step="0.1" placeholder="?" oninput="chkFill('f-c4-Rn2',246.1,4)">
         <span class="ans-unit">kPa</span><span class="chip" id="ck-f-c4-Rn2"></span>
       </div>
       <div class="ans-row">
@@ -1839,18 +1839,18 @@ svg text{font-family:'Plus Jakarta Sans',sans-serif}
     <div class="mcq-wrap">
       <div class="mcq-q"><span class="mcq-mn">b.1</span>Cả 2 PA đều đạt. Phân tích: khi B tăng từ 1.2m→2.0m trong bài lệch tâm 2 lớp, điều gì xảy ra với p_max/1.2[P]?</div>
       <div class="mcq-opts">
-        <div class="mcq-opt" id="mco-c4b1-0" onclick="pickMCQ('c4b1',0,0,'❌ Sai. PA1: p_max/1.2[P] = 251.4/(1.2×225.7) = 251.4/270.8 = 0.93. PA2: 144.8/(1.2×257.7)=144.8/309.2=0.47. Tỷ lệ này giảm mạnh.')"><span class="mkey">A</span><span>p_max/1.2[P] tăng khi B tăng vì [P] lớp 2 không tăng theo B</span></div>
-        <div class="mcq-opt" id="mco-c4b1-1" onclick="pickMCQ('c4b1',1,1,'✓ Đúng! Khi B tăng: p_max giảm mạnh (do cả p_txtb giảm và hệ số lệch tâm 6M₀/B² giảm), trong khi 1.2[P] tăng nhẹ (do [P] tăng nhờ Nγ·B). Kết quả: PA1 p_max/1.2[P]=0.93 (gần ngưỡng); PA2: 0.47 (quá dư). Thấy rõ PA1 tối ưu hơn nhiều.')"><span class="mkey">B</span><span>p_max/1.2[P] giảm mạnh khi B tăng (vì cả p_max giảm lẫn 1.2[P] tăng) → PA1 tối ưu hơn PA2</span></div>
-        <div class="mcq-opt" id="mco-c4b1-2" onclick="pickMCQ('c4b1',2,0,'❌ Sai. Tỷ lệ này giảm đáng kể từ 0.93 → 0.47 khi B tăng.')"><span class="mkey">C</span><span>p_max/1.2[P] gần như không đổi vì cả tử và mẫu cùng tăng/giảm theo B</span></div>
-        <div class="mcq-opt" id="mco-c4b1-3" onclick="pickMCQ('c4b1',3,0,'❌ Sai. Cả 2 PA đều đạt kỹ thuật — không có PA nào vi phạm.')"><span class="mkey">D</span><span>p_max/1.2[P] > 1.0 ở PA1 → vi phạm điều kiện ②</span></div>
+        <div class="mcq-opt" id="mco-c4b1-0" onclick="pickMCQ('c4b1',0,1,'❌ Sai. PA1: p_max/1.2[P] = 251.4/(1.2×231.3) = 251.4/277.5 = 0.91. PA2: 144.8/(1.2×246.1)=144.8/295.3=0.49. Tỷ lệ này giảm mạnh.')"><span class="mkey">A</span><span>p_max/1.2[P] tăng khi B tăng vì [P] lớp 2 không tăng theo B</span></div>
+        <div class="mcq-opt" id="mco-c4b1-1" onclick="pickMCQ('c4b1',1,1,'✓ Đúng! Khi B tăng: p_max giảm mạnh (do cả p_txtb giảm và hệ số lệch tâm 6M₀/B² giảm), trong khi 1.2[P] tăng nhẹ (do [P] tăng nhờ Nγ·B). Kết quả: PA1 p_max/1.2[P]=0.91 (gần ngưỡng); PA2: 0.49 (quá dư). Thấy rõ PA1 tối ưu hơn nhiều.')"><span class="mkey">B</span><span>p_max/1.2[P] giảm mạnh khi B tăng (vì cả p_max giảm lẫn 1.2[P] tăng) → PA1 tối ưu hơn PA2</span></div>
+        <div class="mcq-opt" id="mco-c4b1-2" onclick="pickMCQ('c4b1',2,1,'❌ Sai. Tỷ lệ này giảm đáng kể từ 0.91 → 0.49 khi B tăng.')"><span class="mkey">C</span><span>p_max/1.2[P] gần như không đổi vì cả tử và mẫu cùng tăng/giảm theo B</span></div>
+        <div class="mcq-opt" id="mco-c4b1-3" onclick="pickMCQ('c4b1',3,1,'❌ Sai. Cả 2 PA đều đạt kỹ thuật — không có PA nào vi phạm.')"><span class="mkey">D</span><span>p_max/1.2[P] > 1.0 ở PA1 → vi phạm điều kiện ②</span></div>
       </div>
       <div class="mcq-exp" id="mce-c4b1"></div>
     </div>
     <div class="mcq-wrap">
       <div class="mcq-q"><span class="mcq-mn">c.1</span>PA nào tối ưu nhất và vì sao?</div>
       <div class="mcq-opts">
-        <div class="mcq-opt" id="mco-c4c1-0" onclick="pickMCQ('c4c1',0,1,'✓ Đúng! PA1 B=1.2m: p_max/1.2[P]=251/271=0.93 — sát ngưỡng nhưng an toàn; p_txtb/[P]=168/226=0.74. PA2 B=2.0m: p_max/1.2[P]=0.47 — lãng phí 53% khả năng chịu lệch tâm. Về vật liệu: B=1.2m ít bê tông hơn B=2.0m nhiều. PA1 là phương án tối ưu về kinh tế–kỹ thuật.')"><span class="mkey">A</span><span>PA1 (B=1.2m) tối ưu: nhỏ hơn, ít vật liệu, p_max/1.2[P]=0.93 gần ngưỡng — khai thác SCT hiệu quả</span></div>
-        <div class="mcq-opt" id="mco-c4c1-1" onclick="pickMCQ('c4c1',1,0,'❌ Sai. PA2 lãng phí nghiêm trọng (hệ số khai thác chỉ 0.47 cho điều kiện lệch tâm).')"><span class="mkey">B</span><span>PA2 (B=2.0m) tối ưu vì có nhiều dự trữ an toàn hơn</span></div>
+        <div class="mcq-opt" id="mco-c4c1-0" onclick="pickMCQ('c4c1',0,0,'✓ Đúng! PA1 B=1.2m: p_max/1.2[P]=251/278=0.91 — sát ngưỡng nhưng an toàn; p_txtb/[P]=168/231=0.73. PA2 B=2.0m: p_max/1.2[P]=0.49 — lãng phí 51% khả năng chịu lệch tâm. Về vật liệu: B=1.2m ít bê tông hơn B=2.0m nhiều. PA1 là phương án tối ưu về kinh tế–kỹ thuật.')"><span class="mkey">A</span><span>PA1 (B=1.2m) tối ưu: nhỏ hơn, ít vật liệu, p_max/1.2[P]=0.91 gần ngưỡng — khai thác SCT hiệu quả</span></div>
+        <div class="mcq-opt" id="mco-c4c1-1" onclick="pickMCQ('c4c1',1,0,'❌ Sai. PA2 lãng phí nghiêm trọng (hệ số khai thác chỉ 0.49 cho điều kiện lệch tâm).')"><span class="mkey">B</span><span>PA2 (B=2.0m) tối ưu vì có nhiều dự trữ an toàn hơn</span></div>
         <div class="mcq-opt" id="mco-c4c1-2" onclick="pickMCQ('c4c1',2,0,'❌ Sai. Cả 2 đều đạt kỹ thuật.')"><span class="mkey">C</span><span>Cả 2 không tối ưu; cần B=1.5m là trung gian hơn</span></div>
         <div class="mcq-opt" id="mco-c4c1-3" onclick="pickMCQ('c4c1',3,0,'❌ Sai. Nền lớp 2 φ=20°, c=15 kPa là đủ cho móng băng nông, không cần cọc.')"><span class="mkey">D</span><span>Không PA nào tối ưu; nên dùng cọc cho bài 2 lớp</span></div>
       </div>
